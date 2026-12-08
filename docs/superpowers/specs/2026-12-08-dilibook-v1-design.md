@@ -131,17 +131,21 @@ Each source's exact version, download date and licence are recorded in the datab
 3. **Merge** per headword: Wiktionary senses, IPA, forms, examples and translation tables;
    WordNet relations; CEFR level; frequency rank; Tatoeba sentences that contain the word.
 4. **Prepare chunks**: write the merged data, most frequent words first, into chunk files
-   of ~50 headwords each (§5.3).
+   of ~50 headwords each (§5.3). To keep tokens down, the code trims each headword before
+   the AI sees it: no etymology, no translations into other languages, no senses Wiktionary
+   tags archaic, obsolete, rare or narrowly technical, at most ~8 source senses per part of
+   speech, and only the fields the AI needs.
 5. **Enrich with AI** (agent run per chunk, §5.3): for each kept sense, a learner definition
    in plain English (Cambridge-learner style, written fresh, never copied), a short
    guideword (e.g. "money", "river"), a CEFR level when the lists have none, the Vietnamese
-   meaning for that sense, and up to two examples with Vietnamese translations (reuse
-   Wiktionary/Tatoeba examples where they fit, write new ones otherwise). Rare, archaic and
+   meaning for that sense, and one example with its Vietnamese translation (an existing
+   Wiktionary/Tatoeba example is reused and only translated where one fits; a new one is
+   written otherwise). Rare, archaic and
    highly technical senses are dropped; at most ~6 senses per part of speech. Output is
    JSON against a fixed schema.
 6. **Review with AI** (a second agent run per enriched chunk): checks each sense's
-   definition and Vietnamese meaning against the source data and returns `ok` or
-   `doubtful` with a one-line reason. `doubtful` senses get `reviewed = 0`.
+   definition and Vietnamese meaning against the source data and returns only `ok` or
+   `doubtful` with a one-line reason per sense (it never rewrites). `doubtful` senses get `reviewed = 0`.
 7. **Validate and build**: check every output file against the schema (bad or missing
    files are sent back to step 5), then build the SQLite database (§5.5) with an FTS5
    search index and the forms table. Headwords without a validated AI output are built at
@@ -177,7 +181,8 @@ tools/dictionary_pipeline/work/
 - **Cross-model review (builder's call).** A chunk enriched by one tool is reviewed by the
   other (Claude writes → Codex reviews, or the reverse), so one model's blind spots are
   caught by the other. The tool and model used for each step are recorded per chunk.
-- **Throughput.** About 6k tokens per headword for both steps. Subscription limits (per
+- **Throughput.** About 2–2.5k tokens per headword for both steps after trimming (estimate;
+  the sample measures the real figure), i.e. ~20–25M tokens for 10,000 words. Subscription limits (per
   5 hours and per week) make the full ~30,000 words a matter of weeks to months, which is
   why chunks go most frequent first and the app ships with what is done (§5.4).
 - **The 500-word sample** runs first through both tools, so the owner can compare the two
@@ -191,7 +196,8 @@ tools/dictionary_pipeline/work/
   Wiktionary definitions (trimmed to the first ~4 senses per part of speech), Vietnamese from
   Wiktionary's translation tables where present, Tatoeba examples where present. All basic
   senses have `reviewed = 0`.
-- The target for launch is the **5,000–10,000 most frequent words at the full tier**; more
+- The target for launch is the **5,000–10,000 most frequent words at the full tier**
+  (the sample's measured throughput decides which end); more
   words move from basic to full with each data release.
 - A sense with `reviewed = 0` shows a small, quiet "chưa duyệt" label next to its Vietnamese
   meaning, so the learner leans on the English definition there. It is not hidden. A basic
