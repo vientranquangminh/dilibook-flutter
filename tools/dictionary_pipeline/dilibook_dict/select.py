@@ -143,7 +143,7 @@ def select_headwords(
     selection.entries.sort(key=lambda e: (selection.ranks[entry_key(e.headword, e.pos)], e.headword, e.pos))
 
     for form, lemma in sorted(form_links.items()):
-        if lemma in chosen and form not in chosen:
+        if lemma in chosen and (form not in chosen or ranked[lemma] < ranked[form]):
             selection.forms[form] = lemma
     for word in sorted(chosen, key=lambda w: (ranked[w], w)):
         for form in lemma_forms[word]:

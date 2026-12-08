@@ -169,3 +169,12 @@ def test_single_letters_not_ranked():
 def test_phrasal_verbs_on_auxiliaries_dropped():
     keys = _keys(select_headwords([_entry("have on", "verb"), _entry("will on", "verb"), _entry("give up", "verb")], {}))
     assert keys == {"give up|verb"}
+
+
+def test_form_that_is_also_a_headword_still_links_to_a_more_frequent_lemma():
+    entries = [_entry("run", "verb"), _entry("ran", "noun"), RawEntry("ran", "verb", [], form_of="run"),
+               _entry("the", "det"), _entry("thee", "pron"), RawEntry("the", "pron", [], form_of="thee")]
+    selection = select_headwords(entries, {})
+    assert selection.forms["ran"] == "run"
+    assert "ran|noun" in _keys(selection)
+    assert "the" not in selection.forms
