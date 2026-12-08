@@ -80,9 +80,10 @@ looking words up stays free.
 
 Chosen by the owner: C, because it is the only one that is fast, offline and gives a good
 Vietnamese meaning per sense. The owner has no human reviewer, so a second AI pass reviews
-the first and unsure senses are flagged "unreviewed" (§5.4). The owner does not want to pay
-for API usage up front, so the AI work runs on the owner's Claude Code (Claude Pro) and
-Codex CLI (ChatGPT Plus) subscriptions over chunk files (§5.3), most frequent words first.
+the first and unsure senses are flagged "unreviewed" (§5.4). The owner does not want to spend
+up front, so **v1 ships with the open data as it is (basic tier)**, and the data is split into
+chunk files that the owner improves over time with AI on their Claude Code (Claude Pro) and
+Codex CLI (ChatGPT Plus) subscriptions (§5.3), most frequent words first.
 
 ### 4.2 What is paid
 
@@ -150,12 +151,12 @@ Each source's exact version, download date and licence are recorded in the datab
    files are sent back to step 5), then build the SQLite database (§5.5) with an FTS5
    search index and the forms table. Headwords without a validated AI output are built at
    the basic tier (§5.4).
-8. **Report**: counts per tier, share of `doubtful` senses, a random sample of 100 entries as
-   an HTML page for spot checks.
+8. **Report**: counts per tier, share of senses with a Vietnamese meaning, share of
+   `doubtful` senses, a random sample of 100 entries as an HTML page for spot checks.
 
-The pipeline can run on a **sample of ~500 headwords** first (common, polysemous and
-tricky words) so quality and prompts can be judged before the full run, and so the app can
-be developed against the sample.
+Steps 5–6 are optional and incremental: v1 runs steps 1–4, 7 and 8 only, so every headword
+is built at the basic tier. A small development build (~500 common words) is also produced
+so the app can be built and tested quickly.
 
 ### 5.3 Running the AI steps on subscriptions
 
@@ -181,12 +182,14 @@ tools/dictionary_pipeline/work/
 - **Cross-model review (builder's call).** A chunk enriched by one tool is reviewed by the
   other (Claude writes → Codex reviews, or the reverse), so one model's blind spots are
   caught by the other. The tool and model used for each step are recorded per chunk.
-- **Throughput.** About 2–2.5k tokens per headword for both steps after trimming (estimate;
-  the sample measures the real figure), i.e. ~20–25M tokens for 10,000 words. Subscription limits (per
-  5 hours and per week) make the full ~30,000 words a matter of weeks to months, which is
-  why chunks go most frequent first and the app ships with what is done (§5.4).
-- **The 500-word sample** runs first through both tools, so the owner can compare the two
-  models' output and fix the instructions before the long run.
+- **Throughput.** About 2–2.5k tokens per headword for both steps after trimming (estimate),
+  so a run of a few chunks fits in a subscription's usage window. Nothing has to be done
+  before launch: the owner runs chunks whenever convenient, most frequent first.
+- **Incremental.** Each run upgrades the chunks it finished; rebuilding the database turns
+  those headwords to the full tier and bumps the data version, which ships with the next app
+  update. Sense ids stay stable, so users' saved senses carry over.
+- **First AI runs** take a few chunks through both tools, so the owner can compare the two
+  models' output and fix the instructions before running more.
 
 ### 5.4 Tiers and the "unreviewed" label
 
@@ -196,9 +199,13 @@ tools/dictionary_pipeline/work/
   Wiktionary definitions (trimmed to the first ~4 senses per part of speech), Vietnamese from
   Wiktionary's translation tables where present, Tatoeba examples where present. All basic
   senses have `reviewed = 0`.
-- The target for launch is the **5,000–10,000 most frequent words at the full tier**
-  (the sample's measured throughput decides which end); more
-  words move from basic to full with each data release.
+- **v1 launches with every headword at the basic tier**; headwords move to the full tier
+  as the owner runs AI on their chunks, with each data release.
+- **Known risk:** Wiktionary's Vietnamese translations cover only part of the words and are
+  often per word rather than per sense, so many basic senses will have no Vietnamese
+  meaning at launch. The first build's report states the share of senses with Vietnamese;
+  if it is low, the owner may choose to run AI on the ~1,000–2,000 most frequent words
+  before launch (owner's decision after the report).
 - A sense with `reviewed = 0` shows a small, quiet "chưa duyệt" label next to its Vietnamese
   meaning, so the learner leans on the English definition there. It is not hidden. A basic
   sense with no Vietnamese shows the English definition only.
@@ -232,8 +239,8 @@ asset to its documents folder and opens it read-only.
 
 ### 5.7 Cost
 
-No extra money: the AI steps use the owner's existing Claude Pro and ChatGPT Plus
-subscriptions (§5.3). The cost is time, bounded by their usage limits. If the owner later
+No extra money: v1 needs no AI at all, and later AI runs use the owner's existing Claude
+Pro and ChatGPT Plus subscriptions (§5.3), at their own pace. If the owner later
 wants the whole list done faster, the same instruction files can be sent through the Claude
 Batch API (one-off, roughly US$25–900 for all ~30,000 words depending on the model); that
 is a later choice, not part of v1.
@@ -358,15 +365,16 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 
 ## 7. Order of work
 
-1. Pipeline on the 500-word sample, run through both Claude Code and Codex → owner looks
-   at the report → fix the instructions.
-2. App: dictionary repository + search + entry against the sample database.
+1. Pipeline: download, select, merge, build the basic-tier database for all ~30,000
+   headwords, write the chunk files, instructions and runner → owner reads the report
+   (incl. Vietnamese coverage).
+2. App: dictionary repository + search + entry against that database.
 3. App: history, saved senses, lookup from other apps.
 4. App: review (FSRS + three games), daily limit.
 5. App: RevenueCat, paywall, settings, About & licences.
-6. Long AI run, most frequent words first, until launch (target: 5,000–10,000 full-tier
-   words) → release asset → app builds with that database. The run keeps going after launch
-   and each data release ships with an app update.
+6. Release asset of the database → app builds with it. Optional before launch: AI on the
+   most frequent ~1,000–2,000 words if the report shows weak Vietnamese coverage. After
+   launch, AI runs continue chunk by chunk and each data release ships with an app update.
 7. Google Play listing and release (internal testing first via `distribute-staging.yml`).
 
 ## 8. Left to the builder
@@ -380,7 +388,8 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 
 ## 9. Open questions for the owner
 
-1. After the 500-word sample: which tool writes and which reviews (§5.3)?
+1. After the first report: run AI on the most frequent ~1,000–2,000 words before launch, or
+   launch with the basic tier only (§5.4)? Later: which tool writes and which reviews (§5.3).
 2. Final prices and whether to offer a lifetime plan (needed only before the Play listing).
 
 Decided: Android first (§3).
