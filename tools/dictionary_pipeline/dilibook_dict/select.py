@@ -10,6 +10,8 @@ from .ids import entry_key
 from .models import RawEntry
 
 PHRASAL_VERB_MAX_RANK = 3000
+TOP_RANK_NONE = 10**9
+AUXILIARIES = frozenset("be have do will would can could shall should may might must".split())
 PARTICLES = frozenset(
     "up down out off on in away back over through around round along after into about across by forward".split()
 )
@@ -34,6 +36,8 @@ def is_headword_candidate(entry: RawEntry, capitalised: frozenset[str] = frozens
 
 
 def _word_rank(word: str, forms: Iterable[str]) -> int | None:
+    if len(word) == 1 and word not in ("a", "I"):
+        return None
     ranks = [r for r in (rank_of(w) for w in (word, *forms)) if r is not None]
     return min(ranks) if ranks else None
 
@@ -41,7 +45,7 @@ def _word_rank(word: str, forms: Iterable[str]) -> int | None:
 def is_phrasal_verb(word: str, pos: str) -> bool:
     """Returns whether a phrase is a common verb + particle, e.g. "give up"."""
     tokens = word.split()
-    if pos != "verb" or len(tokens) != 2 or tokens[1] not in PARTICLES:
+    if pos != "verb" or len(tokens) != 2 or tokens[1] not in PARTICLES or tokens[0] in AUXILIARIES:
         return False
     rank = rank_of(tokens[0])
     return rank is not None and rank <= PHRASAL_VERB_MAX_RANK
@@ -62,13 +66,13 @@ def select_headwords(
 ) -> Selection:
     """Picks the top `limit` headwords by frequency plus (by default) every CEFR word, in two passes."""
     stream = _stream(entries)
-    form_links: dict[str, str] = {}
+    targets: dict[str, list[str]] = {}
     cefr_words = {key.split("|", 1)[0] for key in cefr}
     capitalised = frozenset(w for w in cefr_words if w != w.lower())
     candidates: dict[str, list[tuple[str, str | None, list[str]]]] = {}
     for entry in stream():
         if entry.form_of and not entry.senses and entry.headword != entry.form_of:
-            form_links.setdefault(entry.headword, entry.form_of)
+            targets.setdefault(entry.headword, []).append(entry.form_of)
         if is_headword_candidate(entry, capitalised):
             candidates.setdefault(entry.headword, []).append((entry.pos, entry.form_of, list(entry.forms)))
 
@@ -82,7 +86,7 @@ def select_headwords(
         for pos, target, _ in items:
             if target and target != word and word in listed.get(target, ()):
                 form_keys.add((word, pos))
-                form_links.setdefault(word, target)
+                targets.setdefault(word, []).append(target)
 
     lemma_forms: dict[str, list[str]] = {}
     phrase_pos: dict[str, set[str]] = {}
@@ -94,6 +98,11 @@ def select_headwords(
             bucket.extend(f for f in forms if f not in bucket)
             if " " in word:
                 phrase_pos.setdefault(word, set()).add(pos)
+
+    form_links: dict[str, str] = {}
+    for form, options in targets.items():
+        known = [t for t in options if t in lemma_forms] or options
+        form_links[form] = min(known, key=lambda t: (rank_of(t) or TOP_RANK_NONE, known.index(t)))
 
     confirmed: dict[str, list[str]] = {}
     for form, lemma in form_links.items():
@@ -133,6 +142,9 @@ def select_headwords(
             selection.ranks[entry_key(entry.headword, entry.pos)] = ranked[entry.headword]
     selection.entries.sort(key=lambda e: (selection.ranks[entry_key(e.headword, e.pos)], e.headword, e.pos))
 
+    for form, lemma in sorted(form_links.items()):
+        if lemma in chosen and form not in chosen:
+            selection.forms[form] = lemma
     for word in sorted(chosen, key=lambda w: (ranked[w], w)):
         for form in lemma_forms[word]:
             if form not in chosen:

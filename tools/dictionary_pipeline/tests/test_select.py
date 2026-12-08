@@ -151,3 +151,21 @@ def test_listed_inflection_with_own_senses_is_a_form():
     assert "is|verb" not in _keys(selection)
     assert selection.forms["is"] == "be"
     assert "go|verb" in _keys(selection)
+
+
+def test_form_goes_to_most_frequent_target():
+    entries = [_entry("bee", "noun"), RawEntry("been", "noun", [], form_of="bee"),
+               _entry("be", "verb"), RawEntry("been", "verb", [], form_of="be")]
+    selection = select_headwords(entries, {})
+    assert selection.forms["been"] == "be"
+    assert selection.ranks["bee|noun"] == rank_of("bee")
+
+
+def test_single_letters_not_ranked():
+    keys = _keys(select_headwords([_entry("x", "noun"), _entry("i", "noun"), _entry("a", "det")], {}))
+    assert keys == {"a|det"}
+
+
+def test_phrasal_verbs_on_auxiliaries_dropped():
+    keys = _keys(select_headwords([_entry("have on", "verb"), _entry("will on", "verb"), _entry("give up", "verb")], {}))
+    assert keys == {"give up|verb"}
