@@ -155,8 +155,11 @@ def select_headwords(
         kept = [lemma for lemma in lemmas if lemma in chosen]
         if kept:
             selection.forms[form] = kept
+    linked = set(selection.forms)
     for word in sorted(chosen, key=lambda w: (ranked[w], w)):
         for form in lemma_forms[word]:
-            if form not in chosen and word not in selection.forms.setdefault(form, []):
+            if form in chosen or form in linked:
+                continue
+            if word not in selection.forms.setdefault(form, []):
                 selection.forms[form].append(word)
     return selection

@@ -213,3 +213,9 @@ def test_form_of_several_lemmas_lists_them_all():
     selection = select_headwords(entries, {})
     assert set(selection.forms["lives"]) == {"life", "live"}
     assert selection.forms["lives"][0] == min(("life", "live"), key=rank_of)
+
+
+def test_listed_form_does_not_override_form_of_targets():
+    entries = [_entry("go", "verb", forms=["went"]), _entry("gan", "verb", forms=["went"]), _form("went", "verb", "go")]
+    selection = select_headwords(entries, {})
+    assert selection.forms["went"] == ["go"]

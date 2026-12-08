@@ -231,3 +231,11 @@ def test_any_narrow_topic_drops_the_sense():
     sense = SourceSense(source_id="x", gloss="A curling stone", tags=(),
                         topics=("ball-games", "curling", "games", "sports"))
     assert not keep_sense(sense)
+
+
+def test_joined_form_targets_are_split():
+    from dilibook_dict.wiktionary_en import _parse
+    better, _ = _parse({"word": "better", "pos": "adj", "senses": [
+        {"glosses": ["comparative form of good and well"], "tags": ["comparative", "form-of"],
+         "form_of": [{"word": "good and well"}]}]})
+    assert better.form_targets == ["good", "well"]

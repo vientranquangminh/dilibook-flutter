@@ -128,7 +128,7 @@ def _targets(raw: dict) -> list[str]:
     tags = set(raw.get("tags", ()))
     if not tags & INFLECTION_TAGS or tags & TARGET_SKIPPED_TAGS:
         return []
-    return [t["word"] for t in raw.get("form_of") or () if t.get("word")]
+    return [w.strip() for t in raw.get("form_of") or () for w in (t.get("word") or "").split(" and ") if w.strip()]
 
 
 def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
