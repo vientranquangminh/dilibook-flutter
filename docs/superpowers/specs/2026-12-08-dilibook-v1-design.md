@@ -226,8 +226,8 @@ entries(id INTEGER PK, headword TEXT, pos TEXT, ipa_uk TEXT, ipa_us TEXT,
         meaning_vi TEXT)                             -- general VI meaning
 senses(id INTEGER PK, entry_id INTEGER, ord INTEGER, guideword TEXT,
        definition_en TEXT, meaning_vi TEXT, cefr TEXT, reviewed INTEGER)
-examples(id INTEGER PK, sense_id INTEGER, ord INTEGER, text_en TEXT, text_vi TEXT,
-         source TEXT)                              -- wiktionary | tatoeba | generated
+examples(id INTEGER PK, entry_id INTEGER, sense_id INTEGER NULL, ord INTEGER,
+         text_en TEXT, text_vi TEXT, source TEXT)  -- wiktionary | tatoeba | generated
 relations(entry_id INTEGER, sense_id INTEGER NULL, kind TEXT, word TEXT)  -- synonym | antonym
 forms(form TEXT, entry_id INTEGER)                 -- went -> go, children -> child
 search(headword, meaning_vi)                       -- FTS5, prefix + Vietnamese search
@@ -243,8 +243,8 @@ glosses that could not be tied to one English sense.
 
 In the basic tier, relations and Tatoeba examples are per entry: `relations.entry_id` is
 always set and `sense_id` may be null. A Tatoeba pair goes on a sense only when the
-entry's part of speech has a single kept sense; otherwise it is passed to the chunk for
-the AI to place.
+entry's part of speech has a single kept sense; otherwise it is stored on the entry
+(`examples.sense_id` null) and passed to the chunk for the AI to place.
 
 ### 5.6 Delivery
 
