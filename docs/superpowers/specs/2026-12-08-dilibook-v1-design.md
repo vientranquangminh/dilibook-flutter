@@ -222,18 +222,29 @@ tools/dictionary_pipeline/work/
 ```
 meta(key TEXT PRIMARY KEY, value TEXT)            -- data_version, built_at, sources+licences
 entries(id INTEGER PK, headword TEXT, pos TEXT, ipa_uk TEXT, ipa_us TEXT,
-        cefr TEXT, freq_rank INTEGER, tier TEXT)     -- full | basic
+        cefr TEXT, freq_rank INTEGER, tier TEXT,     -- full | basic
+        meaning_vi TEXT)                             -- general VI meaning
 senses(id INTEGER PK, entry_id INTEGER, ord INTEGER, guideword TEXT,
        definition_en TEXT, meaning_vi TEXT, cefr TEXT, reviewed INTEGER)
 examples(id INTEGER PK, sense_id INTEGER, ord INTEGER, text_en TEXT, text_vi TEXT,
          source TEXT)                              -- wiktionary | tatoeba | generated
-relations(sense_id INTEGER, kind TEXT, word TEXT)  -- synonym | antonym
+relations(entry_id INTEGER, sense_id INTEGER NULL, kind TEXT, word TEXT)  -- synonym | antonym
 forms(form TEXT, entry_id INTEGER)                 -- went -> go, children -> child
 search(headword, meaning_vi)                       -- FTS5, prefix + Vietnamese search
 ```
 
-Sense ids are stable across rebuilds (derived from headword + pos + guideword) so saved
-senses survive a data update.
+Sense ids are stable across rebuilds so saved senses survive a data update. They are
+derived from headword + pos + the normalised English Wiktionary gloss of the source sense
+(`source_id`), not from the guideword: basic senses have no guideword, and the AI keeps
+each sense's `source_id`, so ids survive the basic → full upgrade.
+
+`entries.meaning_vi` holds the word's general Vietnamese meaning: Vietnamese Wiktionary
+glosses that could not be tied to one English sense.
+
+In the basic tier, relations and Tatoeba examples are per entry: `relations.entry_id` is
+always set and `sense_id` may be null. A Tatoeba pair goes on a sense only when the
+entry's part of speech has a single kept sense; otherwise it is passed to the chunk for
+the AI to place.
 
 ### 5.6 Delivery
 
