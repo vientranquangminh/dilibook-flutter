@@ -115,6 +115,7 @@ SQLite file. It lives in `tools/dictionary_pipeline/` in this repository.
 | Need | Source | Licence |
 |---|---|---|
 | Headwords, senses, IPA (UK/US), parts of speech, inflected forms, examples, Vietnamese translation tables | English Wiktionary via the kaikki.org wiktextract JSONL | CC BY-SA |
+| Vietnamese meanings of English words, per sense (main Vietnamese source) | Vietnamese Wiktionary (vi.wiktionary.org) English entries, via its dump or the kaikki.org extraction of that edition | CC BY-SA (to verify: part of it was imported from the Free Vietnamese Dictionary Project) |
 | Synonyms, antonyms, sense relations | Open English WordNet 2025 | CC BY 4.0 |
 | CEFR level A1–B2 / C1–C2 | CEFR-J Vocabulary Profile 1.5 + Octanove Vocabulary Profile (`olp-en-cefrj`) | free with citation / CC BY-SA 4.0 |
 | Real EN–VI example sentence pairs | Tatoeba export (eng↔vie) | CC BY 2.0 FR |
@@ -125,11 +126,15 @@ Each source's exact version, download date and licence are recorded in the datab
 
 ### 5.2 Stages
 
-1. **Download** the sources into a cache (not committed).
+1. **Download** all sources in one go into a cache (not committed). Run where the source
+   hosts are reachable (kaikki.org, dumps.wikimedia.org, en-word.net, tatoeba.org, GitHub).
 2. **Select headwords**: the ~30,000 most frequent English lemmas by wordfreq that have a
    Wiktionary entry, plus every word in the CEFR lists. Multi-word expressions and phrasal
    verbs that Wiktionary lists under these words are kept.
 3. **Merge** per headword: Wiktionary senses, IPA, forms, examples and translation tables;
+   the Vietnamese Wiktionary senses for the same word, each attached to the English sense it
+   matches (by part of speech and order/gloss overlap; unmatched Vietnamese senses kept as
+   the word's general Vietnamese meaning);
    WordNet relations; CEFR level; frequency rank; Tatoeba sentences that contain the word.
 4. **Prepare chunks**: write the merged data, most frequent words first, into chunk files
    of ~50 headwords each (§5.3). To keep tokens down, the code trims each headword before
@@ -196,14 +201,16 @@ tools/dictionary_pipeline/work/
 - **Full tier**: headwords that went through steps 5–6. Learner definitions, per-sense
   Vietnamese, translated examples, review status per sense.
 - **Basic tier**: every other selected headword, built straight from the open data:
-  Wiktionary definitions (trimmed to the first ~4 senses per part of speech), Vietnamese from
-  Wiktionary's translation tables where present, Tatoeba examples where present. All basic
+  English Wiktionary definitions (trimmed to the first ~4 senses per part of speech),
+  Vietnamese from Vietnamese Wiktionary first and English Wiktionary's translation tables
+  second, Tatoeba examples where present. This is the full ~30,000-word dictionary that v1
+  ships with, not a stopgap. All basic
   senses have `reviewed = 0`.
 - **v1 launches with every headword at the basic tier**; headwords move to the full tier
   as the owner runs AI on their chunks, with each data release.
-- **Known risk:** Wiktionary's Vietnamese translations cover only part of the words and are
-  often per word rather than per sense, so many basic senses will have no Vietnamese
-  meaning at launch. The first build's report states the share of senses with Vietnamese;
+- **Known risk:** even with Vietnamese Wiktionary, some senses will have no Vietnamese
+  meaning, or one matched to the wrong English sense, at launch (coverage not yet measured:
+  this environment could not reach the sources). The first build's report states the share of senses with Vietnamese;
   if it is low, the owner may choose to run AI on the ~1,000–2,000 most frequent words
   before launch (owner's decision after the report).
 - A sense with `reviewed = 0` shows a small, quiet "chưa duyệt" label next to its Vietnamese
