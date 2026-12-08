@@ -62,8 +62,9 @@ def test_single_sense_gets_vi_wiktionary_glosses():
 def test_unmatched_vi_becomes_general_meaning():
     entry = RawEntry("bank", "noun", [_sense("bank", "noun", "money place"), _sense("bank", "noun", "edge")])
     [merged] = _merge(_selection(entry), vi={"bank|noun": ["bờ (sông, hồ)", "ngân hàng"]})
-    assert merged.meaning_vi == "bờ (sông, hồ); ngân hàng"
-    assert all(s.meaning_vi is None for s in merged.senses)
+    assert merged.senses[0].meaning_vi == "bờ (sông, hồ)"
+    assert merged.senses[1].meaning_vi is None
+    assert merged.meaning_vi == "ngân hàng"
 
 
 def test_tatoeba_on_sense_only_when_single_sense():
@@ -116,3 +117,11 @@ def test_vi_wiktionary_gloss_preferred_when_it_matches_a_sense():
     assert meanings[senses[0].source_id] == "ngân hàng, nhà băng"
     assert meanings[senses[1].source_id] == "bờ (sông, hồ)"
     assert general == "đê"
+
+
+def test_first_sense_takes_first_unused_vi_gloss_by_order():
+    senses = [_sense("good", "noun", "the opposite of evil"), _sense("good", "noun", "merchandise", vi=["hàng hoá"])]
+    meanings, general = assign_vi(senses, ["điều thiện, điều tốt", "lợi ích", "hàng hoá"])
+    assert meanings[senses[0].source_id] == "điều thiện, điều tốt"
+    assert meanings[senses[1].source_id] == "hàng hoá"
+    assert general == "lợi ích"

@@ -26,7 +26,9 @@ def assign_vi(senses: list[SourceSense], vi_glosses: list[str]) -> tuple[dict[st
     """Returns Vietnamese meanings per source_id and the leftover general meaning.
 
     A Vietnamese Wiktionary gloss that contains one of a sense's translation-table words is
-    tied to that sense and preferred over the table; otherwise the table is used.
+    tied to that sense and preferred over the table; otherwise the table is used. A first
+    sense still without a meaning takes the first unused gloss, as both lists put the main
+    sense first.
     """
     rest = _unique(vi_glosses)
     matched: dict[str, list[str]] = {}
@@ -47,5 +49,7 @@ def assign_vi(senses: list[SourceSense], vi_glosses: list[str]) -> tuple[dict[st
     if len(senses) == 1 and senses[0].source_id not in meanings and rest:
         meanings[senses[0].source_id] = "; ".join(rest[:SINGLE_SENSE_GLOSSES])
         rest = rest[SINGLE_SENSE_GLOSSES:]
+    elif senses and senses[0].source_id not in meanings and rest:
+        meanings[senses[0].source_id] = rest.pop(0)
     general = "; ".join(rest[:MAX_GENERAL_GLOSSES])
     return meanings, general or None
