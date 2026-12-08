@@ -2,1256 +2,6 @@
  "chunk": "0038",
  "items": [
   {
-   "key": "focus|noun",
-   "headword": "focus",
-   "pos": "noun",
-   "cefr": "B2",
-   "senses": [
-    {
-     "source_id": "e6f6c55893014628",
-     "gloss": "A point at which reflected or refracted rays of light converge",
-     "tags": [
-      "countable"
-     ],
-     "examples": [
-      "The heat of sunlight at the focus of a magnifying glass can easily set dry leaves on fire."
-     ],
-     "vi_candidates": [
-      "tiêu điểm"
-     ]
-    },
-    {
-     "source_id": "576c1f2521681794",
-     "gloss": "A point of a conic at which rays reflected from a curve or surface converge",
-     "tags": [
-      "countable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "0108fa22b65d3cb3",
-     "gloss": "The fact of the convergence of light on the photographic medium",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "Unfortunately, the license plate is out of focus in this image."
-     ],
-     "vi_candidates": [
-      "tiêu điểm"
-     ]
-    },
-    {
-     "source_id": "67e311182425dc98",
-     "gloss": "The quality of the convergence of light on the photographic medium",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "During this scene, the boy’s face shifts subtly from soft focus into sharp focus."
-     ],
-     "vi_candidates": [
-      "tính rõ nét"
-     ]
-    },
-    {
-     "source_id": "fb282a6db6576c93",
-     "gloss": "Concentration of attention",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "I believe I can bring the high degree of focus required for this important job."
-     ],
-     "vi_candidates": [
-      "trọng tâm"
-     ]
-    },
-    {
-     "source_id": "e6404efaf2ff3457",
-     "gloss": "Something to which activity, attention or interest is primarily directed",
-     "tags": [
-      "countable"
-     ],
-     "examples": [
-      "My studies are my main focus right now."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "498d2f27e66c9f3b",
-     "gloss": "The exact point of where an earthquake occurs, in three dimensions (underneath the epicentre)",
-     "tags": [
-      "countable"
-     ],
-     "examples": [
-      "The earthquake's focus was at exactly 37 degrees north, 18 degrees south, seventy five meters below the ground."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b2eedd1ee2f38cfc",
-     "gloss": "The status of being the currently active element in a user interface, often indicated by a visual highlight",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [
-      "Text entered at the keyboard or pasted from a clipboard is sent to the component which currently has the focus."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "trung tâm, trọng điểm tâm; ổ bệnh",
-   "tatoeba": [
-    {
-     "en": "Tom tried to focus on the task at hand.",
-     "vi": "Tom phải tập trung và việc hiện tại phải làm."
-    }
-   ]
-  },
-  {
-   "key": "focus|verb",
-   "headword": "focus",
-   "pos": "verb",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "52dd33932efa82b7",
-     "gloss": "To cause (rays of light, etc) to converge at a single point",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "làm tụ vào"
-     ]
-    },
-    {
-     "source_id": "37d0ef6776333f88",
-     "gloss": "To adjust (a lens, an optical instrument) in order to position an image with respect to the focal plane",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "You'll need to focus the microscope carefully in order to capture the full detail of this surface."
-     ],
-     "vi_candidates": [
-      "điều chỉnh tiêu điểm",
-      "điều chỉnh tiêu điểm (của thần kinh)"
-     ]
-    },
-    {
-     "source_id": "29950edf6dd07aee",
-     "gloss": "To adjust itself or be adjusted such that light from a scene converges appropriately to create a clear image",
-     "tags": [
-      "intransitive",
-      "usually"
-     ],
-     "examples": [
-      "I can't get the lens to focus.",
-      "The camera focuses automatically on the subject's eyes."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "4b3f04eae7caa5f1",
-     "gloss": "To direct attention, effort, or energy to a particular audience or task",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "The president focused her remarks on the newcomers."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c6defeb8f23431a6",
-     "gloss": "To concentrate one’s attention",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "If you're going to beat your competitors, you need to focus."
-     ],
-     "vi_candidates": [
-      "tập trung"
-     ]
-    },
-    {
-     "source_id": "736e9d33d39c1938",
-     "gloss": "To concentrate one's attention on something; to have as one's central point of interest, concern, etc",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "I have to focus on my work."
-     ],
-     "vi_candidates": [
-      "tập trung"
-     ]
-    },
-    {
-     "source_id": "0f29241a6b69cf1d",
-     "gloss": "To transfer the input focus to (a visual element), so that it receives subsequent input",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "The text box won't receive the user's keystrokes unless you explicitly focus it."
-     ],
-     "vi_candidates": [
-      "đặt tiêu điểm",
-      "đưa tiêu điểm"
-     ]
-    },
-    {
-     "source_id": "9ac0dd3f9952e856",
-     "gloss": "To aggregate figures of accounts",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "làm nổi bật; tập trung; tụ vào tiêu điểm; tập trung vào một điểm",
-   "tatoeba": [
-    {
-     "en": "Tom tried to focus on the task at hand.",
-     "vi": "Tom phải tập trung và việc hiện tại phải làm."
-    }
-   ]
-  },
-  {
-   "key": "hi|intj",
-   "headword": "hi",
-   "pos": "intj",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "44ccde6c93914fde",
-     "gloss": "A friendly, informal, casual greeting said upon someone's arrival",
-     "tags": [],
-     "examples": [
-      "Hi, how are you?",
-      "I just dropped by to say “hi”."
-     ],
-     "vi_candidates": [
-      "này!, ê! (gọi, chào)"
-     ]
-    },
-    {
-     "source_id": "10c0ee30fd2dca49",
-     "gloss": "An exclamation to call attention",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8ff7bd0d3f2092f7",
-     "gloss": "Expressing wonder or derision",
-     "tags": [],
-     "examples": [
-      "How did he do that, hi?",
-      "That’s mad, hi!"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "hi|noun",
-   "headword": "hi",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e764eaa548c3606b",
-     "gloss": "The word \"hi\" used as a greeting",
-     "tags": [],
-     "examples": [
-      "I didn't even get a hi."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "husband|noun",
-   "headword": "husband",
-   "pos": "noun",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "bf00ac420c852042",
-     "gloss": "A man in a marriage or marital relationship, especially in relation to his spouse",
-     "tags": [],
-     "examples": [
-      "You should start dating so you can find a suitable husband."
-     ],
-     "vi_candidates": [
-      "người chồng"
-     ]
-    },
-    {
-     "source_id": "3cdb452a52bdd899",
-     "gloss": "A manager of property; one who has the care of another's belongings, owndom, or interests; a steward; an economist",
-     "tags": [
-      "UK"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "4732b373ef280a12",
-     "gloss": "The master of a house; the head of a family; a householder",
-     "tags": [
-      "dated"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "f447a0340b40f25a",
-     "gloss": "A tiller of the ground; a husbandman",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "34c727a1b68b01ca",
-     "gloss": "The male of a pair of animals",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "chồng"
-     ]
-    },
-    {
-     "source_id": "ce2a32fbe220603e",
-     "gloss": "A large cushion with arms meant to support a person in the sitting position",
-     "tags": [],
-     "examples": [
-      "While reading her book, Sally leaned back against her husband, wishing it were the human kind."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "người quản lý, người trông nom (việc chi tiêu... ); người làm ruộng",
-   "tatoeba": [
-    {
-     "en": "I don't have a husband.",
-     "vi": "Tôi không có chồng."
-    },
-    {
-     "en": "We are husband and wife.",
-     "vi": "Chúng ta là vợ chồng."
-    },
-    {
-     "en": "Mary lied to her husband.",
-     "vi": "Mary nói dối chồng cô ấy."
-    }
-   ]
-  },
-  {
-   "key": "husband|verb",
-   "headword": "husband",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "d95b01f9ed342a19",
-     "gloss": "To manage or administer carefully and frugally; use to the best advantage; economise",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "tiết kiệm, dành dụm; khéo sử dụng"
-     ]
-    },
-    {
-     "source_id": "6e68457ffd02025d",
-     "gloss": "To conserve",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "1719, Daniel Defoe, Robinson Crusoe\n...I found pens, ink, and paper, and I husbanded them to the utmost; and I shall show that while my ink lasted, I kept things very exact, but after that was gone I could not, for I could not make any ink by any means that I could devise."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "f63d751362154d85",
-     "gloss": "To engage or act as a husband to; assume the care of or responsibility for; accept as one's own",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": ", (đùa cợt) gả chồng; lấy, cưới (vợ); cày cấy (ruộng đất)",
-   "tatoeba": [
-    {
-     "en": "I don't have a husband.",
-     "vi": "Tôi không có chồng."
-    },
-    {
-     "en": "We are husband and wife.",
-     "vi": "Chúng ta là vợ chồng."
-    },
-    {
-     "en": "Mary lied to her husband.",
-     "vi": "Mary nói dối chồng cô ấy."
-    }
-   ]
-  },
-  {
-   "key": "ice|noun",
-   "headword": "ice",
-   "pos": "noun",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "c2a036d0795475d4",
-     "gloss": "Water in frozen (solid) form",
-     "tags": [
-      "uncountable",
-      "usually"
-     ],
-     "examples": [
-      "He said, “Where we’re at right now was back in 2008 all covered with ice. From here to there at the side, the glacier shrank about 20 to 30 meters.”",
-      "1882, Popular Science Monthly (volume 20), \"The Freezing of a Salt Lake\"\nIt has always been difficult to explain how ice is formed on the surface of oceans while the temperature of maximum density is lower than that of cogelation, and the observations on this lake were instituted in the hope that they might throw light upon the subject."
-     ],
-     "vi_candidates": [
-      "băng",
-      "đá",
-      "băng nước đá"
-     ]
-    },
-    {
-     "source_id": "f7a43608bb7090e9",
-     "gloss": "Any frozen volatile chemical, such as ammonia or carbon dioxide",
-     "tags": [
-      "uncountable",
-      "usually"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "36f3fa01963aef6b",
-     "gloss": "Any volatile chemical, such as water, ammonia, or carbon dioxide, not necessarily in solid form, when discussing the composition of e.g. a planet as an ice giant vs a gas giant",
-     "tags": [
-      "uncountable",
-      "usually"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5634d965b1c71b57",
-     "gloss": "Something having an extreme coldness of manner",
-     "tags": [
-      "figuratively",
-      "uncountable",
-      "usually"
-     ],
-     "examples": [
-      "a heart of ice"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "789dd01955d04afe",
-     "gloss": "Something, such as awkwardness, that prevents open social interaction",
-     "tags": [
-      "figuratively",
-      "uncountable",
-      "usually"
-     ],
-     "examples": [
-      "break the ice"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "0333ac21d6b3baa5",
-     "gloss": "The area where a game of ice hockey is played",
-     "tags": [
-      "uncountable",
-      "usually"
-     ],
-     "examples": [
-      "2006, CBC, Finland, Sweden 'the dream final', February 26 2002,\nThe neighbouring countries have enjoyed many great battles on the ice. They last met for gold at the 1998 world championship, won by Sweden. Three years earlier, Finland bested Sweden for the only world title in its history."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "9e775b37274ca22f",
-     "gloss": "Ice cream",
-     "tags": [
-      "UK",
-      "dated",
-      "uncountable",
-      "usually"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "d1d862ea83bd4954",
-     "gloss": "A frozen dessert made of fruit juice, water and sugar",
-     "tags": [
-      "countable",
-      "uncountable",
-      "usually"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "kem; , (từ lóng) kim cương; thái độ trịnh trọng lạnh lùng; , (từ lóng) tiền đấm mõm cho cảnh sát (của bọn buôn lậu)",
-   "tatoeba": [
-    {
-     "en": "Everybody likes ice cream.",
-     "vi": "Mọi người đều thích kem."
-    },
-    {
-     "en": "It's as cold as ice.",
-     "vi": "Lạnh như băng vậy."
-    },
-    {
-     "en": "I ate ice cream, too.",
-     "vi": "Tôi cũng đã ăn kem."
-    }
-   ]
-  },
-  {
-   "key": "ice|verb",
-   "headword": "ice",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "86c37e37eeaf8918",
-     "gloss": "To become ice; to freeze",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "làm đóng băng, làm đông lại"
-     ]
-    },
-    {
-     "source_id": "3f925f932c98908d",
-     "gloss": "To cool with ice, as an injured body part or a beverage",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e462c776f5ce8319",
-     "gloss": "To make icy; to freeze",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "The bridge ices before the road."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6115ab2f201a0143",
-     "gloss": "To cover with icing (frosting made of sugar and milk or white of egg); to frost; as cakes, tarts, etc",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "784993bc8857a0a3",
-     "gloss": "To put out a team for a match",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "Milton Keynes have yet to ice a team this season"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "853e65b9d745a1ab",
-     "gloss": "To shoot the puck the length of the playing surface, causing a stoppage in play called icing",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "If the Bruins ice the puck, the faceoff will be in their own zone."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "69792140c4543896",
-     "gloss": "To murder",
-     "tags": [
-      "slang",
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8869d1173323b5ff",
-     "gloss": "To defeat decisively",
-     "tags": [
-      "slang",
-      "transitive"
-     ],
-     "examples": [
-      "Despite his vulnerabilities, Clinton managed to ice Dole in his 1996 reelection campaign for President."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "phủ băng; ướp nước đá, ướp lạnh (rượu... ); phủ một lượt đường cô (mặt bánh); cho (một đội bóng gậy cong trên băng) ra đấu",
-   "tatoeba": [
-    {
-     "en": "Everybody likes ice cream.",
-     "vi": "Mọi người đều thích kem."
-    },
-    {
-     "en": "It's as cold as ice.",
-     "vi": "Lạnh như băng vậy."
-    },
-    {
-     "en": "I ate ice cream, too.",
-     "vi": "Tôi cũng đã ăn kem."
-    }
-   ]
-  },
-  {
-   "key": "individual|adj",
-   "headword": "individual",
-   "pos": "adj",
-   "cefr": "B1",
-   "senses": [
-    {
-     "source_id": "d0cfbcb00428293b",
-     "gloss": "Relating to a single person or thing as opposed to more than one",
-     "tags": [],
-     "examples": [
-      "Near-synonyms: individuated, solitary, self-standing, freestanding",
-      "As we can't print them all together, the individual pages will have to be printed one by one."
-     ],
-     "vi_candidates": [
-      "riêng, riêng lẻ, cá nhân"
-     ]
-    },
-    {
-     "source_id": "d462d2d68eb43435",
-     "gloss": "Intended for a single person as opposed to more than one person",
-     "tags": [],
-     "examples": [
-      "individual personal pension",
-      "individual cream cakes"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e9ee27ecf44ca9ab",
-     "gloss": "Not divisible without losing its identity",
-     "tags": [],
-     "examples": [
-      "Near-synonyms: unatomizable, indivisible, undividable"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "độc đáo, riêng biệt, đặc biệt",
-   "tatoeba": []
-  },
-  {
-   "key": "individual|noun",
-   "headword": "individual",
-   "pos": "noun",
-   "cefr": "B2",
-   "senses": [
-    {
-     "source_id": "aacad8b0a4a91700",
-     "gloss": "A person considered alone, rather than as belonging to a group of people",
-     "tags": [],
-     "examples": [
-      "He is an unusual individual."
-     ],
-     "vi_candidates": [
-      "cá nhân",
-      "cá thể",
-      "cá nhân; người; cá thể"
-     ]
-    },
-    {
-     "source_id": "8a33a4b6db2cd550",
-     "gloss": "A single physical human being as a legal subject, as opposed to a legal person such as a corporation",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "739021b3ec4b606f",
-     "gloss": "An object, be it a thing or an agent, as contrasted to a class",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bc92c5aba3e882ac",
-     "gloss": "An element belonging to a population",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "vật riêng lẻ",
-   "tatoeba": []
-  },
-  {
-   "key": "interesting|adj",
-   "headword": "interesting",
-   "pos": "adj",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "39788529bc5e72b8",
-     "gloss": "Arousing or holding the attention or interest of someone",
-     "tags": [],
-     "examples": [
-      "Cricket is not interesting to watch.",
-      "Comics were just another form of entertainment to me, but it got to be more and more interesting every day."
-     ],
-     "vi_candidates": [
-      "thú vị",
-      "hay",
-      "làm quan tâm, làm chú ý, thú vị, hấp dẫn"
-     ]
-    },
-    {
-     "source_id": "8e222fe1e83c5803",
-     "gloss": "Pregnant. (used with situation and condition)",
-     "tags": [
-      "euphemistic"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Reading books is interesting.",
-     "vi": "Đọc sách thì rất thú vị."
-    },
-    {
-     "en": "That's interesting, isn't it?",
-     "vi": "Cái này hay mà, đúng không?"
-    },
-    {
-     "en": "That's an interesting hypothesis.",
-     "vi": "Đó là một giả thuyết thú vị."
-    }
-   ]
-  },
-  {
-   "key": "join|noun",
-   "headword": "join",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "89115f2a7d798606",
-     "gloss": "An act of joining or the state of being joined; a junction or joining",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "chỗ nối, điểm nối, đường nối"
-     ]
-    },
-    {
-     "source_id": "dfb8db492916cebd",
-     "gloss": "An intersection of piping or wiring; an interconnect",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "599b9724ce94ec60",
-     "gloss": "An intersection of data in two or more database tables",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "11d8e970cb042271",
-     "gloss": "The act of joining something, such as a network",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bd987bfd84cf99a7",
-     "gloss": "The lowest upper bound, an operation between pairs of elements in a lattice, denoted by the symbol ∨",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "aa5e56dc791295ef",
-     "gloss": "The smallest linear space containing both of two given linear spaces",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "\"Can I join you?\" \"Sure.\"",
-     "vi": "\"Tôi tham gia với được không?\" \"Được thôi.\""
-    },
-    {
-     "en": "Tom will join us shortly.",
-     "vi": "Tom sẽ tham gia cùng mình sớm thôi."
-    },
-    {
-     "en": "Tom is going to join our club.",
-     "vi": "Tom sẽ tham gia câu lạc bộ của chúng ta."
-    }
-   ]
-  },
-  {
-   "key": "join|verb",
-   "headword": "join",
-   "pos": "verb",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "a35952fc9f826538",
-     "gloss": "To connect or combine into one; to put together",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "The plumber joined the two ends of the broken pipe.",
-      "We joined our efforts to get an even better result."
-     ],
-     "vi_candidates": [
-      "nối lại, chắp, ghép, buộc (cái nọ vào cái kia)"
-     ]
-    },
-    {
-     "source_id": "6b9ffb0a78ac4bf9",
-     "gloss": "To come together; to meet",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "Parallel lines never join.",
-      "These two rivers join in about 80 miles."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "977ca3f26bc763c5",
-     "gloss": "To enter into association or alliance, to unite in a common purpose",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "858a8be79040b807",
-     "gloss": "To start working on or participating in a project",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "He joined season 2 of the television show."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "47a6cd51ce06fc1a",
-     "gloss": "To come into the company of",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "I will join you in watching the football game as soon as I have finished my work."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c14aaa54d6de862b",
-     "gloss": "To become a member of",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "Many children join a sports club.",
-      "Most politicians have joined a party."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "858882d38f550d79",
-     "gloss": "To produce an intersection of data in two or more database tables",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "By joining the Customer table on the Product table, we can show each customer's name alongside the products they have ordered."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "2939401acea80fb8",
-     "gloss": "To unite in marriage",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "nối liền; thắt chặt, hợp nhất, kết hợp, liên hiệp; kết giao, kết thân; gia nhập, nhập vào, vào; tiếp với, gặp; đổ vào (con sông)",
-   "tatoeba": [
-    {
-     "en": "\"Can I join you?\" \"Sure.\"",
-     "vi": "\"Tôi tham gia với được không?\" \"Được thôi.\""
-    },
-    {
-     "en": "Tom will join us shortly.",
-     "vi": "Tom sẽ tham gia cùng mình sớm thôi."
-    },
-    {
-     "en": "Tom is going to join our club.",
-     "vi": "Tom sẽ tham gia câu lạc bộ của chúng ta."
-    }
-   ]
-  },
-  {
-   "key": "leading|adj",
-   "headword": "leading",
-   "pos": "adj",
-   "cefr": "B1",
-   "senses": [
-    {
-     "source_id": "32508f8834ec3759",
-     "gloss": "Providing guidance or direction",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "Avoid leading questions if you really want the truth."
-     ],
-     "vi_candidates": [
-      "lãnh đạo, hướng dẫn, dẫn đầu"
-     ]
-    },
-    {
-     "source_id": "965635bc4ed4cc3b",
-     "gloss": "Ranking first",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "He is a leading supplier of plumbing supplies in the county."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "05df14bc0c144f55",
-     "gloss": "Occurring in advance; preceding",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "The stock market can be a leading economic indicator."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "chủ đạo, chính, quan trọng",
-   "tatoeba": []
-  },
-  {
-   "key": "leading|noun",
-   "headword": "leading",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "7fafd30329740a00",
-     "gloss": "An act by which one is led or guided",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "sự lãnh đạo, sự hướng dẫn, sự dẫn đầu"
-     ]
-    },
-    {
-     "source_id": "059c0adbe6f81dd4",
-     "gloss": "Vertical space added between lines; line spacing",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "thế lực, ảnh hưởng",
-   "tatoeba": []
-  },
-  {
-   "key": "loved|adj",
-   "headword": "loved",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "dfe968406084e58c",
-     "gloss": "Being the object of love",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "thân ái; yêu quý"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "I loved that house.",
-     "vi": "Tôi yêu căn nhà đó."
-    },
-    {
-     "en": "She still loved him.",
-     "vi": "Cô ấy vẫn yêu anh ta."
-    },
-    {
-     "en": "I truly loved her.",
-     "vi": "Tôi thực sự yêu cô ấy."
-    }
-   ]
-  },
-  {
-   "key": "message|noun",
-   "headword": "message",
-   "pos": "noun",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "92df691f38040627",
-     "gloss": "A communication, or what is communicated; any concept or information conveyed",
-     "tags": [],
-     "examples": [
-      "We've just received an urgent message from the President.",
-      "He received a message telling him to update his laptop."
-     ],
-     "vi_candidates": [
-      "tin nhắn",
-      "tin nhắn, thư tín, điện, thông báo, thông điệp"
-     ]
-    },
-    {
-     "source_id": "ecbb9127382a1808",
-     "gloss": "An errand",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "d32a5aeff8509f0c",
-     "gloss": "An errand to a shop, a shopping expedition; an item of shopping; (in plural) groceries",
-     "tags": [
-      "Caribbean",
-      "Ireland",
-      "New-Zealand",
-      "Scotland",
-      "in-plural"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "60ad165327ed9af7",
-     "gloss": "An underlying theme or conclusion to be drawn from something",
-     "tags": [],
-     "examples": [
-      "The main message of the novel is that time heals all wounds."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "việc uỷ thác, việc giao làm, việc sai làm; lời truyền lại, lời tiên báo (của thần, nhà tiên tri... )",
-   "tatoeba": [
-    {
-     "en": "I relayed the message to her.",
-     "vi": "Tôi đã chuyển tin nhắn cho cô ta."
-    },
-    {
-     "en": "Tom left a message, but Mary didn't call back.",
-     "vi": "Tom đã để lại lời nhắn nhưng Mary vẫn không gọi lại."
-    }
-   ]
-  },
-  {
-   "key": "message|verb",
-   "headword": "message",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "9d8047d0bd23459e",
-     "gloss": "To send a message to; to transmit a message to, e.g. as text via a cell phone",
-     "tags": [],
-     "examples": [
-      "Just message me for directions.",
-      "I messaged her about the concert."
-     ],
-     "vi_candidates": [
-      "báo bằng thư"
-     ]
-    },
-    {
-     "source_id": "42c654cbfe110418",
-     "gloss": "To send (something) as a message; usually refers to electronic messaging",
-     "tags": [],
-     "examples": [
-      "She messaged me the information yesterday.",
-      "Please message the final report by fax."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "685a346e61d34b3f",
-     "gloss": "To send a message or messages; to be capable of sending messages",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "We've implemented a new messaging service.",
-      "The runaway computer program was messaging non-stop."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "đưa tin, đánh điện",
-   "tatoeba": [
-    {
-     "en": "I relayed the message to her.",
-     "vi": "Tôi đã chuyển tin nhắn cho cô ta."
-    },
-    {
-     "en": "Tom left a message, but Mary didn't call back.",
-     "vi": "Tom đã để lại lời nhắn nhưng Mary vẫn không gọi lại."
-    }
-   ]
-  },
-  {
-   "key": "miles|adv",
-   "headword": "miles",
-   "pos": "adv",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "d942b09cb0ef09d3",
-     "gloss": "much; a lot (used to emphasise a comparative)",
-     "tags": [
-      "informal",
-      "not-comparable"
-     ],
-     "examples": [
-      "Her new paintings are miles better than her older ones."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "We live about three miles above this bridge.",
-     "vi": "Chúng tôi sống cách khoảng ba dặm phía trên cây cầu này."
-    },
-    {
-     "en": "A cheetah can run as fast as 70 miles per hour.",
-     "vi": "Một con báo cheetah có thể chạy nhanh 20 dặm một giờ."
-    },
-    {
-     "en": "The post office is about three miles past the high school.",
-     "vi": "Bưu điện cách trường trung học khoảng ba dặm."
-    }
-   ]
-  },
-  {
-   "key": "nearly|adv",
-   "headword": "nearly",
-   "pos": "adv",
-   "cefr": "A2",
-   "senses": [
-    {
-     "source_id": "12205cf7d69817a2",
-     "gloss": "In close approximation; almost, virtually",
-     "tags": [],
-     "examples": [
-      "He left a nearly full beer on the bar.",
-      "I nearly didn't go to work yesterday."
-     ],
-     "vi_candidates": [
-      "gần",
-      "gần như",
-      "gần, sắp, suýt"
-     ]
-    },
-    {
-     "source_id": "a7b678effa6a5135",
-     "gloss": "With close relation; intimately",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6ed86ef5171b00a6",
-     "gloss": "Closely, in close proximity",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5aac1660a5d5b3a8",
-     "gloss": "Stingily",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "mặt thiết, sát",
-   "tatoeba": [
-    {
-     "en": "It was nearly midnight.",
-     "vi": "Giờ cũng gần nửa đêm rồi."
-    }
-   ]
-  },
-  {
    "key": "particular|adj",
    "headword": "particular",
    "pos": "adj",
@@ -1265,9 +15,7 @@
       "I couldn't find the particular model you asked for, but I hope this one will do.",
       "We knew it was named after John Smith, but nobody knows which particular John Smith."
      ],
-     "vi_candidates": [
-      "đặc biệt, đặc thù; cá biệt, riêng biệt"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "fc521a4af3d4e5f7",
@@ -1335,7 +83,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tường tận, tỉ mỉ, chi tiết; kỹ lưỡng, cặn kẽ, câu nệ đến từng chi tiết; khó tính, khảnh, cảnh vẻ (trong cách ăn mặc... )",
+   "vi_general": "đặc biệt, đặc thù; cá biệt, riêng biệt; tường tận, tỉ mỉ, chi tiết; kỹ lưỡng, cặn kẽ, câu nệ đến từng chi tiết; khó tính, khảnh, cảnh vẻ (trong cách ăn mặc... )",
    "tatoeba": [
     {
      "en": "Are these books in any particular order?",
@@ -1358,9 +106,7 @@
      "gloss": "A small individual part of something larger; a detail, a point",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "chi tiết"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "9018a5aa56453f49",
@@ -1372,7 +118,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đặc biệt đặc thù; bản tường thuật chi tiết",
+   "vi_general": "chi tiết; đặc biệt đặc thù; bản tường thuật chi tiết",
    "tatoeba": [
     {
      "en": "Are these books in any particular order?",
@@ -1690,9 +436,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "cắt, chia ra từng phần, sắp xếp thành từng nhóm, phân chia ra thành đoạn, phân chia thành khu vực"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "72fcb6d508a1ef4f",
@@ -1727,7 +471,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "cắt, chia ra từng phần, sắp xếp thành từng nhóm, phân chia ra thành đoạn, phân chia thành khu vực",
    "tatoeba": []
   },
   {
@@ -1788,13 +532,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "6fc4e0c0bc70d237",
-     "gloss": "A piece of metal type used to print one letter, character, or symbol in a particular size and style",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "97d82e0f9aa64000",
      "gloss": "A type",
      "tags": [],
@@ -1833,9 +570,7 @@
      "examples": [
       "Sort the letters in those bags into a separate pile for each language."
      ],
-     "vi_candidates": [
-      "lựa chọn, sắp xếp, phân loại"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "8e2935a8a975a9e8",
@@ -1909,7 +644,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "phù hợp, thích hợp",
+   "vi_general": "lựa chọn, sắp xếp, phân loại; phù hợp, thích hợp",
    "tatoeba": [
     {
      "en": "What sort of man is Tom?",
@@ -2059,9 +794,7 @@
      "examples": [
       "The Ferrari was speeding along the road."
      ],
-     "vi_candidates": [
-      "làm cho đi mau, tăng tốc độ; xúc tiến, đẩy mạnh"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "4744cb98bc4e8f92",
@@ -2108,7 +841,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "điều chỉnh tốc độ; làm cho đi theo một tốc độ nhất định; bắn mạnh; giúp (ai) thành công; đi nhanh, chạy nhanh",
+   "vi_general": "làm cho đi mau, tăng tốc độ; xúc tiến, đẩy mạnh; điều chỉnh tốc độ; làm cho đi theo một tốc độ nhất định; bắn mạnh; giúp (ai) thành công",
    "tatoeba": []
   },
   {
@@ -2722,9 +1455,7 @@
       "Consider that we’ve had three major events and the year has hardly begun.",
       "How can you know everything about everything, if you won't consider any dissent?"
      ],
-     "vi_candidates": [
-      "cân nhắc, xem xét, suy xét, suy nghĩ"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "46eba4672df121ce",
@@ -2802,7 +1533,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "để ý đến, quan tâm đến, lưu ý đến; xem như, coi như; có ý kiến là",
+   "vi_general": "cân nhắc, xem xét, suy xét, suy nghĩ; để ý đến, quan tâm đến, lưu ý đến; xem như, coi như; có ý kiến là",
    "tatoeba": [
     {
      "en": "Tom considers himself good-looking.",
@@ -3156,6 +1887,27 @@
       "He lives next door but one (= two houses from mine)."
      ],
      "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "next-door|adj",
+   "headword": "next-door",
+   "pos": "adj",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "8cb23610ea416abd",
+     "gloss": "that occupies an adjacent place, especially the building immediately to the left or right",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [],
+     "vi_candidates": [
+      "ngay bên cạnh, kế bên; sát vách"
+     ]
     }
    ],
    "vi_general": null,
@@ -3705,9 +2457,7 @@
       "intransitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "chảy nhỏ giọt, rơi nhỏ giọt; nhỏ giọt ráo nước"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "9517b24347a0b68c",
@@ -3789,7 +2539,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "rơi, rớt xuống, gục xuống; tình cờ thốt ra, tình cờ nói ra; thôi ngừng lại, dừng lại, đứt đoạn; sụt, giảm, hạ; lắng xuống",
+   "vi_general": "chảy nhỏ giọt, rơi nhỏ giọt; nhỏ giọt ráo nước; rơi, rớt xuống, gục xuống; tình cờ thốt ra, tình cờ nói ra; thôi ngừng lại, dừng lại, đứt đoạn",
    "tatoeba": [
     {
      "en": "Drop the knife.",
@@ -3910,9 +2660,7 @@
      "gloss": "Clearly, openly, frankly, civilly, honestly, favorably, auspiciously, agreeably",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "ngay thẳng, thẳng thắn, không gian lận"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "90c54aacff115b57",
@@ -3924,7 +2672,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đúng, trúng, tốt; lịch sự, lễ phép; vào bản sạch",
+   "vi_general": "ngay thẳng, thẳng thắn, không gian lận; đúng, trúng, tốt; lịch sự, lễ phép; vào bản sạch",
    "tatoeba": [
     {
      "en": "Life's not fair.",
@@ -3943,24 +2691,8 @@
    "cefr": "B1",
    "senses": [
     {
-     "source_id": "d0b51642f8cf272c",
-     "gloss": "Something which is fair (in various senses of the adjective)",
-     "tags": [],
-     "examples": [
-      "When will we learn to distinguish between the fair and the foul?"
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "ba9ee5506a6f1838",
      "gloss": "A community gathering to celebrate and exhibit local achievements",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c4700cb7a414248e",
-     "gloss": "A fair woman; a sweetheart",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -3990,6 +2722,22 @@
       "The whole town was at the fair, young and old, rich and poor."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "d0b51642f8cf272c",
+     "gloss": "Something which is fair (in various senses of the adjective)",
+     "tags": [],
+     "examples": [
+      "When will we learn to distinguish between the fair and the foul?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c4700cb7a414248e",
+     "gloss": "A fair woman; a sweetheart",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -4017,9 +2765,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "trở nên đẹp (thời tiết)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "50348b707aba9fa1",
@@ -4058,7 +2804,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "viết vào bản sạch, viết lại cho sạch; ghép vào bằng mặt, ghép cho phẳng, ghép cho đều (những phiến gỗ đóng tàu... )",
+   "vi_general": "trở nên đẹp (thời tiết); viết vào bản sạch, viết lại cho sạch; ghép vào bằng mặt, ghép cho phẳng, ghép cho đều (những phiến gỗ đóng tàu... )",
    "tatoeba": [
     {
      "en": "Life's not fair.",
@@ -4191,9 +2937,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "đặt chân lên"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b4ba154b9afd08d2",
@@ -4247,7 +2991,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thay bàn chân cho; khâu bàn chân cho (bít tất); thanh toán (hoá đơn); cộng, cộng gộp; đi bộ",
+   "vi_general": "đặt chân lên; thay bàn chân cho; khâu bàn chân cho (bít tất); thanh toán (hoá đơn); cộng, cộng gộp",
    "tatoeba": [
     {
      "en": "Your feet are filthy.",
@@ -4365,16 +3109,6 @@
      ]
     },
     {
-     "source_id": "40c2c7fe83c82dd7",
-     "gloss": "To skip or trip along smartly; to go quickly",
-     "tags": [
-      "Scotland",
-      "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "61f3a064b5b10ef9",
      "gloss": "To contain a hyperlink to another page",
      "tags": [
@@ -4432,6 +3166,16 @@
      "tags": [
       "slang",
       "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "40c2c7fe83c82dd7",
+     "gloss": "To skip or trip along smartly; to go quickly",
+     "tags": [
+      "Scotland",
+      "intransitive"
      ],
      "examples": [],
      "vi_candidates": []
@@ -4533,9 +3277,7 @@
      "gloss": "A thing capable of being affirmed; something real or actual",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "điều xác thực, điều có thực"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "53e636433aa69ed5",
@@ -4589,7 +3331,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "bản dương; cấp nguyên (của tĩnh từ, phó từ); tính từ ở cấp nguyên, phó từ ở cấp nguyên (chưa so sánh)",
+   "vi_general": "điều xác thực, điều có thực; bản dương; cấp nguyên (của tĩnh từ, phó từ); tính từ ở cấp nguyên, phó từ ở cấp nguyên (chưa so sánh)",
    "tatoeba": [
     {
      "en": "Think positive.",
@@ -4598,38 +3340,651 @@
    ]
   },
   {
-   "key": "sale|noun",
-   "headword": "sale",
-   "pos": "noun",
-   "cefr": "A1",
+   "key": "throughout|adv",
+   "headword": "throughout",
+   "pos": "adv",
+   "cefr": null,
    "senses": [
     {
-     "source_id": "ac71299c57e5f5bc",
-     "gloss": "An exchange of goods or services for currency or credit",
+     "source_id": "4c1e110841e90c8d",
+     "gloss": "In every part; everywhere",
      "tags": [
-      "countable",
-      "uncountable"
+      "not-comparable"
      ],
      "examples": [
-      "He celebrated after the sale of company."
+      "The apartment is parqueted throughout except for the kitchen and bathroom."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "26869d161f65ed9f",
+     "gloss": "During an entire period of time, the whole time",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "The fight was excrutiating. Throughout, we maintained our dignity though."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "từ đầu đến cuối, khắp nơi, suốt đời, trên khắp mọi nơi",
+   "tatoeba": []
+  },
+  {
+   "key": "throughout|prep",
+   "headword": "throughout",
+   "pos": "prep",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "3a399151207bec4c",
+     "gloss": "In every part of; all through",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "từ đầu đến cuối, khắp, suốt"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "tour|noun",
+   "headword": "tour",
+   "pos": "noun",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "0e6d1041a542792d",
+     "gloss": "A journey through a particular building, estate, country, etc",
+     "tags": [],
+     "examples": [
+      "On our last holiday to Spain we took a tour of the wine-growing regions."
      ],
      "vi_candidates": [
-      "sự bán",
-      "sự bán; cuộc bán đấu gía; sự bán xon"
+      "du lịch",
+      "lữ hành",
+      "cuộc đi, cuộc đi du lịch"
      ]
     },
     {
-     "source_id": "0aae503b55e28833",
-     "gloss": "The act of putting up for auction to the highest bidder",
+     "source_id": "3f9f73b6b14de779",
+     "gloss": "A guided visit to a particular place, or virtual place",
+     "tags": [],
+     "examples": [
+      "On the company's website, you can take a virtual tour of the headquarters."
+     ],
+     "vi_candidates": [
+      "chuyến du lịch"
+     ]
+    },
+    {
+     "source_id": "f173a20cdbb3402a",
+     "gloss": "A journey through a given list of places, such as by an entertainer performing concerts",
+     "tags": [],
+     "examples": [
+      "Metallica's tour of Europe"
+     ],
+     "vi_candidates": [
+      "chuyến du lịch"
+     ]
+    },
+    {
+     "source_id": "339c6937270b4e34",
+     "gloss": "A street and road race, frequently multiday",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1931e53b02c405e0",
+     "gloss": "A set of competitions which make up a championship",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "71e6fe92d1d5a640",
+     "gloss": "A tour of duty",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "7188f8c468998022",
+     "gloss": "A closed trail",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3c4be70818d00aa7",
+     "gloss": "A tower",
      "tags": [
-      "countable",
-      "uncountable"
+      "dated"
      ],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": "hàng hoá bán, số hàng hoá bán được",
+   "vi_general": "cuộc đi chơi, cuộc đi dạo; cuộc kinh lý",
+   "tatoeba": [
+    {
+     "en": "I'm going to take you on a tour.",
+     "vi": "Tôi sẽ đưa bạn đi tham quan."
+    }
+   ]
+  },
+  {
+   "key": "tour|verb",
+   "headword": "tour",
+   "pos": "verb",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "9bbe340d4e26717d",
+     "gloss": "To make a journey",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "The Rolling Stones were still touring when they were in their seventies."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b69e694edf364fe1",
+     "gloss": "To make a circuit of a place",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "The circuses have been touring Europe for the last few weeks."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "đi, đi du lịch",
+   "tatoeba": [
+    {
+     "en": "I'm going to take you on a tour.",
+     "vi": "Tôi sẽ đưa bạn đi tham quan."
+    }
+   ]
+  },
+  {
+   "key": "welcome|adj",
+   "headword": "welcome",
+   "pos": "adj",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "6b8a10151fe0d875",
+     "gloss": "Whose arrival is a cause of joy; received with gladness; admitted willingly to the house, entertainment, or company",
+     "tags": [],
+     "examples": [
+      "a welcome visitor",
+      "Refugees are welcome in our city!"
+     ],
+     "vi_candidates": [
+      "được hoan nghênh",
+      "được tiếp đi ân cần, được hoan nghênh"
+     ]
+    },
+    {
+     "source_id": "dd4aa4002e4b8375",
+     "gloss": "Producing gladness",
+     "tags": [],
+     "examples": [
+      "a welcome turn of events;  welcome news"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ced7bc132296cf50",
+     "gloss": "Followed by to: free to have or enjoy gratuitously",
+     "tags": [],
+     "examples": [
+      "You are welcome to the use of my library."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "hay, dễ chịu, thú vị",
+   "tatoeba": [
+    {
+     "en": "You're always welcome here.",
+     "vi": "Bạn luôn được chào đón ở đây."
+    },
+    {
+     "en": "\"Thank you.\" \"You're welcome.\"",
+     "vi": "\"Cám ơn.\" \"Không có chi.\""
+    },
+    {
+     "en": "I'm sure you'll be welcome.",
+     "vi": "Tôi chắc rằng bạn sẽ được chào đón."
+    }
+   ]
+  },
+  {
+   "key": "welcome|intj",
+   "headword": "welcome",
+   "pos": "intj",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "60c502ddf002276e",
+     "gloss": "Greeting given upon someone's arrival",
+     "tags": [],
+     "examples": [
+      "Welcome to the life of Electra Heart!"
+     ],
+     "vi_candidates": [
+      "xin chào",
+      "chào",
+      "hoan nghênh",
+      "hoan nghênh!"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "You're always welcome here.",
+     "vi": "Bạn luôn được chào đón ở đây."
+    },
+    {
+     "en": "\"Thank you.\" \"You're welcome.\"",
+     "vi": "\"Cám ơn.\" \"Không có chi.\""
+    },
+    {
+     "en": "I'm sure you'll be welcome.",
+     "vi": "Tôi chắc rằng bạn sẽ được chào đón."
+    }
+   ]
+  },
+  {
+   "key": "welcome|noun",
+   "headword": "welcome",
+   "pos": "noun",
+   "cefr": "B2",
+   "senses": [
+    {
+     "source_id": "151840b1ef06ce07",
+     "gloss": "The act of greeting someone’s arrival, especially by saying \"Welcome!\"; reception",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6d51310f84a7746a",
+     "gloss": "The utterance of such a greeting",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "f4e925108df901e0",
+     "gloss": "Kind reception of a guest or newcomer",
+     "tags": [],
+     "examples": [
+      "We entered the house and found a ready welcome."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5dd90b435fc94d96",
+     "gloss": "The state of being a welcome guest; a feeling of one's presence and comfort being desired",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sự được tiếp đi ân cần, sự đón tiếp ân cần; sự hoan nghênh",
+   "tatoeba": [
+    {
+     "en": "You're always welcome here.",
+     "vi": "Bạn luôn được chào đón ở đây."
+    },
+    {
+     "en": "\"Thank you.\" \"You're welcome.\"",
+     "vi": "\"Cám ơn.\" \"Không có chi.\""
+    },
+    {
+     "en": "I'm sure you'll be welcome.",
+     "vi": "Tôi chắc rằng bạn sẽ được chào đón."
+    }
+   ]
+  },
+  {
+   "key": "welcome|verb",
+   "headword": "welcome",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "d909d15974f23907",
+     "gloss": "To affirm or greet the arrival of someone, especially by saying \"Welcome!\"",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "(đến) chào",
+      "hoan nghênh",
+      "chào mừng",
+      "chào đón",
+      "đón tiếp ân cần; hoan nghênh"
+     ]
+    },
+    {
+     "source_id": "215bb4be83d20b3c",
+     "gloss": "To accept something willingly or gladly",
+     "tags": [],
+     "examples": [
+      "We welcome suggestions for improvement.",
+      "Chinese foreign ministry spokesman Lu Kang welcomed cooperation with South Korea."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "You're always welcome here.",
+     "vi": "Bạn luôn được chào đón ở đây."
+    },
+    {
+     "en": "\"Thank you.\" \"You're welcome.\"",
+     "vi": "\"Cám ơn.\" \"Không có chi.\""
+    },
+    {
+     "en": "I'm sure you'll be welcome.",
+     "vi": "Tôi chắc rằng bạn sẽ được chào đón."
+    }
+   ]
+  },
+  {
+   "key": "absolutely|adv",
+   "headword": "absolutely",
+   "pos": "adv",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "39d7b2dda55e61ef",
+     "gloss": "In an absolute or unconditional manner; utterly, positively, wholly",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "54861156d6450bd2",
+     "gloss": "Independently; viewed without relation to other things or factors",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a6fd0159965f1929",
+     "gloss": "As an intensive: extremely, very, indeed",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "tuyệt đối, hoàn toàn; chuyên chế, độc đoán; vô điều kiện; nhất định, chắc chắn; tất nhiên; hoàn toàn như vậy, đúng như vậy",
+   "tatoeba": []
+  },
+  {
+   "key": "absolutely|intj",
+   "headword": "absolutely",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "16c9234d7f53de85",
+     "gloss": "Yes, certainly; expression indicating strong agreement",
+     "tags": [],
+     "examples": [
+      "Is Bob a good teacher?\nAbsolutely!",
+      "Do you want a free cookie with that coffee?\nAbsolutely!"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "ass out|verb",
+   "headword": "ass out",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "ca4e8b813e4d1ab1",
+     "gloss": "To hurry away",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "ball down|verb",
+   "headword": "ball down",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "2145fd6acaf11c19",
+     "gloss": "To engage in sexual intercourse, especially intense and sweaty sex",
+     "tags": [
+      "intransitive",
+      "slang",
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "090032a6e0707b25",
+     "gloss": "To switch away from a stronger bowling ball",
+     "tags": [
+      "intransitive",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "beat into|verb",
+   "headword": "beat into",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "1eec83372cef941c",
+     "gloss": "To teach or instil by harsh repetition",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "build down|verb",
+   "headword": "build down",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "36f7bf488ae538b2",
+     "gloss": "In solitaire card games, to place a card over another card of higher value (e.g. 4♦ over 5♣)",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "car park|noun",
+   "headword": "car park",
+   "pos": "noun",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "f4f66802bedaaaa6",
+     "gloss": "An outdoor area or a building where cars may be parked",
+     "tags": [
+      "Commonwealth",
+      "Hong-Kong",
+      "Ireland"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1f1927fc8925ec8f",
+     "gloss": "A rectangular section, usually marked by painted lines, designated for the parking of a single car",
+     "tags": [
+      "Australia",
+      "Commonwealth",
+      "Hong-Kong",
+      "Ireland",
+      "New-Zealand"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "db82c37f31ff5996",
+     "gloss": "A road with serious traffic congestion preventing the movement of vehicles",
+     "tags": [
+      "Commonwealth",
+      "Ireland",
+      "figuratively",
+      "humorous"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "cross out|verb",
+   "headword": "cross out",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "5d078b9f3206d6f9",
+     "gloss": "To strike out (something); to draw a line through (something)",
+     "tags": [
+      "idiomatic",
+      "transitive"
+     ],
+     "examples": [
+      "If you make a mistake, just cross it out."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c4b4003d79d73e9c",
+     "gloss": "To disrespect (someone) by covering up or painting over their graffiti, especially their name",
+     "tags": [
+      "idiomatic",
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "08a0a3093ac6c19a",
+     "gloss": "To lie to or betray (someone); to deceive or scam (someone)",
+     "tags": [
+      "slang",
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9673770c741c1054",
+     "gloss": "To kill; X out",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "cross up|verb",
+   "headword": "cross up",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "8f5ec97160b11ee2",
+     "gloss": "To double-cross or betray (someone)",
+     "tags": [
+      "Canada",
+      "US",
+      "informal"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b0c40420193bc03f",
+     "gloss": "To let down, fail or disappoint (someone); to go back on a promise to (someone)",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "drop by|verb",
+   "headword": "drop by",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "b94230896ee45577",
+     "gloss": "To visit informally and spontaneously",
+     "tags": [
+      "colloquial"
+     ],
+     "examples": [
+      "I dropped by on Thursday, but you were out."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
    "tatoeba": []
   }
  ]

@@ -2,83 +2,6 @@
  "chunk": "0009",
  "items": [
   {
-   "key": "play about|verb",
-   "headword": "play about",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "5639f507f827dc54",
-     "gloss": "Synonym of play around",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8375a2880ca3f8dc",
-     "gloss": "To trifle with or be frivolous concerning",
-     "tags": [
-      "slang"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "start in|verb",
-   "headword": "start in",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "b37b35f5515094b7",
-     "gloss": "To begin (to do something); to get started",
-     "tags": [
-      "US",
-      "informal",
-      "intransitive"
-     ],
-     "examples": [
-      "When she starts in about her teas, she just won't stop for hours!"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "work around|verb",
-   "headword": "work around",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "dedfd43fdd4dac2e",
-     "gloss": "Used other than figuratively or idiomatically: see work, around",
-     "tags": [],
-     "examples": [
-      "He works around the corner in the fish shop."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "9e6ac6bb8fbf763c",
-     "gloss": "To bypass or circumvent (a problem or obstacle)",
-     "tags": [],
-     "examples": [
-      "If we can't fix this problem, we'll just have to work around it."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
    "key": "already|adv",
    "headword": "already",
    "pos": "adv",
@@ -355,6 +278,13 @@
    "cefr": "A1",
    "senses": [
     {
+     "source_id": "33e0de6897466133",
+     "gloss": "A box that contains or can contain a number of identical items of manufacture or commerce",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
      "source_id": "953f162cc69f6d2f",
      "gloss": "An actual event, situation, or fact",
      "tags": [],
@@ -368,10 +298,12 @@
      ]
     },
     {
-     "source_id": "33e0de6897466133",
-     "gloss": "A box that contains or can contain a number of identical items of manufacture or commerce",
+     "source_id": "831d271ffbb4ef7f",
+     "gloss": "A box, sheath, or covering generally",
      "tags": [],
-     "examples": [],
+     "examples": [
+      "a case for spectacles; the case of a watch"
+     ],
      "vi_candidates": []
     },
     {
@@ -385,12 +317,10 @@
      "vi_candidates": []
     },
     {
-     "source_id": "831d271ffbb4ef7f",
-     "gloss": "A box, sheath, or covering generally",
+     "source_id": "110a0c0eb266fc85",
+     "gloss": "A piece of luggage that can be used to transport an apparatus such as a sewing machine",
      "tags": [],
-     "examples": [
-      "a case for spectacles; the case of a watch"
-     ],
+     "examples": [],
      "vi_candidates": []
     },
     {
@@ -406,10 +336,12 @@
      ]
     },
     {
-     "source_id": "110a0c0eb266fc85",
-     "gloss": "A piece of luggage that can be used to transport an apparatus such as a sewing machine",
+     "source_id": "907c9920e46ee616",
+     "gloss": "An enclosing frame or casing",
      "tags": [],
-     "examples": [],
+     "examples": [
+      "a door case; a window case"
+     ],
      "vi_candidates": []
     },
     {
@@ -420,15 +352,6 @@
      "vi_candidates": [
       "vụ kiện"
      ]
-    },
-    {
-     "source_id": "907c9920e46ee616",
-     "gloss": "An enclosing frame or casing",
-     "tags": [],
-     "examples": [
-      "a door case; a window case"
-     ],
-     "vi_candidates": []
     }
    ],
    "vi_general": "vụ; việc kiện, việc thưa kiện, kiện, việc tố tụng; cách; hộp, hòm, ngăn, túi, vỏ (đồng hồ); hộp chữ in (có từng ngăn)",
@@ -460,9 +383,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "bao, bọc"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "61c1cff0d621d50a",
@@ -486,7 +407,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "bỏ vào hòm, bỏ vào bao, bỏ vào túi, bỏ vào bọc",
+   "vi_general": "bao, bọc; bỏ vào hòm, bỏ vào bao, bỏ vào túi, bỏ vào bọc",
    "tatoeba": [
     {
      "en": "That's not the case.",
@@ -630,9 +551,7 @@
      "examples": [
       "- What happened to your face?\n- It's nothing."
      ],
-     "vi_candidates": [
-      "sự không có, sự không tồn tại; cái không có"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "d81d6976d745421c",
@@ -655,7 +574,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người vô dụng, người bất tài, người tầm thường; chuyện lặt vặt, chuyện tầm thường; vật rất tồi, vật tầm thường; con số không; không, không cái gì",
+   "vi_general": "sự không có, sự không tồn tại; cái không có; người vô dụng, người bất tài, người tầm thường; chuyện lặt vặt, chuyện tầm thường; vật rất tồi, vật tầm thường; con số không; không, không cái gì",
    "tatoeba": [
     {
      "en": "Say nothing.",
@@ -2006,9 +1925,7 @@
      "examples": [
       "I was fed to the full."
      ],
-     "vi_candidates": [
-      "toàn bộ"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3fc781e31a1a24ec",
@@ -2035,7 +1952,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "điểm cao nhất",
+   "vi_general": "toàn bộ; điểm cao nhất",
    "tatoeba": [
     {
      "en": "The restaurant is full.",
@@ -2058,13 +1975,18 @@
    "cefr": null,
    "senses": [
     {
+     "source_id": "771d9f6b34a1814e",
+     "gloss": "To make cloth denser and firmer by soaking, beating and pressing; to waulk or walk",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
      "source_id": "c010cb02306c927c",
      "gloss": "To become full or wholly illuminated",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "chuội và hồ (vải)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3fab44923cfe7d5a",
@@ -2074,16 +1996,9 @@
      ],
      "examples": [],
      "vi_candidates": []
-    },
-    {
-     "source_id": "771d9f6b34a1814e",
-     "gloss": "To make cloth denser and firmer by soaking, beating and pressing; to waulk or walk",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "chuội và hồ (vải)",
    "tatoeba": [
     {
      "en": "The restaurant is full.",
@@ -2114,9 +2029,7 @@
      "examples": [
       "The post office will not ship live animals."
      ],
-     "vi_candidates": [
-      "sống, hoạt động"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "71be93070707211d",
@@ -2179,7 +2092,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thực (không phải ở trong tranh hay là đồ chơi); đang cháy đỏ; chưa nổ, chưa cháy; đang quay",
+   "vi_general": "sống, hoạt động; thực (không phải ở trong tranh hay là đồ chơi); đang cháy đỏ; chưa nổ, chưa cháy",
    "tatoeba": [
     {
      "en": "I live here.",
@@ -2370,9 +2283,7 @@
      "examples": [
       "during the making of the movie"
      ],
-     "vi_candidates": [
-      "sự làm, sự chế tạo; cách làm, cách chế tạo"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "41d9befa1920ea5a",
@@ -2399,7 +2310,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "sự tiến bộ, sự thành công, sự lớn lên; nguyên nhân tiến bộ, nguyên nhân thành công; đức tính, tài năng; yếu tố; (từ Mỹ, nghĩa Mỹ) giấy và thuốc lá đủ cuốn một điếu; mẻ, số lượng làm ra",
+   "vi_general": "sự làm, sự chế tạo; cách làm, cách chế tạo; sự tiến bộ, sự thành công, sự lớn lên; nguyên nhân tiến bộ, nguyên nhân thành công; đức tính, tài năng; yếu tố; (từ Mỹ, nghĩa Mỹ) giấy và thuốc lá đủ cuốn một điếu",
    "tatoeba": [
     {
      "en": "He is making cookies.",
@@ -2461,9 +2372,7 @@
      "examples": [
       "The stars showed as tiny points of yellow light."
      ],
-     "vi_candidates": [
-      "mũi nhọn (giùi... ) mũi kim, đầu ngòi bút; nhánh gạc (hươu nai); cánh (sao)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "dc5b98c9fc54bebb",
@@ -2544,7 +2453,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "dụng cụ có mũi nhọn, kim khắc, kim trổ; mũi đất; đội mũi nhọn; mỏm nhọn",
+   "vi_general": "mũi nhọn (giùi... ) mũi kim, đầu ngòi bút; nhánh gạc (hươu nai); cánh (sao); dụng cụ có mũi nhọn, kim khắc, kim trổ; mũi đất; đội mũi nhọn",
    "tatoeba": [
     {
      "en": "Compasses point north.",
@@ -2681,9 +2590,7 @@
      "examples": [
       "I had a read of the evening papers."
      ],
-     "vi_candidates": [
-      "sự đọc (sách báo)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b3665b629cfd8f8b",
@@ -2723,7 +2630,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thời gian dành để đọc (sách báo)",
+   "vi_general": "sự đọc (sách báo); thời gian dành để đọc (sách báo)",
    "tatoeba": [
     {
      "en": "I can read.",
@@ -2883,15 +2790,15 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "0e142477eee495dc",
-     "gloss": "A reflexive, often habitual behavior, especially one occurring in a context that often features attempts at deception by persons under psychological stress (such as a poker game or police interrogation), that reveals information that the person exhibiting the behavior is attempting to withhold",
+     "source_id": "4901a02f34c63de9",
+     "gloss": "A hill or mound, originally and especially in the Middle East, over or consisting of the ruins of ancient settlements",
      "tags": [],
      "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "4901a02f34c63de9",
-     "gloss": "A hill or mound, originally and especially in the Middle East, over or consisting of the ruins of ancient settlements",
+     "source_id": "0e142477eee495dc",
+     "gloss": "A reflexive, often habitual behavior, especially one occurring in a context that often features attempts at deception by persons under psychological stress (such as a poker game or police interrogation), that reveals information that the person exhibiting the behavior is attempting to withhold",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -2946,9 +2853,7 @@
      "examples": [
       "All told, there were over a dozen.  Can you tell time on a clock?  He had untold wealth."
      ],
-     "vi_candidates": [
-      "nói, nói với, nói lên, nói ra"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "007cb5f68fee6616",
@@ -3033,7 +2938,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "nói cho biết, bảo; chỉ cho, cho biết; biểu thị, biểu lộ, tỏ; kể, thuật lại",
+   "vi_general": "nói, nói với, nói lên, nói ra; nói cho biết, bảo; chỉ cho, cho biết; biểu thị, biểu lộ, tỏ",
    "tatoeba": [
     {
      "en": "Tell me.",
@@ -3219,29 +3124,6 @@
    "cefr": "A1",
    "senses": [
     {
-     "source_id": "e5b8fa604bf18a7e",
-     "gloss": "Of low quality",
-     "tags": [],
-     "examples": [
-      "That movie was really bad!"
-     ],
-     "vi_candidates": [
-      "xấu"
-     ]
-    },
-    {
-     "source_id": "ea41e0f9545f90b0",
-     "gloss": "Not covered by funds on account",
-     "tags": [
-      "informal",
-      "not-comparable"
-     ],
-     "examples": [
-      "He gave me a bad check."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "c70e97a5d5901106",
      "gloss": "Bold, daring, and tough",
      "tags": [
@@ -3249,16 +3131,6 @@
      ],
      "examples": [
       "He's the baddest guy in town!"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "211bde9f69102c81",
-     "gloss": "Inaccurate; incorrect",
-     "tags": [],
-     "examples": [
-      "A bad guess.",
-      "This sentence has bad grammar!"
      ],
      "vi_candidates": []
     },
@@ -3278,16 +3150,6 @@
      ]
     },
     {
-     "source_id": "b95c141a41d57a58",
-     "gloss": "Unfavorable; negative; not good",
-     "tags": [],
-     "examples": [
-      "Hiring practice is very bad in this company.",
-      "The weather looks pretty bad right now."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "000c08a95239173e",
      "gloss": "Overly promiscuous, licentious",
      "tags": [
@@ -3298,11 +3160,54 @@
      "vi_candidates": []
     },
     {
-     "source_id": "df0e05c47be8b827",
-     "gloss": "Not suitable or fitting",
+     "source_id": "e173cd6163c13ed6",
+     "gloss": "Very attractive; hot, sexy",
+     "tags": [
+      "slang"
+     ],
+     "examples": [
+      "Hopefully I can pull some bad bitches tonight."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "dc4fee675d501277",
+     "gloss": "Attractive due to (one's) rebellious nature",
+     "tags": [
+      "slang"
+     ],
+     "examples": [
+      "That boy is the baddest!",
+      "She's the baddest girl!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e5b8fa604bf18a7e",
+     "gloss": "Of low quality",
      "tags": [],
      "examples": [
-      "Do you think it is a bad idea to confront him directly?"
+      "That movie was really bad!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "211bde9f69102c81",
+     "gloss": "Inaccurate; incorrect",
+     "tags": [],
+     "examples": [
+      "A bad guess.",
+      "This sentence has bad grammar!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b95c141a41d57a58",
+     "gloss": "Unfavorable; negative; not good",
+     "tags": [],
+     "examples": [
+      "Hiring practice is very bad in this company.",
+      "The weather looks pretty bad right now."
      ],
      "vi_candidates": []
     }
@@ -3421,9 +3326,7 @@
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "hàng xấu"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "dbc42d62d74c225a",
@@ -3448,7 +3351,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "hàng xấu",
    "tatoeba": [
     {
      "en": "Is it bad?",
@@ -4068,9 +3971,7 @@
       "countable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "số bốn"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "61a9f6ebacf0c7d4",
@@ -4106,15 +4007,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "6bfef4aca7e850c9",
-     "gloss": "An event in which the batsmen run four times between the wickets or, more often, a batsman hits a ball which bounces on the ground before passing over a boundary, resulting in an award of 4 runs for the batting team. If the ball does not bounce before passing over the boundary, a six is awarded instead",
-     "tags": [
-      "countable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "d0611a94b089b9a2",
      "gloss": "A power forward",
      "tags": [
@@ -4146,9 +4038,22 @@
       "Our four won both races."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "b1c33f54fb1419a6",
+     "gloss": "A regatta event for four boats",
+     "tags": [
+      "colloquial",
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "We got third place in the varsity four."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "bộ bốn (người, vật... ); thuyền bốn mái chèo; nhóm bốn người chèo; mặt số bốn (súc sắc); con bốn (bài); chứng khoán lãi 4 qịu",
+   "vi_general": "số bốn; bộ bốn (người, vật... ); thuyền bốn mái chèo; nhóm bốn người chèo; mặt số bốn (súc sắc); con bốn (bài)",
    "tatoeba": [
     {
      "en": "A square has four right angles.",
@@ -4312,9 +4217,7 @@
       "He hit the puck hard up the ice.",
       "They worked hard all week."
      ],
-     "vi_candidates": [
-      "hết sức cố gắng, tích cực"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3ce575210d75b56d",
@@ -4335,7 +4238,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "chắc, mạnh, nhiều; khắc nghiệt, nghiêm khắc; cứng rắn; hắc; gay go, khó khăn, chật vật, gian khổ; sát, gần, sát cạnh",
+   "vi_general": "hết sức cố gắng, tích cực; chắc, mạnh, nhiều; khắc nghiệt, nghiêm khắc; cứng rắn; hắc; gay go, khó khăn, chật vật, gian khổ",
    "tatoeba": [
     {
      "en": "That's hard.",
@@ -4364,9 +4267,7 @@
       "countable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "đường dốc xuống bãi, đường dốc xuống bến"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "4bc1199d90930d53",
@@ -4400,7 +4301,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "khổ sai",
+   "vi_general": "đường dốc xuống bãi, đường dốc xuống bến; khổ sai",
    "tatoeba": [
     {
      "en": "That's hard.",
@@ -4429,19 +4330,6 @@
      "examples": [
       "a mean appearance",
       "a mean dress"
-     ],
-     "vi_candidates": [
-      "trung bình, vừa, ở giữa"
-     ]
-    },
-    {
-     "source_id": "525ae413d5f91266",
-     "gloss": "Having the mean as its value; average",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "The mean family has 2.4 children."
      ],
      "vi_candidates": []
     },
@@ -4497,9 +4385,18 @@
       "It must have been a mean typhoon that levelled this town."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "e66cfa787caa563f",
+     "gloss": "Hearty; spicy",
+     "tags": [
+      "colloquial"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "trung bình; thấp kém, kém cỏi, tầm thường; tối tân, tiều tuỵ, tang thương, khốn khổ; hèn hạ, bần tiện, bủn xỉn",
+   "vi_general": "trung bình, vừa, ở giữa; trung bình; thấp kém, kém cỏi, tầm thường; tối tân, tiều tuỵ, tang thương, khốn khổ",
    "tatoeba": [
     {
      "en": "Is your dog mean?",
@@ -4528,9 +4425,7 @@
       "also"
      ],
      "examples": [],
-     "vi_candidates": [
-      "khoảng giữa, trung độ, trung gian, trung dung"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "932d89b4a79d2668",
@@ -4574,7 +4469,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "giá trị trung bình; số trung bình; phương tiện, kế, biện pháp, cách; của, của cải, tài sản, khả năng (kinh tế)",
+   "vi_general": "khoảng giữa, trung độ, trung gian, trung dung; giá trị trung bình; số trung bình; phương tiện, kế, biện pháp, cách; của, của cải, tài sản, khả năng (kinh tế)",
    "tatoeba": [
     {
      "en": "Is your dog mean?",
@@ -4606,9 +4501,7 @@
       "I didn't mean to knock your tooth out.",
       "I mean to go to Arévalo in Spain this summer; I’ve been meaning to tell you for weeks, but I’ve just found the time."
      ],
-     "vi_candidates": [
-      "nghĩa là, có nghĩa là, tức là"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "af49ec55793ca377",
@@ -4697,7 +4590,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "muốn nói; định, có ý định, muốn, có ý muốn; dự định, để cho, dành cho; có ý nghĩa lớn, đáng giá, đáng kể",
+   "vi_general": "nghĩa là, có nghĩa là, tức là; muốn nói; định, có ý định, muốn, có ý muốn; dự định, để cho, dành cho",
    "tatoeba": [
     {
      "en": "Is your dog mean?",
@@ -4830,9 +4723,7 @@
      "examples": [
       "Don't move that beam! It's a support for the whole platform."
      ],
-     "vi_candidates": [
-      "sự ủng hộ"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "533ed98944845d28",
@@ -4915,7 +4806,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người ủng hộ; người nhờ cậy, nơi nương tựa, cột trụ (của gia đình... ); nguồn sinh sống; vật chống, cột chống",
+   "vi_general": "sự ủng hộ; người ủng hộ; người nhờ cậy, nơi nương tựa, cột trụ (của gia đình... ); nguồn sinh sống; vật chống, cột chống",
    "tatoeba": [
     {
      "en": "We're here to support Tom.",
@@ -5236,13 +5127,6 @@
      "examples": [
       "She fraudulently tried to put herself over as a diving instructor."
      ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "fd019fae81c7d141",
-     "gloss": "To make a decisive pass to a teammate so they can score a try",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -5744,13 +5628,6 @@
      ]
     },
     {
-     "source_id": "f07e6e404defedee",
-     "gloss": "The squark that is the superpartner of a top quark",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "55bffd67dec92603",
      "gloss": "An action of stopping; interruption of travel",
      "tags": [],
@@ -5792,6 +5669,13 @@
     {
      "source_id": "284a22238c321be2",
      "gloss": "A consonant sound in which the passage of air is temporarily blocked by the lips, tongue, or glottis",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e5afd71a8c9435b5",
+     "gloss": "A symbol used for purposes of punctuation and representing a pause or separating clauses, particularly a full stop, comma, colon or semicolon",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -5935,6 +5819,417 @@
      "vi": "Tôi sẽ dừng lại."
     }
    ]
+  },
+  {
+   "key": "water|noun",
+   "headword": "water",
+   "pos": "noun",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "af612fa97e93dcd5",
+     "gloss": "An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [
+      "By the action of electricity, the water was resolved into its two parts, oxygen and hydrogen."
+     ],
+     "vi_candidates": [
+      "nước"
+     ]
+    },
+    {
+     "source_id": "05c0902bb14895cb",
+     "gloss": "The liquid form of this substance: liquid H₂O",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [
+      "May I have a glass of water?",
+      "Your plants need more water."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "116bc7d2219041a0",
+     "gloss": "A serving of liquid water",
+     "tags": [
+      "countable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "cd1a7184fb8f998d",
+     "gloss": "Water in a body; an area of open water",
+     "tags": [
+      "in-plural",
+      "uncountable"
+     ],
+     "examples": [
+      "The president expressed hope that creating rain over waters between the countries would help reduce pollution.",
+      "And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "701e5a6e0e6a566e",
+     "gloss": "Mineral water",
+     "tags": [
+      "countable",
+      "sometimes"
+     ],
+     "examples": [
+      "Perrier is the most popular water in this restaurant."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "10ff7fd2848fb9d5",
+     "gloss": "Spa water; hot springs",
+     "tags": [
+      "countable",
+      "in-plural",
+      "often"
+     ],
+     "examples": [
+      "Many people visit Bath to take the waters."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fc1abf82837e3120",
+     "gloss": "A solution in water of a gaseous or readily volatile substance",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "ammonia water"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8ee2fea6d7f2e814",
+     "gloss": "Urine",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "It's water.",
+     "vi": "Đó là nước."
+    },
+    {
+     "en": "I added water.",
+     "vi": "Tôi đã thêm nước."
+    },
+    {
+     "en": "Add more water.",
+     "vi": "Thêm nhiều nước vào đi."
+    }
+   ]
+  },
+  {
+   "key": "water|verb",
+   "headword": "water",
+   "pos": "verb",
+   "cefr": "B2",
+   "senses": [
+    {
+     "source_id": "626ab3902608eec4",
+     "gloss": "To wet or supply with water; to moisten; to overflow with water; to irrigate",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "db366aa4e9b78d25",
+     "gloss": "To pour water into the soil surrounding (plants)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": [
+      "tưới"
+     ]
+    },
+    {
+     "source_id": "30c79f59be31132e",
+     "gloss": "To provide (animals) with water for drinking",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "I need to water the cattle."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "70534313cd7ba0a1",
+     "gloss": "To provide water to (someone)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "We fed and watered the refugees."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5cf2956e7a7d677a",
+     "gloss": "To urinate onto",
+     "tags": [
+      "colloquial",
+      "transitive"
+     ],
+     "examples": [
+      "Nature called, so I stepped into the woods and watered a tree."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "855e454aff158d7a",
+     "gloss": "To fill with or secrete water or similar liquid",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "Chopping onions makes my eyes water.",
+      "The smell of fried onions makes my mouth water."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6571e4ea1c114d05",
+     "gloss": "To get or take in water",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "The ship put into port to water."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5972a53ebab3ab30",
+     "gloss": "To gather water",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "We stopped at the same well we watered at on the last journey."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "tặng nước (cho động vật); như pee, đi đái",
+   "tatoeba": [
+    {
+     "en": "It's water.",
+     "vi": "Đó là nước."
+    },
+    {
+     "en": "I added water.",
+     "vi": "Tôi đã thêm nước."
+    },
+    {
+     "en": "Add more water.",
+     "vi": "Thêm nhiều nước vào đi."
+    }
+   ]
+  },
+  {
+   "key": "based|adj",
+   "headword": "based",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "820b6c827a231bf9",
+     "gloss": "Not caring what others think about one's personality, style, or behavior; focused on maintaining individuality",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "71a2ec0a77a4f530",
+     "gloss": "Founded on; having a basis; often used in combining forms",
+     "tags": [],
+     "examples": [
+      "That was a soundly based argument.",
+      "The company opted for a subscription-based business model."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e8b5a98fc262237f",
+     "gloss": "Admirable; praiseworthy, especially if simultaneously unpopular or controversial",
+     "tags": [
+      "Internet",
+      "humorous",
+      "sometimes"
+     ],
+     "examples": [
+      "OP is based as hell"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e0e695ef0a3c5b50",
+     "gloss": "Admirable for rejecting political correctness or socially progressive values",
+     "tags": [
+      "Internet",
+      "humorous",
+      "sometimes"
+     ],
+     "examples": [
+      "based and redpilled",
+      "My last account got banned for being too based."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "This film is based on a novel.",
+     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
+    },
+    {
+     "en": "The film is based on real events.",
+     "vi": "Bộ phim dựa trên những sự kiện có thật."
+    }
+   ]
+  },
+  {
+   "key": "based|intj",
+   "headword": "based",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "62081d4ecdf195fe",
+     "gloss": "Indicating emphatic approval of a statement or opinion, often a controversial or unpopular one",
+     "tags": [
+      "Internet",
+      "humorous",
+      "sometimes"
+     ],
+     "examples": [
+      "—There is no ethics in communism.\n—Based."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "eb9eb7ec5233afc4",
+     "gloss": "Expressing a positive emotional reaction",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "This film is based on a novel.",
+     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
+    },
+    {
+     "en": "The film is based on real events.",
+     "vi": "Bộ phim dựa trên những sự kiện có thật."
+    }
+   ]
+  },
+  {
+   "key": "based|verb",
+   "headword": "based",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "3fe86daf17a0b7b4",
+     "gloss": "Being derived from (usually followed by on or upon)",
+     "tags": [],
+     "examples": [
+      "It's a new film based on a best-selling novel."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0dd871058d999bfb",
+     "gloss": "Having a base",
+     "tags": [],
+     "examples": [
+      "The ladder is based on the even sidewalk for stability."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "7069a78d00aa9cee",
+     "gloss": "Having a base of operations",
+     "tags": [],
+     "examples": [
+      "The company is based in New York."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "This film is based on a novel.",
+     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
+    },
+    {
+     "en": "The film is based on real events.",
+     "vi": "Bộ phim dựa trên những sự kiện có thật."
+    }
+   ]
+  },
+  {
+   "key": "give off|verb",
+   "headword": "give off",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "e38e4f59772cccb8",
+     "gloss": "To emit; to produce and send forth; to come across in some manner",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "The substance was giving off smoke.",
+      "I left because she gave off a sense of impatience with me."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "31c8cf00665fd55e",
+     "gloss": "To fuss or whine",
+     "tags": [
+      "Ireland",
+      "intransitive",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
   }
  ]
 }

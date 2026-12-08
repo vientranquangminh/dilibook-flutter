@@ -368,15 +368,6 @@
      ]
     },
     {
-     "source_id": "dd9b3738fa03fdd5",
-     "gloss": "House music",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "95846baa6e6871f0",
      "gloss": "An apartment building within a public housing estate",
      "tags": [
@@ -438,6 +429,20 @@
       "On arriving at the zoo, we immediately headed for the monkey house."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "ecd13eff90c24412",
+     "gloss": "A place of business; a company or organisation, especially a printing press, a publishing company, or a couturier",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "A small publishing house would have a contract with an independent fulfillment house."
+     ],
+     "vi_candidates": [
+      "nghị viện"
+     ]
     }
    ],
    "vi_general": "quán trọ, quán rượu, tiệm (rượu...); viện (trong quốc hội); đoàn thể tôn giáo; trụ sở của đoàn thể tôn giáo; tu viện; hãng buôn",
@@ -471,9 +476,7 @@
      "examples": [
       "The car is housed in the garage."
      ],
-     "vi_candidates": [
-      "đón tiếp (ai) ở nhà; cho ở, cho trọ, chứa (ai...) trong nhà"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "e216b4aded37741b",
@@ -488,15 +491,6 @@
      "source_id": "0f15264393545f01",
      "gloss": "To take shelter or lodging; to abide; to lodge",
      "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b2504362ce9cd8b4",
-     "gloss": "To dwell within one of the twelve astrological houses",
-     "tags": [
-      "transitive"
-     ],
      "examples": [],
      "vi_candidates": []
     },
@@ -544,7 +538,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "cất vào kho; lùa (súc vật) vào chuồng; cung cấp nhà ở cho; đặt (súng đại bác...) vào vị trí chắc chắn; hạ (cột buồm)",
+   "vi_general": "đón tiếp (ai) ở nhà; cho ở, cho trọ, chứa (ai...) trong nhà; cất vào kho; lùa (súc vật) vào chuồng; cung cấp nhà ở cho; đặt (súng đại bác...) vào vị trí chắc chắn",
    "tatoeba": [
     {
      "en": "I build houses.",
@@ -834,17 +828,6 @@
      ]
     },
     {
-     "source_id": "cb36d35c5b9bf8ed",
-     "gloss": "A group of fish or a group of marine mammals such as porpoises, dolphins, or whales",
-     "tags": [
-      "collective"
-     ],
-     "examples": [
-      "The divers encountered a huge school of mackerel."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "1c2e7aae858d9300",
      "gloss": "An educational institution providing primary and secondary education, prior to tertiary education (college or university)",
      "tags": [
@@ -861,13 +844,6 @@
       "phân khoa đại học",
       "trường, đại học, trường đại học, phân khoa, phân khoa đại học"
      ]
-    },
-    {
-     "source_id": "ac02d77063f6fcff",
-     "gloss": "A multitude",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "bfcb29a598b44360",
@@ -921,6 +897,28 @@
      "vi_candidates": [
       "trường phái"
      ]
+    },
+    {
+     "source_id": "00346105d4d77542",
+     "gloss": "The time during which classes are attended or in session in an educational institution",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "I’ll see you after school."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "35a4d2351957136f",
+     "gloss": "The room or hall in English universities where the examinations for degrees and honours are held",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
    "vi_general": "đàn cá, bầy cá; giảng đường (thời Trung cổ); buổi học, giờ học, giờ lên lớp; sự đi học; môn học",
@@ -954,19 +952,6 @@
      "examples": [
       "Many future prime ministers were schooled in Eton."
      ],
-     "vi_candidates": [
-      "hợp thành đàn, bơi thành bầy (cá...)"
-     ]
-    },
-    {
-     "source_id": "c2fcb8fbc16f53f9",
-     "gloss": "To form into, or travel in, a school",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "School with other ﬁsh: you’re less likely to be eaten."
-     ],
      "vi_candidates": []
     },
     {
@@ -988,9 +973,20 @@
       "She took care to school her expression, not giving away any of her feelings."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "c2fcb8fbc16f53f9",
+     "gloss": "To form into, or travel in, a school",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "School with other ﬁsh: you’re less likely to be eaten."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "cho đi học; dạy dỗ giáo dục; rèn luyện cho vào khuôn phép",
+   "vi_general": "hợp thành đàn, bơi thành bầy (cá...); cho đi học; dạy dỗ giáo dục; rèn luyện cho vào khuôn phép",
    "tatoeba": [
     {
      "en": "I hate school.",
@@ -1159,68 +1155,6 @@
    "tatoeba": []
   },
   {
-   "key": "going over|noun",
-   "headword": "going over",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "4c37d37a7929cde1",
-     "gloss": "An inspection, examination, review, or investigation",
-     "tags": [],
-     "examples": [
-      "Make sure to give the refurbished products a real going over before they are sold.",
-      "After the bankruptcy, our accounts were given a thorough going over."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bcbbf54170e82f0b",
-     "gloss": "An overhaul",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e1b04abd0a04a0a8",
-     "gloss": "A severe, thorough scolding",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "37f55abf35809124",
-     "gloss": "A sound thrashing, beating",
-     "tags": [],
-     "examples": [
-      "When the mob men finally found him, they gave him a good going over that left him clinging to life."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "going over|verb",
-   "headword": "going over",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a860f678a9ad623a",
-     "gloss": "Of a wrestler or wrestlers: to be scheduled to win a match",
-     "tags": [
-      "slang"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
    "key": "make off|verb",
    "headword": "make off",
    "pos": "verb",
@@ -1261,9 +1195,7 @@
      "examples": [
       "She takes after her grandmother with her wide eyes and quiet disposition."
      ],
-     "vi_candidates": [
-      "trông giống (ai đó trong gia đình) về ngoại hình hoặc tính cách"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "245a154c5cd2ce45",
@@ -1273,7 +1205,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "noi gương, làm theo gương người khác",
+   "vi_general": "trông giống (ai đó trong gia đình) về ngoại hình hoặc tính cách; noi gương, làm theo gương người khác",
    "tatoeba": []
   },
   {
@@ -1377,9 +1309,7 @@
       "They live in the next closest house.",
       "It's the next best thing to ice cream."
      ],
-     "vi_candidates": [
-      "sau, lần sau, tiếp sau, nữa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5c9dbd7666c31869",
@@ -1406,7 +1336,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ngay",
+   "vi_general": "sau, lần sau, tiếp sau, nữa; ngay",
    "tatoeba": [
     {
      "en": "I'm next.",
@@ -1481,9 +1411,7 @@
       "Next, please, don't hold up the queue!",
       "There is no time for lunch, hauling myself from one place to the next."
      ],
-     "vi_candidates": [
-      "gần bên, bên cạnh, sát nách"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "222ea58a093a9c4b",
@@ -1497,7 +1425,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người tiếp sau; cái tiếp sau, số (báo) sau",
+   "vi_general": "gần bên, bên cạnh, sát nách; người tiếp sau; cái tiếp sau, số (báo) sau",
    "tatoeba": [
     {
      "en": "I'm next.",
@@ -1900,28 +1828,6 @@
    "tatoeba": []
   },
   {
-   "key": "millirem|noun",
-   "headword": "millirem",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "cb1317fa36673e3e",
-     "gloss": "One thousandth of a rem",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Mr. Jackson is our science teacher.",
-     "vi": "Thầy Jackson là giáo viên môn Khoa học của chúng tôi."
-    }
-   ]
-  },
-  {
    "key": "without|adv",
    "headword": "without",
    "pos": "adv",
@@ -1937,9 +1843,7 @@
       "Being from a large, poor family, he learned to live without.",
       "We've run out of bread; you'll have to do without until I can get to the bakeshop."
      ],
-     "vi_candidates": [
-      "bên ngoài, phía ngoài, ở ngoài, ngoài"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "470eb47f4637a0b6",
@@ -1952,7 +1856,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "bên ngoài, phía ngoài, ở ngoài, ngoài",
    "tatoeba": [
     {
      "en": "He did it without malice.",
@@ -2268,13 +2172,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "5922b0defcdf5db9",
-     "gloss": "To walk onto the field at the beginning of an innings",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "b9c54215c6ec090d",
      "gloss": "To come out of the closet",
      "tags": [
@@ -2293,6 +2190,16 @@
      "examples": [
       "That comes out of my paycheck.",
       "He's the best player to come out of Ohio."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c9be835c03ccb4ca",
+     "gloss": "To express one's opinion openly",
+     "tags": [],
+     "examples": [
+      "You had come out in favor of the French Revolution.",
+      "I came right out and told the boss what I thought of him."
      ],
      "vi_candidates": []
     }
@@ -2590,9 +2497,7 @@
       "At the end of the garden there was a beautiful fountain.",
       "At the end of the story, the main characters fall in love."
      ],
-     "vi_candidates": [
-      "sự kết thúc"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "cb50aedfa2d6d340",
@@ -2662,16 +2567,14 @@
      "vi_candidates": []
     },
     {
-     "source_id": "a6ccbcf482606893",
-     "gloss": "One of the two parts of the ground used as a descriptive name for half of the ground",
+     "source_id": "4d8e723ce59b83e1",
+     "gloss": "The position at the end of either the offensive or defensive line, a tight end, a split end, a defensive end",
      "tags": [],
-     "examples": [
-      "The Pavillion End"
-     ],
+     "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": "đầu, đuôi, đoạn cuối, cuối cùng; giới hạn",
+   "vi_general": "sự kết thúc; đầu, đuôi, đoạn cuối, cuối cùng; giới hạn",
    "tatoeba": [
     {
      "en": "It's a dead end.",
@@ -2819,15 +2722,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "360012372ff51434",
-     "gloss": "To melt, especially of metal or glass in an industrial setting",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "6be6b7e5f9f54d1d",
      "gloss": "To begin building",
      "tags": [
@@ -2837,8 +2731,8 @@
      "vi_candidates": []
     },
     {
-     "source_id": "9b0c299a9734df73",
-     "gloss": "To form by melting a metal and pouring it into a mould; to cast",
+     "source_id": "a5e39976ef99b96e",
+     "gloss": "To use as a foundation; to base",
      "tags": [
       "transitive"
      ],
@@ -2846,8 +2740,17 @@
      "vi_candidates": []
     },
     {
-     "source_id": "a5e39976ef99b96e",
-     "gloss": "To use as a foundation; to base",
+     "source_id": "360012372ff51434",
+     "gloss": "To melt, especially of metal or glass in an industrial setting",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9b0c299a9734df73",
+     "gloss": "To form by melting a metal and pouring it into a mould; to cast",
      "tags": [
       "transitive"
      ],
@@ -2878,21 +2781,6 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "9e35ddd6d654da27",
-     "gloss": "Something that is mandatory, required or recommended",
-     "tags": [
-      "auxiliary",
-      "defective",
-      "modal"
-     ],
-     "examples": [
-      "If you're trekking all day, a map is a must."
-     ],
-     "vi_candidates": [
-      "sự cần thiết"
-     ]
-    },
-    {
      "source_id": "9573e3caa89b4243",
      "gloss": "The property of being stale or musty",
      "tags": [
@@ -2903,6 +2791,19 @@
       "uncountable"
      ],
      "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9e35ddd6d654da27",
+     "gloss": "Something that is mandatory, required or recommended",
+     "tags": [
+      "auxiliary",
+      "defective",
+      "modal"
+     ],
+     "examples": [
+      "If you're trekking all day, a map is a must."
+     ],
      "vi_candidates": []
     },
     {
@@ -2934,7 +2835,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "hèm rượu nho; mốc; cơn hăng, cơn hung dữ (của voi đực, lạc đà đực) ((cũng) musth)",
+   "vi_general": "sự cần thiết; hèm rượu nho; mốc; cơn hăng, cơn hung dữ (của voi đực, lạc đà đực) ((cũng) musth)",
    "tatoeba": [
     {
      "en": "I must hide.",
@@ -2976,18 +2877,6 @@
      ]
     },
     {
-     "source_id": "151d515a8e0b9cec",
-     "gloss": "To make musty",
-     "tags": [
-      "auxiliary",
-      "defective",
-      "modal",
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "2d654598b85dc085",
      "gloss": "To do with certainty; indicates that the speaker is certain that the subject will have executed the predicate",
      "tags": [
@@ -3004,18 +2893,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "5bbe2a621e2c1e2f",
-     "gloss": "To become musty",
-     "tags": [
-      "auxiliary",
-      "defective",
-      "intransitive",
-      "modal"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "c1dc9f15b0eadf8f",
      "gloss": "Used to indicate that something is very likely, probable, or certain to be true",
      "tags": [
@@ -3029,6 +2906,30 @@
       "The children must be asleep by now.",
       "There's the doorbell. It must be Dad."
      ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "151d515a8e0b9cec",
+     "gloss": "To make musty",
+     "tags": [
+      "auxiliary",
+      "defective",
+      "modal",
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5bbe2a621e2c1e2f",
+     "gloss": "To become musty",
+     "tags": [
+      "auxiliary",
+      "defective",
+      "intransitive",
+      "modal"
+     ],
+     "examples": [],
      "vi_candidates": []
     }
    ],
@@ -3068,13 +2969,6 @@
       "trình diễn",
       "cuộc biểu diễn"
      ]
-    },
-    {
-     "source_id": "ac816d96355856a7",
-     "gloss": "Synonym of shive (“wood fragment of the husk of flax or hemp”)",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "649830191cd1303c",
@@ -3148,6 +3042,17 @@
      ],
      "examples": [
       "show of force"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b56c1045f630db22",
+     "gloss": "Mere display or pomp with no substance. (Usually seen in the phrases \"all show\" and \"for show\".)",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [
+      "The dog sounds ferocious but it's all show."
      ],
      "vi_candidates": []
     }
@@ -3415,9 +3320,7 @@
      "gloss": "In a loud manner",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "ra vẻ quan trọng, với vẻ quan trọng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b5f602bb13b99e7d",
@@ -3470,7 +3373,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "huênh hoang khoác lác",
+   "vi_general": "ra vẻ quan trọng, với vẻ quan trọng; huênh hoang khoác lác",
    "tatoeba": [
     {
      "en": "It's very big.",
@@ -3847,9 +3750,7 @@
      "examples": [
       "Bark has a rough feel."
      ],
-     "vi_candidates": [
-      "sự sờ mó"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "0c0591196ad9b792",
@@ -3900,7 +3801,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "xúc giác; cảm giác (khi sờ mó); cảm giác đặc biệt (của cái gì)",
+   "vi_general": "sự sờ mó; xúc giác; cảm giác (khi sờ mó); cảm giác đặc biệt (của cái gì)",
    "tatoeba": [
     {
      "en": "I feel empty.",
@@ -4285,9 +4186,7 @@
      "examples": [
       "They teamed to complete the project."
      ],
-     "vi_candidates": [
-      "thắng (ngựa... ) vào xe"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "988d81f52ca6ccca",
@@ -4332,7 +4231,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "hợp ai thành đội, hợp lại thành tổ",
+   "vi_general": "thắng (ngựa... ) vào xe; hợp ai thành đội, hợp lại thành tổ",
    "tatoeba": [
     {
      "en": "Which team won?",
@@ -4694,9 +4593,7 @@
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "sự nuôi thân, sự nuôi nấng (gia đình... ); cái để nuôi thân, cái để nuôi nấng (gia đình... )"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c66a743bcb29b8cb",
@@ -4733,7 +4630,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người giữ; nhà tù, nhà giam; tháp, pháo đài, thành luỹ",
+   "vi_general": "sự nuôi thân, sự nuôi nấng (gia đình... ); cái để nuôi thân, cái để nuôi nấng (gia đình... ); người giữ; nhà tù, nhà giam; tháp, pháo đài, thành luỹ",
    "tatoeba": [
     {
      "en": "Keep back.",
@@ -4883,9 +4780,7 @@
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "sức mạnh, lực (thân thể hoặc tinh thần)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "d45bc4a934978275",
@@ -4908,7 +4803,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "khả năng, tài năng, năng lực",
+   "vi_general": "sức mạnh, lực (thân thể hoặc tinh thần); khả năng, tài năng, năng lực",
    "tatoeba": [
     {
      "en": "Tom might cry.",
@@ -4921,6 +4816,379 @@
     {
      "en": "Tom might object.",
      "vi": "Tom có thể phản đối."
+    }
+   ]
+  },
+  {
+   "key": "might|verb",
+   "headword": "might",
+   "pos": "verb",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "77b46467295bffa3",
+     "gloss": "Used to indicate a desired past action that was not done",
+     "tags": [
+      "auxiliary",
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "You might have warned me about the thunderstorm."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "89aa2d9be496d014",
+     "gloss": "Used to indicate conditional or possible actions; would perhaps/maybe",
+     "tags": [
+      "auxiliary",
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "Well, I might go to the party on Sunday, but I haven't decided yet."
+     ],
+     "vi_candidates": [
+      "có lẽ"
+     ]
+    },
+    {
+     "source_id": "071be46a33200910",
+     "gloss": "Used concessively to admit something before making a more accurate or important statement; although",
+     "tags": [
+      "auxiliary",
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "I might be in a wheelchair, but I still want to be treated as a lady."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c5d261c1413d6087",
+     "gloss": "Used to express certainty",
+     "tags": [
+      "UK",
+      "auxiliary",
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "Yeah, I think we might need something a bit sturdier."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "dùng để chỉ điều kiện hoặc hành động có thể xảy ra; dùng để chỉ phép trong thời quá khứ",
+   "tatoeba": [
+    {
+     "en": "Tom might cry.",
+     "vi": "Tom có thể sẽ khóc."
+    },
+    {
+     "en": "It might explode.",
+     "vi": "Nó có thể nổ."
+    },
+    {
+     "en": "Tom might object.",
+     "vi": "Tom có thể phản đối."
+    }
+   ]
+  },
+  {
+   "key": "please|adv",
+   "headword": "please",
+   "pos": "adv",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "d5fcd559c2a4bd16",
+     "gloss": "Used to make a polite request",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "Please, pass the bread.",
+      "Would you please sign this form?"
+     ],
+     "vi_candidates": [
+      "xin",
+      "vui lòng",
+      "xin, vui lòng"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Please go.",
+     "vi": "Hãy đi đi."
+    },
+    {
+     "en": "Please eat.",
+     "vi": "Hãy ăn đi."
+    },
+    {
+     "en": "Please stop.",
+     "vi": "Xin hãy dừng lại."
+    }
+   ]
+  },
+  {
+   "key": "please|intj",
+   "headword": "please",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "c17fe1e511f512d0",
+     "gloss": "Used as an affirmative to an offer",
+     "tags": [
+      "often"
+     ],
+     "examples": [
+      "Near-synonym: thank you",
+      "May I help you? —(Yes,) please."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "391f0ca835f38beb",
+     "gloss": "An expression of annoyance, impatience, or exasperation",
+     "tags": [],
+     "examples": [
+      "Oh, please, do we have to hear that again?",
+      "So it's safe to let a 10-year-old use a gun? Please."
+     ],
+     "vi_candidates": [
+      "thôi mà",
+      "trời ơi",
+      "thôi mà, trời ơi"
+     ]
+    },
+    {
+     "source_id": "256826e5f26a4d42",
+     "gloss": "Said as a request to repeat information",
+     "tags": [
+      "Cincinnati"
+     ],
+     "examples": [
+      "Customer while ordering: Can I get a [unintelligible]? Restaurant employee: Please?"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "mong ông (bà...) làm ơn (ngụ ý lễ phép, tôn kính); xin lỗi; xin nhắc lại",
+   "tatoeba": [
+    {
+     "en": "Please go.",
+     "vi": "Hãy đi đi."
+    },
+    {
+     "en": "Please eat.",
+     "vi": "Hãy ăn đi."
+    },
+    {
+     "en": "Please stop.",
+     "vi": "Xin hãy dừng lại."
+    }
+   ]
+  },
+  {
+   "key": "please|verb",
+   "headword": "please",
+   "pos": "verb",
+   "cefr": "B1",
+   "senses": [
+    {
+     "source_id": "98e2d8f9f1fe1124",
+     "gloss": "To make happy or satisfy; to give pleasure to",
+     "tags": [
+      "ambitransitive"
+     ],
+     "examples": [
+      "Her presentation pleased the executives.",
+      "I'm pleased to see you've been behaving yourself."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b5ce2d780235b658",
+     "gloss": "To desire; to will; to be pleased by",
+     "tags": [
+      "ergative",
+      "intransitive"
+     ],
+     "examples": [
+      "Just do as you please.",
+      "He doesn't think, he just says whatever he pleases."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "làm vui lòng, làm hài lòng, làm vừa lòng, làm vừa ý; làm thích, làm vui; thích, muốn",
+   "tatoeba": [
+    {
+     "en": "Please go.",
+     "vi": "Hãy đi đi."
+    },
+    {
+     "en": "Please eat.",
+     "vi": "Hãy ăn đi."
+    },
+    {
+     "en": "Please stop.",
+     "vi": "Xin hãy dừng lại."
+    }
+   ]
+  },
+  {
+   "key": "put|noun",
+   "headword": "put",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "c0768485212f56ce",
+     "gloss": "The act of putting; an action; a movement; a thrust; a push",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "the put of a ball"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5c98608132261bca",
+     "gloss": "An old card game",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sự ném, sự đẩy (tạ... ); putt; , (từ lóng) người gàn dở, người quê kệch",
+   "tatoeba": [
+    {
+     "en": "Just stay put.",
+     "vi": "Ở yên đó."
+    },
+    {
+     "en": "Put the box down.",
+     "vi": "Đặt cái hộp xuống."
+    },
+    {
+     "en": "Put your shoes on.",
+     "vi": "Xỏ giày vào đi."
+    }
+   ]
+  },
+  {
+   "key": "put|verb",
+   "headword": "put",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "6cc2866aa0b91067",
+     "gloss": "To physically place (something or somebody, in, at, around, etc. someplace)",
+     "tags": [],
+     "examples": [
+      "She put her books on the table.",
+      "The police put him in a cell."
+     ],
+     "vi_candidates": [
+      "để",
+      "đặt",
+      "để, đặt, bỏ, đút, cho vào (ở đâu, vào cái gì... ); để, đặt vào, sắp đặt, sắp xếp (trong một tình trạng nào); làm cho, bắt phải"
+     ]
+    },
+    {
+     "source_id": "9983bfa93b83320b",
+     "gloss": "To place in abstract; to attach or attribute; to assign",
+     "tags": [],
+     "examples": [
+      "The government put restrictions on vehicle imports.",
+      "I put £100 on the winning horse."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "95cd049eb74c3521",
+     "gloss": "To bring or set (into a certain relation, state or condition)",
+     "tags": [],
+     "examples": [
+      "Put your house in order!",
+      "He is putting all his energy into this one task."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c6db6dd55bade548",
+     "gloss": "To express (something in a certain manner)",
+     "tags": [],
+     "examples": [
+      "When you put it that way, I guess I can see your point.",
+      "To put it bluntly, he's an idiot."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a342efb5abcb22af",
+     "gloss": "To set before one for judgment, acceptance, or rejection; to bring to the attention",
+     "tags": [],
+     "examples": [
+      "I put it to you, Sir, that you are a thief and a liar.",
+      "to put a question; to put a case"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8c85afdf3192f89f",
+     "gloss": "To set as a calculation or estimate",
+     "tags": [],
+     "examples": [
+      "They have put the cost of repairs at around £10 million."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5ad9e738f7f5b26a",
+     "gloss": "To steer; to direct one's course; to go",
+     "tags": [],
+     "examples": [
+      "to put to sea"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5580d3e14fde8259",
+     "gloss": "To sell (assets) under the terms of a put option",
+     "tags": [],
+     "examples": [
+      "He got out of his Procter and Gamble bet by putting his shares at 80."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "đưa, đưa ra, đem ra; dùng, sử dụng; diễn đạt, diễn tả, nói, dịch ra; đánh giá, ước lượng, cho là",
+   "tatoeba": [
+    {
+     "en": "Just stay put.",
+     "vi": "Ở yên đó."
+    },
+    {
+     "en": "Put the box down.",
+     "vi": "Đặt cái hộp xuống."
+    },
+    {
+     "en": "Put your shoes on.",
+     "vi": "Xỏ giày vào đi."
     }
    ]
   }

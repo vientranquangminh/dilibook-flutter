@@ -2,6 +2,42 @@
  "chunk": "0005",
  "items": [
   {
+   "key": "love on|verb",
+   "headword": "love on",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "ad5db38504c8a35a",
+     "gloss": "To show affection to",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "make after|verb",
+   "headword": "make after",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "f7a0a6ad656050d1",
+     "gloss": "To chase",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
    "key": "make into|verb",
    "headword": "make into",
    "pos": "verb",
@@ -760,9 +796,7 @@
      "examples": [
       "Part finished"
      ],
-     "vi_candidates": [
-      "một phần"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b4874f8e56b29fd5",
@@ -776,7 +810,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "một phần",
    "tatoeba": [
     {
      "en": "It's part of life.",
@@ -899,9 +933,7 @@
       "intransitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "chia thành từng phần, chia làm đôi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "e6f5e734502d28e2",
@@ -965,7 +997,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "rẽ ra, tách ra, tách làm đôi; phân phối, chia phần (cái gì); rẽ ra, tách ra, đứt; chia tay, từ biệt, ra đi",
+   "vi_general": "chia thành từng phần, chia làm đôi; rẽ ra, tách ra, tách làm đôi; phân phối, chia phần (cái gì); rẽ ra, tách ra, đứt",
    "tatoeba": [
     {
      "en": "It's part of life.",
@@ -1125,9 +1157,7 @@
      "examples": [
       "He stated that he was willing to help."
      ],
-     "vi_candidates": [
-      "phát biểu, nói rõ, tuyên bố"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "f2e016d3a5e877c4",
@@ -1141,7 +1171,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "định (ngày, giờ); biểu diễn bằng ký hiệu (một phương trình...)",
+   "vi_general": "phát biểu, nói rõ, tuyên bố; định (ngày, giờ); biểu diễn bằng ký hiệu (một phương trình...)",
    "tatoeba": [
     {
      "en": "She left France for the United States.",
@@ -1325,9 +1355,7 @@
      "examples": [
       "High above, vultures circled around."
      ],
-     "vi_candidates": [
-      "xung quanh"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "bb6d14911286ac13",
@@ -1414,7 +1442,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "vòng quanh; đó đây, chỗ này, chỗ nọ, khắp nơi; quanh quẩn, loanh quanh, ở gần",
+   "vi_general": "xung quanh; vòng quanh; đó đây, chỗ này, chỗ nọ, khắp nơi; quanh quẩn, loanh quanh, ở gần",
    "tatoeba": [
     {
      "en": "Is Tom around?",
@@ -1444,9 +1472,7 @@
       "She wore a gold chain around her neck.",
       "I planted a row of lilies around the statue."
      ],
-     "vi_candidates": [
-      "xung quanh, vòng quanh"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b46ceeb02458b18e",
@@ -1509,7 +1535,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đó đây, khắp; khoảng chừng, gần",
+   "vi_general": "xung quanh, vòng quanh; đó đây, khắp; khoảng chừng, gần",
    "tatoeba": [
     {
      "en": "Is Tom around?",
@@ -2109,9 +2135,7 @@
      "gloss": "Greater in amount or quantity",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "so sánh hơn của good"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "1c9f0e7a31ac3b4a",
@@ -2133,7 +2157,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "so sánh hơn của well; hơn, tốt hơn, khá hơn, hay hơn, đẹp hơn; khoẻ hơn, dễ chịu hơn, đã đỡ (người ốm...)",
+   "vi_general": "hơn, tốt hơn, khá hơn, hay hơn, đẹp hơn; khoẻ hơn, dễ chịu hơn, đã đỡ (người ốm...)",
    "tatoeba": [
     {
      "en": "That's better.",
@@ -2190,22 +2214,6 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "b228a20ca09129fe",
-     "gloss": "Had better",
-     "tags": [
-      "auxiliary",
-      "colloquial",
-      "modal"
-     ],
-     "examples": [
-      "It's getting late. You better get on home.",
-      "Nobody better hurt any of my kids."
-     ],
-     "vi_candidates": [
-      "làm cho tốt hơn, cải tiến, cải thiện"
-     ]
-    },
-    {
      "source_id": "95d3ef65db8867b0",
      "gloss": "To improve",
      "tags": [
@@ -2245,9 +2253,23 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "b228a20ca09129fe",
+     "gloss": "Had better",
+     "tags": [
+      "auxiliary",
+      "colloquial",
+      "modal"
+     ],
+     "examples": [
+      "It's getting late. You better get on home.",
+      "Nobody better hurt any of my kids."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "vượt, hơn",
+   "vi_general": "làm cho tốt hơn, cải tiến, cải thiện; vượt, hơn",
    "tatoeba": [
     {
      "en": "That's better.",
@@ -2274,9 +2296,7 @@
      "gloss": "Anything that is found (usually valuable), as objects on an archeological site or a person with talent",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "sự tìm thấy (chồn, cáo, mỏ, vàng... )"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c6b4e78ad679ca2b",
@@ -2286,7 +2306,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "vật tìm thấy",
+   "vi_general": "sự tìm thấy (chồn, cáo, mỏ, vàng... ); vật tìm thấy",
    "tatoeba": [
     {
      "en": "Find Tom.",
@@ -2418,23 +2438,6 @@
      "vi": "Cậu sẽ thấy chán đó."
     }
    ]
-  },
-  {
-   "key": "540|noun",
-   "headword": "540",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "13ba8d1b9a68b7a6",
-     "gloss": "The act of spinning 540 degrees in the air, making 1+¹⁄₂ turns",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
   },
   {
    "key": "come on|intj",
@@ -2683,13 +2686,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "9f3920ca992f3ed1",
-     "gloss": "To score a try",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "1f9ed760959a05d7",
      "gloss": "To pat down (someone) and then rob them",
      "tags": [
@@ -2714,6 +2710,16 @@
      "examples": [
       "That song really went over with the audience."
      ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6549a380ed23e27b",
+     "gloss": "To convert to Roman Catholicism",
+     "tags": [
+      "dated",
+      "intransitive"
+     ],
+     "examples": [],
      "vi_candidates": []
     }
    ],
@@ -3108,9 +3114,7 @@
       "How high above land did you fly?",
       "The desks were piled high with magazines."
      ],
-     "vi_candidates": [
-      "cao, ở mức độ cao"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "137e558e59eab576",
@@ -3131,7 +3135,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "lớn; mạnh mẽ, dữ dội, mãnh liệt; giận dữ; sang trọng, xa hoa",
+   "vi_general": "cao, ở mức độ cao; lớn; mạnh mẽ, dữ dội, mãnh liệt; giận dữ; sang trọng, xa hoa",
    "tatoeba": [
     {
      "en": "They're all high school students.",
@@ -3163,9 +3167,7 @@
       "It was one of the highs of his career.",
       "Inflation reached a ten-year high."
      ],
-     "vi_candidates": [
-      "độ cao; điểm cao"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "9e68f73713abce53",
@@ -3221,7 +3223,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "quân bài cao nhất (đánh ra hay rút được); nơi cao, trời cao",
+   "vi_general": "độ cao; điểm cao; quân bài cao nhất (đánh ra hay rút được); nơi cao, trời cao",
    "tatoeba": [
     {
      "en": "They're all high school students.",
@@ -3432,9 +3434,7 @@
       "I hope the little we've done will be useful.",
       "Little did he do to make me comfortable."
      ],
-     "vi_candidates": [
-      "ít, chẳng bao nhiêu, không nhiều"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "23b5aa2ffd04abb9",
@@ -3483,7 +3483,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "một chút, một ít; một thời gian ngắn, một quãng ngắn",
+   "vi_general": "ít, chẳng bao nhiêu, không nhiều; một chút, một ít; một thời gian ngắn, một quãng ngắn",
    "tatoeba": [
     {
      "en": "I have a little money.",
@@ -3660,9 +3660,7 @@
      "examples": [
       "A civilised society should always look after the old in the community."
      ],
-     "vi_candidates": [
-      "of old xưa, ngày xưa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5f9154bb0d914f03",
@@ -3702,7 +3700,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "of old xưa, ngày xưa",
    "tatoeba": [
     {
      "en": "Tom was old.",
@@ -3909,9 +3907,7 @@
       "This napkin fell to the floor, could you please bring me another?",
       "There is one sterling and here is another"
      ],
-     "vi_candidates": [
-      "người khác, cái khác; người kia, cái kia"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "30bb10a629319ad4",
@@ -3933,7 +3929,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người cùng loại, vật cùng loại; người hệt như, vật hệt như",
+   "vi_general": "người khác, cái khác; người kia, cái kia; người cùng loại, vật cùng loại; người hệt như, vật hệt như",
    "tatoeba": [
     {
      "en": "Try another door.",
@@ -4136,39 +4132,86 @@
    ]
   },
   {
-   "key": "things|noun",
-   "headword": "things",
+   "key": "thing|noun",
+   "headword": "thing",
    "pos": "noun",
-   "cefr": null,
+   "cefr": "A1",
    "senses": [
     {
-     "source_id": "59bcdd5c2c777507",
-     "gloss": "One's clothes, furniture, luggage, or possessions collectively; stuff",
+     "source_id": "2c1075106160319f",
+     "gloss": "That which is considered to exist as a separate entity, object, quality or concept",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "vật",
+      "điều",
+      "thứ",
+      "cái, đồ, vật, thứ, thức, điều, sự, việc, món; vấn đề, điều, công việc, sự việc, chuyện"
+     ]
+    },
+    {
+     "source_id": "1666a343c222cdcf",
+     "gloss": "A word, symbol, sign, or other referent that can be used to refer to any entity",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fcd42e04ec2a445d",
+     "gloss": "An individual object or distinct entity",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6edfd72bcb7f923d",
+     "gloss": "Whatever can be owned",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "d284e7d4d917b689",
+     "gloss": "Corporeal object",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b7dac36e9f55f209",
+     "gloss": "Possessions or equipment; stuff; gear",
      "tags": [
-      "plural",
-      "plural-only"
+      "in-plural"
      ],
      "examples": [
-      "Have you brought all your things with you?",
-      "Get your hands off my things!"
+      "Hold on, let me just grab my things."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "789358b88b693c9b",
-     "gloss": "The general state of affairs in a given context, e.g. one's relationship",
+     "source_id": "a4f6205bc4203cf1",
+     "gloss": "The latest fad or fashion",
      "tags": [
-      "plural",
-      "plural-only"
+      "dated"
      ],
      "examples": [
-      "Things have been rough between lately.",
-      "She wants to break things off."
+      "To go to bed late, to rise late, to breakfast late, to dine late, and to visit late, is to be “quite the thing,” or in good English, which you may understand better than the first phrase, to be in the fashion."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1b12edcdb4010b03",
+     "gloss": "A custom or practice",
+     "tags": [
+      "informal"
+     ],
+     "examples": [
+      "Cheek kissing is a French thing; you get used to it after a while."
      ],
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "đồ dùng, dụng cụ; đồ đạc, quần áo; của cải, tài sản",
    "tatoeba": [
     {
      "en": "Pack your things.",
@@ -4445,9 +4488,7 @@
       "This treatment protects the under portion of the car from rust.",
       "(in compounds) underbelly, underside, undershirt, undersecretary"
      ],
-     "vi_candidates": [
-      "dưới"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b34ee80a3e5c3333",
@@ -4482,7 +4523,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "dưới",
    "tatoeba": [
     {
      "en": "Am I under arrest?",
@@ -4514,9 +4555,7 @@
       "pulled under by the currents",
       "weighed under by worry"
      ],
-     "vi_candidates": [
-      "dưới"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3fafafd04ec50ae1",
@@ -4568,7 +4607,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "dưới",
    "tatoeba": [
     {
      "en": "Am I under arrest?",
@@ -4949,15 +4988,6 @@
       "colloquial"
      ],
      "examples": [],
-     "vi_candidates": [
-      "như gà chọi; dũng cảm, anh dũng, gan dạ"
-     ]
-    },
-    {
-     "source_id": "51a909a70060f187",
-     "gloss": "Injured, lame",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -4973,9 +5003,16 @@
      "tags": [],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "51a909a70060f187",
+     "gloss": "Injured, lame",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "có nghị lực; bị bại liệt (chân, tay); què, thọt",
+   "vi_general": "như gà chọi; dũng cảm, anh dũng, gan dạ; có nghị lực; bị bại liệt (chân, tay); què, thọt",
    "tatoeba": [
     {
      "en": "Begin the game.",
@@ -5125,9 +5162,7 @@
       "intransitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "đánh bạc"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "45375349d9d8b24f",
@@ -5160,7 +5195,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thao túng (một tình huống), thường theo một cách bất lương hay không công bằng",
+   "vi_general": "đánh bạc; thao túng (một tình huống), thường theo một cách bất lương hay không công bằng",
    "tatoeba": [
     {
      "en": "Begin the game.",
@@ -5173,102 +5208,6 @@
     {
      "en": "I know what your game is.",
      "vi": "Tao biết tỏng trò của mày rồi."
-    }
-   ]
-  },
-  {
-   "key": "thing|noun",
-   "headword": "thing",
-   "pos": "noun",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "2c1075106160319f",
-     "gloss": "That which is considered to exist as a separate entity, object, quality or concept",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "vật",
-      "điều",
-      "thứ",
-      "cái, đồ, vật, thứ, thức, điều, sự, việc, món; vấn đề, điều, công việc, sự việc, chuyện"
-     ]
-    },
-    {
-     "source_id": "1666a343c222cdcf",
-     "gloss": "A word, symbol, sign, or other referent that can be used to refer to any entity",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "fcd42e04ec2a445d",
-     "gloss": "An individual object or distinct entity",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6edfd72bcb7f923d",
-     "gloss": "Whatever can be owned",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "d284e7d4d917b689",
-     "gloss": "Corporeal object",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b7dac36e9f55f209",
-     "gloss": "Possessions or equipment; stuff; gear",
-     "tags": [
-      "in-plural"
-     ],
-     "examples": [
-      "Hold on, let me just grab my things."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "a4f6205bc4203cf1",
-     "gloss": "The latest fad or fashion",
-     "tags": [
-      "dated"
-     ],
-     "examples": [
-      "To go to bed late, to rise late, to breakfast late, to dine late, and to visit late, is to be “quite the thing,” or in good English, which you may understand better than the first phrase, to be in the fashion."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "1b12edcdb4010b03",
-     "gloss": "A custom or practice",
-     "tags": [
-      "informal"
-     ],
-     "examples": [
-      "Cheek kissing is a French thing; you get used to it after a while."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "đồ dùng, dụng cụ; đồ đạc, quần áo; của cải, tài sản",
-   "tatoeba": [
-    {
-     "en": "I can't think of a thing.",
-     "vi": "Tôi không nghĩ ra được cái gì hết."
-    },
-    {
-     "en": "I think I did the right thing.",
-     "vi": "Tôi nghĩ tôi đã làm một việc đúng."
-    },
-    {
-     "en": "Tom did the same thing in 2013.",
-     "vi": "Tom đã làm điều tương tự vào năm 2013."
     }
    ]
   }

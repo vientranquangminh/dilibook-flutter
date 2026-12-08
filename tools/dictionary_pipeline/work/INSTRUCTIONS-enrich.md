@@ -61,14 +61,15 @@ Each item is one headword and part of speech:
 
 ## Worked examples
 
-From the real chunks (`bank|noun` in 0025, `run|verb` in 0010, `light|noun` in 0017). Only
+From the real chunks (`bank|noun` in 0025, `run|verb` in 0010, `light|noun` in 0016). Only
 the output items are shown; open the chunk to see the full input.
 
 ### `bank|noun`
 
-Kept: money (main sense), river edge, a row of things. Dropped: galley bench, judges'
-bench, keyboard row (rare or historical); the branch-office sense is folded into the main
-one by keeping only the main one; the sea-bed sense is technical.
+Kept: money (main sense), river edge, a slope of earth. Dropped: the card-game controller
+and the joint fund (rare or historical), the aircraft incline (technical, and the verb
+covers it); the branch-office sense is folded into the main one by keeping only the main
+one; the sea-bed sense is technical.
 
 ```json
 {"key": "bank|noun", "senses": [
@@ -82,11 +83,11 @@ one by keeping only the main one; the sea-bed sense is technical.
    "meaning_vi": "bờ (sông, hồ)", "cefr": "B1",
    "example": {"en": "We had a picnic on the bank of the river.",
                "vi": "Chúng tôi đi dã ngoại trên bờ sông.", "source": "generated"}},
-  {"source_id": "983b12e71a928ce7", "guideword": "row",
-   "definition_en": "a long row of similar things, such as switches or machines, placed together",
-   "meaning_vi": "dãy, hàng", "cefr": "C1",
-   "example": {"en": "The pilot checked a bank of switches.",
-               "vi": "Phi công kiểm tra một dãy công tắc.", "source": "generated"}}]}
+  {"source_id": "4bbbb2291232da0c", "guideword": "slope",
+   "definition_en": "a raised area of ground that slopes at the sides",
+   "meaning_vi": "đê, gò, bờ dốc", "cefr": "B2",
+   "example": {"en": "The children rolled down the grassy bank.",
+               "vi": "Bọn trẻ lăn xuống con dốc phủ cỏ.", "source": "generated"}}]}
 ```
 
 ### `run|verb`
@@ -127,8 +128,8 @@ dropped.
 
 ### `light|noun`
 
-Kept: brightness, a lamp. Dropped: the curling stone, the Australian beer and the
-historical cavalry soldier (narrow), and the two physics senses (technical). The
+Kept: brightness, a lamp. Dropped: the two physics senses (technical), the traffic light,
+enlightenment and the notable person (less central for a short entry). The
 "source of light" sense is merged into the lamp sense by keeping only the clearer one.
 
 ```json

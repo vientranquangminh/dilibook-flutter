@@ -2,423 +2,6 @@
  "chunk": "0010",
  "items": [
   {
-   "key": "water|noun",
-   "headword": "water",
-   "pos": "noun",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "af612fa97e93dcd5",
-     "gloss": "An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "By the action of electricity, the water was resolved into its two parts, oxygen and hydrogen."
-     ],
-     "vi_candidates": [
-      "nước"
-     ]
-    },
-    {
-     "source_id": "05c0902bb14895cb",
-     "gloss": "The liquid form of this substance: liquid H₂O",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "May I have a glass of water?",
-      "Your plants need more water."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "116bc7d2219041a0",
-     "gloss": "A serving of liquid water",
-     "tags": [
-      "countable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8c370875a9213098",
-     "gloss": "The aforementioned liquid, considered one of the Classical elements or basic elements of alchemy",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [
-      "He showed me the river of living water, sparkling like crystal, flowing from the throne of God."
-     ],
-     "vi_candidates": [
-      "thuỷ"
-     ]
-    },
-    {
-     "source_id": "cd1a7184fb8f998d",
-     "gloss": "Water in a body; an area of open water",
-     "tags": [
-      "in-plural",
-      "uncountable"
-     ],
-     "examples": [
-      "The president expressed hope that creating rain over waters between the countries would help reduce pollution.",
-      "And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "701e5a6e0e6a566e",
-     "gloss": "Mineral water",
-     "tags": [
-      "countable",
-      "sometimes"
-     ],
-     "examples": [
-      "Perrier is the most popular water in this restaurant."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "10ff7fd2848fb9d5",
-     "gloss": "Spa water; hot springs",
-     "tags": [
-      "countable",
-      "in-plural",
-      "often"
-     ],
-     "examples": [
-      "Many people visit Bath to take the waters."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "fc1abf82837e3120",
-     "gloss": "A solution in water of a gaseous or readily volatile substance",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [
-      "ammonia water"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "It's water.",
-     "vi": "Đó là nước."
-    },
-    {
-     "en": "I added water.",
-     "vi": "Tôi đã thêm nước."
-    },
-    {
-     "en": "Add more water.",
-     "vi": "Thêm nhiều nước vào đi."
-    }
-   ]
-  },
-  {
-   "key": "water|verb",
-   "headword": "water",
-   "pos": "verb",
-   "cefr": "B2",
-   "senses": [
-    {
-     "source_id": "626ab3902608eec4",
-     "gloss": "To wet or supply with water; to moisten; to overflow with water; to irrigate",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "db366aa4e9b78d25",
-     "gloss": "To pour water into the soil surrounding (plants)",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "tưới"
-     ]
-    },
-    {
-     "source_id": "30c79f59be31132e",
-     "gloss": "To provide (animals) with water for drinking",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "I need to water the cattle."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "70534313cd7ba0a1",
-     "gloss": "To provide water to (someone)",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "We fed and watered the refugees."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5cf2956e7a7d677a",
-     "gloss": "To urinate onto",
-     "tags": [
-      "colloquial",
-      "transitive"
-     ],
-     "examples": [
-      "Nature called, so I stepped into the woods and watered a tree."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "855e454aff158d7a",
-     "gloss": "To fill with or secrete water or similar liquid",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "Chopping onions makes my eyes water.",
-      "The smell of fried onions makes my mouth water."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6571e4ea1c114d05",
-     "gloss": "To get or take in water",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "The ship put into port to water."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5972a53ebab3ab30",
-     "gloss": "To gather water",
-     "tags": [
-      "intransitive"
-     ],
-     "examples": [
-      "We stopped at the same well we watered at on the last journey."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "tặng nước (cho động vật); như pee, đi đái",
-   "tatoeba": [
-    {
-     "en": "It's water.",
-     "vi": "Đó là nước."
-    },
-    {
-     "en": "I added water.",
-     "vi": "Tôi đã thêm nước."
-    },
-    {
-     "en": "Add more water.",
-     "vi": "Thêm nhiều nước vào đi."
-    }
-   ]
-  },
-  {
-   "key": "based|adj",
-   "headword": "based",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "71a2ec0a77a4f530",
-     "gloss": "Founded on; having a basis; often used in combining forms",
-     "tags": [],
-     "examples": [
-      "That was a soundly based argument.",
-      "The company opted for a subscription-based business model."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "820b6c827a231bf9",
-     "gloss": "Not caring what others think about one's personality, style, or behavior; focused on maintaining individuality",
-     "tags": [
-      "slang"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e8b5a98fc262237f",
-     "gloss": "Admirable; praiseworthy, especially if simultaneously unpopular or controversial",
-     "tags": [
-      "Internet",
-      "humorous",
-      "sometimes"
-     ],
-     "examples": [
-      "OP is based as hell"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e0e695ef0a3c5b50",
-     "gloss": "Admirable for rejecting political correctness or socially progressive values",
-     "tags": [
-      "Internet",
-      "humorous",
-      "sometimes"
-     ],
-     "examples": [
-      "based and redpilled",
-      "My last account got banned for being too based."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "This film is based on a novel.",
-     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
-    },
-    {
-     "en": "The film is based on real events.",
-     "vi": "Bộ phim dựa trên những sự kiện có thật."
-    }
-   ]
-  },
-  {
-   "key": "based|intj",
-   "headword": "based",
-   "pos": "intj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "62081d4ecdf195fe",
-     "gloss": "Indicating emphatic approval of a statement or opinion, often a controversial or unpopular one",
-     "tags": [
-      "Internet",
-      "humorous",
-      "sometimes"
-     ],
-     "examples": [
-      "—There is no ethics in communism.\n—Based."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "eb9eb7ec5233afc4",
-     "gloss": "Expressing a positive emotional reaction",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "This film is based on a novel.",
-     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
-    },
-    {
-     "en": "The film is based on real events.",
-     "vi": "Bộ phim dựa trên những sự kiện có thật."
-    }
-   ]
-  },
-  {
-   "key": "based|verb",
-   "headword": "based",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "3fe86daf17a0b7b4",
-     "gloss": "Being derived from (usually followed by on or upon)",
-     "tags": [],
-     "examples": [
-      "It's a new film based on a best-selling novel."
-     ],
-     "vi_candidates": [
-      "quá khứ và phân từ quá khứ của base"
-     ]
-    },
-    {
-     "source_id": "0dd871058d999bfb",
-     "gloss": "Having a base",
-     "tags": [],
-     "examples": [
-      "The ladder is based on the even sidewalk for stability."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "7069a78d00aa9cee",
-     "gloss": "Having a base of operations",
-     "tags": [],
-     "examples": [
-      "The company is based in New York."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "This film is based on a novel.",
-     "vi": "Bộ phim được dựng dựa trên một cuốn tiểu thuyết."
-    },
-    {
-     "en": "The film is based on real events.",
-     "vi": "Bộ phim dựa trên những sự kiện có thật."
-    }
-   ]
-  },
-  {
-   "key": "give off|verb",
-   "headword": "give off",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e38e4f59772cccb8",
-     "gloss": "To emit; to produce and send forth; to come across in some manner",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "The substance was giving off smoke.",
-      "I left because she gave off a sense of impatience with me."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "31c8cf00665fd55e",
-     "gloss": "To fuss or whine",
-     "tags": [
-      "Ireland",
-      "intransitive",
-      "slang"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
    "key": "keep back|verb",
    "headword": "keep back",
    "pos": "verb",
@@ -825,9 +408,7 @@
      "examples": [
       "He heard a call from the other side of the room."
      ],
-     "vi_candidates": [
-      "tiếng kêu, tiếng la, tiếng gọi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "64e027c374d9b8b8",
@@ -915,7 +496,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tiếng chim kêu; tiếng bắt chước tiếng chim; kèn lệnh, trống lệnh, còi hiệu; lời kêu gọi, tiếng gọi; sự mời, sự triệu tập",
+   "vi_general": "tiếng kêu, tiếng la, tiếng gọi; tiếng chim kêu; tiếng bắt chước tiếng chim; kèn lệnh, trống lệnh, còi hiệu; lời kêu gọi, tiếng gọi",
    "tatoeba": [
     {
      "en": "Call me.",
@@ -1052,15 +633,6 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "0ab013f91f7051ec",
-     "gloss": "Of, relating to, or intended for the head",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "87ece277fd06fcee",
      "gloss": "Foremost in rank or importance",
      "tags": [
@@ -1069,6 +641,15 @@
      "examples": [
       "the head cook"
      ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0ab013f91f7051ec",
+     "gloss": "Of, relating to, or intended for the head",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [],
      "vi_candidates": []
     },
     {
@@ -1252,9 +833,7 @@
       "Who heads the board of trustees?",
       "to head an army, an expedition, or a riot"
      ],
-     "vi_candidates": [
-      "làm đầu, làm chóp (cho một cái gì)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b2bb9bca999ac195",
@@ -1336,7 +915,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "hớt ngọn, chặt ngọn (cây) ((cũng) to head down); để ở đầu, ghi ở đầu (trong chương mục... ); đứng đầu, chỉ huy, lãnh đạo; đi đầu, dẫn đầu; đương đầu với, đối chọi với",
+   "vi_general": "làm đầu, làm chóp (cho một cái gì); hớt ngọn, chặt ngọn (cây) ((cũng) to head down); để ở đầu, ghi ở đầu (trong chương mục... ); đứng đầu, chỉ huy, lãnh đạo; đi đầu, dẫn đầu",
    "tatoeba": [
     {
      "en": "Head north.",
@@ -1349,57 +928,6 @@
     {
      "en": "Does your head still hurt?",
      "vi": "Đầu bạn có còn đau không?"
-    }
-   ]
-  },
-  {
-   "key": "men|noun",
-   "headword": "men",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "0aa715eafd85daa9",
-     "gloss": "(The) people, humanity, man(kind)",
-     "tags": [
-      "collective",
-      "dated",
-      "plural",
-      "plural-only"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "số nhiều của man, nghĩa là đàn ông, nam giới"
-     ]
-    },
-    {
-     "source_id": "de4235bb0a1e6b5f",
-     "gloss": "Enlisted personnel (as opposed to commissioned officers)",
-     "tags": [
-      "collective",
-      "dated",
-      "plural",
-      "plural-only"
-     ],
-     "examples": [
-      "\"Muster up the men in the barracks at 0600,\" the lieutenant said to his sergeant."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "We're men.",
-     "vi": "Chúng ta là đàn ông."
-    },
-    {
-     "en": "Men are idiots.",
-     "vi": "Đàn ông ai cũng ngu."
-    },
-    {
-     "en": "The men have mustaches.",
-     "vi": "Ông ta có ria mép."
     }
    ]
   },
@@ -1458,9 +986,7 @@
      "examples": [
       "The diplomats were advised not to interact with any foreign nationals except on official duty."
      ],
-     "vi_candidates": [
-      "kiều dân, kiều bào"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c6f8c6d8c416eeaa",
@@ -1490,7 +1016,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "kiều dân, kiều bào",
    "tatoeba": [
     {
      "en": "What's your favorite national park?",
@@ -1617,9 +1143,7 @@
      "examples": [
       "Don't write very small!"
      ],
-     "vi_candidates": [
-      "nhỏ, nhỏ bé"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "1a7ab1a709d79952",
@@ -1631,7 +1155,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nhỏ, nhỏ bé",
    "tatoeba": [
     {
      "en": "It's a small dog.",
@@ -1662,9 +1186,7 @@
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "phần nhỏ nhất, quãng bé nhất (của vật gì)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "d1db591df90ce51c",
@@ -1691,7 +1213,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "kỳ thi đấu (trong ba kỳ thi để lấy bằng tú tài văn chương ở Oc-phớt); (thông tục) đồ lặt vặt (đưa đi giặt là)",
+   "vi_general": "phần nhỏ nhất, quãng bé nhất (của vật gì); kỳ thi đấu (trong ba kỳ thi để lấy bằng tú tài văn chương ở Oc-phớt); (thông tục) đồ lặt vặt (đưa đi giặt là)",
    "tatoeba": [
     {
      "en": "It's a small dog.",
@@ -1923,10 +1445,13 @@
      "vi_candidates": []
     },
     {
-     "source_id": "43295dcfb79b932c",
-     "gloss": "The cue ball in cue games",
+     "source_id": "83bd7708ee84d7d3",
+     "gloss": "Cocaine",
      "tags": [
+      "UK",
+      "US",
       "countable",
+      "slang",
       "uncountable"
      ],
      "examples": [],
@@ -2338,9 +1863,7 @@
       "You have all come far and you will go further.",
       "He built a time machine and travelled far into the future."
      ],
-     "vi_candidates": [
-      "xa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c0f6397fe9d70b26",
@@ -2353,7 +1876,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "nhiều",
+   "vi_general": "xa; nhiều",
    "tatoeba": [
     {
      "en": "How far is it?",
@@ -2537,17 +2060,6 @@
       "intransitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "làm những việc lặt vặt, làm những việc linh tinh; (thông tục) sửa chữa lặt vặt"
-     ]
-    },
-    {
-     "source_id": "bed7571151812574",
-     "gloss": "To pierce or poke (someone or something), typically with a sharp or pointed object; to stab",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -2555,16 +2067,6 @@
      "gloss": "To work as a jobber",
      "tags": [
       "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "3957e34b9993a708",
-     "gloss": "To hit (someone) with a quick, sharp punch; to jab",
-     "tags": [
-      "Australia",
-      "transitive"
      ],
      "examples": [],
      "vi_candidates": []
@@ -2608,9 +2110,27 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "edf54177f8381f48",
+     "gloss": "To hire or let in periods of service",
+     "tags": [],
+     "examples": [
+      "to job a carriage"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "bed7571151812574",
+     "gloss": "To pierce or poke (someone or something), typically with a sharp or pointed object; to stab",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "đầu cơ; làm môi giới chạy hành xách; xoay sở kiếm chác; dở ngon gian lận để kiếm chác; buôn bán cổ phần (chứng khoán)",
+   "vi_general": "làm những việc lặt vặt, làm những việc linh tinh; (thông tục) sửa chữa lặt vặt; đầu cơ; làm môi giới chạy hành xách; xoay sở kiếm chác; dở ngon gian lận để kiếm chác",
    "tatoeba": [
     {
      "en": "Find a job.",
@@ -2640,21 +2160,21 @@
      "vi_candidates": []
     },
     {
-     "source_id": "dcf4fb06110e31d2",
-     "gloss": "Far; distant",
-     "tags": [
-      "Scotland"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "0a926a0c40df4f59",
      "gloss": "Indirect; oblique; incidental",
      "tags": [],
      "examples": [
       "a side issue; a side view or remark"
      ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "dcf4fb06110e31d2",
+     "gloss": "Far; distant",
+     "tags": [
+      "Scotland"
+     ],
+     "examples": [],
      "vi_candidates": []
     }
    ],
@@ -2815,15 +2335,6 @@
      "examples": [
       "Which will you side with, good or evil?"
      ],
-     "vi_candidates": [
-      "đứng về phe, đứng về phía; ủng hộ"
-     ]
-    },
-    {
-     "source_id": "622075f53774ccea",
-     "gloss": "To clear, tidy or sort",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -2861,9 +2372,16 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "622075f53774ccea",
+     "gloss": "To clear, tidy or sort",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "đứng về phe, đứng về phía; ủng hộ",
    "tatoeba": [
     {
      "en": "I'm by your side.",
@@ -2896,9 +2414,7 @@
       "I'm not paid to do all this paperwork for you. I will do it this once, though.",
       "So they got married. That, though, was not the end of the story."
      ],
-     "vi_candidates": [
-      "tuy nhiên, tuy thế, tuy vậy; thế nhưng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "285aa3d00a6bdfaa",
@@ -2912,7 +2428,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "tuy nhiên, tuy thế, tuy vậy; thế nhưng",
    "tatoeba": [
     {
      "en": "Though it was raining, she went out.",
@@ -2988,15 +2504,6 @@
      "tags": [],
      "examples": [
       "I gave sushi a try but I didn’t like it."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "4a18f458b27dad50",
-     "gloss": "A score in rugby league and rugby union, analogous to a touchdown in American football",
-     "tags": [],
-     "examples": [
-      "Today I scored my first try."
      ],
      "vi_candidates": []
     },
@@ -3263,9 +2770,7 @@
      "examples": [
       "Was that a yes?"
      ],
-     "vi_candidates": [
-      "tiếng vâng dạ, tiếng ừ phải"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "744afcac7809c5d5",
@@ -3277,7 +2782,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "tiếng vâng dạ, tiếng ừ phải",
    "tatoeba": [
     {
      "en": "I said yes.",
@@ -3850,196 +3355,204 @@
    "tatoeba": []
   },
   {
-   "key": "late|adj",
-   "headword": "late",
+   "key": "later|adj",
+   "headword": "later",
    "pos": "adj",
-   "cefr": "A1",
+   "cefr": "B2",
    "senses": [
     {
-     "source_id": "378bd708d0dee8eb",
-     "gloss": "Near the end of a period of time",
+     "source_id": "fa29c39f5a762267",
+     "gloss": "Coming afterward in time (used with than when comparing with another time)",
      "tags": [],
      "examples": [
-      "The seedlings appeared to be coming along nicely until a late frost killed them.",
-      "The meeting is convened for late morning."
-     ],
-     "vi_candidates": [
-      "muộn",
-      "trễ",
-      "muộn, chậm, trễ"
-     ]
-    },
-    {
-     "source_id": "bc0c1c1e65419244",
-     "gloss": "Specifically, near the end of the day",
-     "tags": [],
-     "examples": [
-      "It was getting late and I was tired."
+      "The Victorian era is a later period of English history than the Elizabethan era."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "ac54e03e0e6f2458",
-     "gloss": "Associated with the end of a period",
-     "tags": [
-      "not-comparable",
-      "usually"
-     ],
-     "examples": [
-      "Late Latin is less fully inflected than Classical Latin."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "fc3cec0b3ccfc70d",
-     "gloss": "Not arriving or occurring until after an expected time",
+     "source_id": "67ab224a92db8104",
+     "gloss": "Coming afterward in distance (following an antecedent distance as embedded within an adverbial phrase)",
      "tags": [],
      "examples": [
-      "The flowers were late in blooming because of the prolonged cold weather.",
-      "Panos was so late that he arrived at the meeting after Antonio, who had the excuse of being in hospital for most of the night."
+      "I felt some leg pain during the first mile of my run and I strained my calf two miles later."
      ],
-     "vi_candidates": [
-      "trể"
-     ]
+     "vi_candidates": []
     },
     {
-     "source_id": "66422da38d0b5651",
-     "gloss": "Levied as a surcharge on a payment which has not arrived by a specified deadline",
+     "source_id": "51561bdd53f7e0eb",
+     "gloss": "At some time in the future",
      "tags": [],
      "examples": [
-      "The power company suspended late fees during the pandemic."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "fccd17d4d209bd59",
-     "gloss": "Not having had an expected menstrual period",
-     "tags": [],
-     "examples": [
-      "I'm late, honey. Could you buy a test?"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6e1dcd3cc788811a",
-     "gloss": "Recently deceased, dead: used particularly when speaking of the dead person's actions while alive. (Generally must be preceded by a possessive or an article, commonly “the”; see usage notes. Can itself only precede the person's name, never follow it.)",
-     "tags": [
-      "euphemistic",
-      "not-comparable"
-     ],
-     "examples": [
-      "Her late husband had left her well provided for.",
-      "Mary was entitled to the crown by her late father’s testament."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "11b591d427b74fef",
-     "gloss": "Existing or holding some position not long ago, but not now; departed, or gone out of office",
-     "tags": [
-      "dated"
-     ],
-     "examples": [
-      "the late bishop of London",
-      "the late administration"
+      "The meeting was adjourned to a later date."
      ],
      "vi_candidates": []
     }
    ],
-   "vi_general": "mới rồi, gần đây",
+   "vi_general": "muộn hơn; sau; vào tương lai",
    "tatoeba": [
     {
-     "en": "Too late.",
-     "vi": "Muộn quá."
+     "en": "Tom later apologized.",
+     "vi": "Sau đó Tom đã xin lỗi."
     },
     {
-     "en": "Am I late?",
-     "vi": "Tôi có đến muộn không?"
+     "en": "Can I pay later?",
+     "vi": "Tôi có thể trả sau được không?"
     },
     {
-     "en": "Nobody arrived late.",
-     "vi": "Không ai đến muộn cả."
+     "en": "Please try again later.",
+     "vi": "Vui lòng thử lại sau."
     }
    ]
   },
   {
-   "key": "late|adv",
-   "headword": "late",
+   "key": "later|adv",
+   "headword": "later",
    "pos": "adv",
    "cefr": "A1",
    "senses": [
     {
-     "source_id": "9a8faa32b701c0f6",
-     "gloss": "After a deadline has passed, past a designated time",
+     "source_id": "36cf57f2087dc3bb",
+     "gloss": "Afterward in time (used with than when comparing with another time)",
      "tags": [],
      "examples": [
-      "We drove as fast as we could, but we still arrived late."
+      "My roommate arrived first. I arrived later.",
+      "I arrived later than my roommate."
+     ],
+     "vi_candidates": [
+      "sau",
+      "về sau; sau này"
+     ]
+    },
+    {
+     "source_id": "2447f4cf7b0cca8c",
+     "gloss": "At some unspecified time in the future",
+     "tags": [],
+     "examples": [
+      "I wanted to do it now, but I’ll have to do it later."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "d04c5f2cd4bb816f",
-     "gloss": "Formerly, especially in the context of service in a military unit",
-     "tags": [],
-     "examples": [
-      "Colonel Easterwood, late of the 34th Carbines, was a guest at the dinner party.",
-      "The Hendersons will all be there / Late of Pablo Fanque's Fair / What a scene!"
+     "source_id": "d7e3c2d162b9bd24",
+     "gloss": "What if (something problematic or unanticipated happens); if not (something undesirable will happen)",
+     "tags": [
+      "Manglish",
+      "Singlish"
      ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "32ff3b865c5084d3",
-     "gloss": "Not long ago; just now, recently",
-     "tags": [],
-     "examples": [],
+     "examples": [
+      "Compare Malay nanti (“later; if not”)",
+      "Later you fall asleep how?"
+     ],
      "vi_candidates": []
     }
    ],
    "vi_general": null,
    "tatoeba": [
     {
-     "en": "Too late.",
-     "vi": "Muộn quá."
+     "en": "Tom later apologized.",
+     "vi": "Sau đó Tom đã xin lỗi."
     },
     {
-     "en": "Am I late?",
-     "vi": "Tôi có đến muộn không?"
+     "en": "Can I pay later?",
+     "vi": "Tôi có thể trả sau được không?"
     },
     {
-     "en": "Nobody arrived late.",
-     "vi": "Không ai đến muộn cả."
+     "en": "Please try again later.",
+     "vi": "Vui lòng thử lại sau."
     }
    ]
   },
   {
-   "key": "late|noun",
-   "headword": "late",
-   "pos": "noun",
-   "cefr": null,
+   "key": "less|adv",
+   "headword": "less",
+   "pos": "adv",
+   "cefr": "A2",
    "senses": [
     {
-     "source_id": "15444fc49f32d1ad",
-     "gloss": "A shift (scheduled work period) that takes place late in the day or at night",
+     "source_id": "1ccd050a0bc65357",
+     "gloss": "Used for constructing syntactic diminutive comparatives of adjectives and adverbs",
      "tags": [
-      "informal"
+      "comparative",
+      "diminutive"
      ],
-     "examples": [],
+     "examples": [
+      "This gadget is less useful than I expected.",
+      "I'm not any less happy for being on my own."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a4b4bc4724d6bc4a",
+     "gloss": "To a smaller extent or degree",
+     "tags": [
+      "comparative",
+      "diminutive"
+     ],
+     "examples": [
+      "The grammar book was less than (that is, not at all) helpful.",
+      "That this is a positive quality makes it no less a stereotype, and therefore unacceptable."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "nhỏ hơn, bé hơn, ít hơn, không bằng, kém",
+   "tatoeba": [
+    {
+     "en": "Eat less meat.",
+     "vi": "Ăn ít thịt thôi."
+    },
+    {
+     "en": "This is much less money than we expected.",
+     "vi": "Chỗ này ít hơn chúng mình muốn."
+    },
+    {
+     "en": "Everyone is more or less interested in art.",
+     "vi": "Ai cũng ít nhiều có chút quan tâm đến nghệ thuật."
+    }
+   ]
+  },
+  {
+   "key": "less|det",
+   "headword": "less",
+   "pos": "det",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "1974c232a6796d00",
+     "gloss": "A smaller amount of; not as much",
+     "tags": [],
+     "examples": [
+      "No less than eight pints of beer.",
+      "I have less tea than coffee."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "374bfadc24876212",
+     "gloss": "Fewer; a smaller number of",
+     "tags": [
+      "proscribed"
+     ],
+     "examples": [
+      "There are less people here now.",
+      "Now there are three less green bottles hanging on the wall."
+     ],
      "vi_candidates": []
     }
    ],
    "vi_general": null,
    "tatoeba": [
     {
-     "en": "Too late.",
-     "vi": "Muộn quá."
+     "en": "Eat less meat.",
+     "vi": "Ăn ít thịt thôi."
     },
     {
-     "en": "Am I late?",
-     "vi": "Tôi có đến muộn không?"
+     "en": "This is much less money than we expected.",
+     "vi": "Chỗ này ít hơn chúng mình muốn."
     },
     {
-     "en": "Nobody arrived late.",
-     "vi": "Không ai đến muộn cả."
+     "en": "Everyone is more or less interested in art.",
+     "vi": "Ai cũng ít nhiều có chút quan tâm đến nghệ thuật."
     }
    ]
   },
@@ -4166,24 +3679,6 @@
      ]
     },
     {
-     "source_id": "dd3773872fb39868",
-     "gloss": "A group of people born in a certain year (liners)",
-     "tags": [],
-     "examples": [
-      "maknae line; hyung line; 97 line"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8684dffd585f709e",
-     "gloss": "The longer fiber(s) of flax",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "d7b07bacbbd71259",
      "gloss": "An infinitely extending one-dimensional figure that has no curvature; one that has length but not breadth or thickness",
      "tags": [],
@@ -4216,6 +3711,20 @@
     {
      "source_id": "90ddc7b8382d3484",
      "gloss": "The equator",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1f58ecff892e72fd",
+     "gloss": "One of the straight horizontal and parallel prolonged strokes on and between which the notes are placed",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "768605393d6250b6",
+     "gloss": "The goal line",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -4253,9 +3762,7 @@
       "to line troops",
       "They lined up the books against the wall."
      ],
-     "vi_candidates": [
-      "vạch, kẻ thành dòng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ccdc5abf4346e92f",
@@ -4333,7 +3840,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "làm nhăn, làm cho có ngấn, làm cho có vạch; sắp thành hàng dàn hàng; sắp hàng, đứng thành hàng ngũ; lót",
+   "vi_general": "vạch, kẻ thành dòng; làm nhăn, làm cho có ngấn, làm cho có vạch; sắp thành hàng dàn hàng; sắp hàng, đứng thành hàng ngũ",
    "tatoeba": [
     {
      "en": "Draw a line from A to B.",
@@ -4613,34 +4120,6 @@
      ]
     },
     {
-     "source_id": "3aded8009fe9a0f3",
-     "gloss": "A person; an individual",
-     "tags": [
-      "dated",
-      "humorous",
-      "slang",
-      "vulgar"
-     ],
-     "examples": [
-      "He is a queer party."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8c696a0a73e4a78d",
-     "gloss": "With to: someone who takes part in an action or affair; an accessory",
-     "tags": [
-      "dated",
-      "humorous",
-      "slang",
-      "vulgar"
-     ],
-     "examples": [
-      "I can't possibly be (a) party to that kind of reckless behaviour."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "d0f285d6398afec5",
      "gloss": "A detachment of troops selected for a particular service or duty",
      "tags": [],
@@ -4673,7 +4152,8 @@
       "I'm throwing a huge party for my 21st birthday."
      ],
      "vi_candidates": [
-      "tiệc"
+      "tiệc",
+      "tiệc, buổi liên hoan"
      ]
     },
     {
@@ -4692,9 +4172,37 @@
      "tags": [],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "3aded8009fe9a0f3",
+     "gloss": "A person; an individual",
+     "tags": [
+      "dated",
+      "humorous",
+      "slang",
+      "vulgar"
+     ],
+     "examples": [
+      "He is a queer party."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8c696a0a73e4a78d",
+     "gloss": "With to: someone who takes part in an action or affair; an accessory",
+     "tags": [
+      "dated",
+      "humorous",
+      "slang",
+      "vulgar"
+     ],
+     "examples": [
+      "I can't possibly be (a) party to that kind of reckless behaviour."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "tiệc, buổi liên hoan; những người cùng đi; người tham gia, người tham dự; đảng",
+   "vi_general": "những người cùng đi; người tham gia, người tham dự; đảng",
    "tatoeba": [
     {
      "en": "It's your party.",
@@ -4846,8 +4354,8 @@
      "vi": "Bạn chạy."
     },
     {
-     "en": "I'm going to run.",
-     "vi": "Tớ chuẩn bị chạy."
+     "en": "Tom runs fast.",
+     "vi": "Tom chạy nhanh."
     }
    ]
   },
@@ -4942,8 +4450,8 @@
      "vi": "Bạn chạy."
     },
     {
-     "en": "I'm going to run.",
-     "vi": "Tớ chuẩn bị chạy."
+     "en": "Tom runs fast.",
+     "vi": "Tom chạy nhanh."
     }
    ]
   },
@@ -5062,8 +4570,8 @@
      "vi": "Bạn chạy."
     },
     {
-     "en": "I'm going to run.",
-     "vi": "Tớ chuẩn bị chạy."
+     "en": "Tom runs fast.",
+     "vi": "Tom chạy nhanh."
     }
    ]
   },
@@ -5083,15 +4591,6 @@
      "examples": [
       "I say I did him a service by ending our relationship – now he can freely pursue his career."
      ],
-     "vi_candidates": [
-      "sự phục vụ, sự hầu hạ"
-     ]
-    },
-    {
-     "source_id": "562f336f819f1e40",
-     "gloss": "Service tree",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -5104,13 +4603,6 @@
      "examples": [
       "Lancelot was at the service of King Arthur."
      ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "27574a5097d77aad",
-     "gloss": "The sorb; the fruit of this tree",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -5163,9 +4655,31 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "3feca860bf041479",
+     "gloss": "A department in a company, organization, or institution",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a35428591295e0b6",
+     "gloss": "A function that is provided by one program or machine for another",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "This machine provides the name service for the LAN."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "ban, vụ, sở, cục, ngành phục vụ, ngành dịch vụ; sự giúp đỡ; sự có ích, sự giúp ích; sự chỉ dẫn bảo quản, sự giúp đỡ bảo quản",
+   "vi_general": "sự phục vụ, sự hầu hạ; ban, vụ, sở, cục, ngành phục vụ, ngành dịch vụ; sự giúp đỡ; sự có ích, sự giúp ích",
    "tatoeba": [
     {
      "en": "There ought to be a better bus service.",
@@ -5188,9 +4702,7 @@
      "examples": [
       "They service the customer base."
      ],
-     "vi_candidates": [
-      "bảo quản và sửa chữa (xe ô tô)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "f8bba0d87e607c0b",
@@ -5234,18 +4746,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "8ae0c553079671f1",
-     "gloss": "To perform a sexual act upon",
-     "tags": [
-      "transitive",
-      "vulgar"
-     ],
-     "examples": [
-      "He serviced her several times a week."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "ad98701100f01851",
      "gloss": "To attack",
      "tags": [
@@ -5257,54 +4757,25 @@
       "target servicing"
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "8ae0c553079671f1",
+     "gloss": "To perform a sexual act upon",
+     "tags": [
+      "transitive",
+      "vulgar"
+     ],
+     "examples": [
+      "He serviced her several times a week."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "phục vụ",
+   "vi_general": "bảo quản và sửa chữa (xe ô tô); phục vụ",
    "tatoeba": [
     {
      "en": "There ought to be a better bus service.",
      "vi": "Nên có một dịch vụ xe buýt."
-    }
-   ]
-  },
-  {
-   "key": "ate|noun",
-   "headword": "ate",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "f11777abe22a28a0",
-     "gloss": "An elder sister",
-     "tags": [
-      "Philippines"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "cd3d075835fe6fe3",
-     "gloss": "A respectful title or form of address for an older woman",
-     "tags": [
-      "Philippines"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "I just ate.",
-     "vi": "Tôi mới ăn xong."
-    },
-    {
-     "en": "Tom ate dinner.",
-     "vi": "Tom đã ăn bữa tối."
-    },
-    {
-     "en": "Tom already ate.",
-     "vi": "Tom đã ăn rồi."
     }
    ]
   },
@@ -5347,6 +4818,223 @@
      "gloss": "To swap one thing for another; to switch out (something)",
      "tags": [],
      "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "change up|verb",
+   "headword": "change up",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "28ebdb013d62d883",
+     "gloss": "To throw a pitch at a much slower than expected speed",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "He changed up on Wilson after three fastballs and struck him out."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fa16fe408fe70e85",
+     "gloss": "To confuse someone by doing something unexpected or in an unexpected way",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "I thought that we were going to study the project some more, but then he came back from the weekend and changed up, making it a top priority."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "89c3141986a81339",
+     "gloss": "To vary",
+     "tags": [
+      "informal",
+      "transitive"
+     ],
+     "examples": [
+      "change it up"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "33294976c5546caf",
+     "gloss": "To change to a higher gear in a vehicle",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "go away|intj",
+   "headword": "go away",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "69a5602dbe4069ea",
+     "gloss": "A command demanding someone to leave",
+     "tags": [],
+     "examples": [
+      "Go away! Stop annoying me!"
+     ],
+     "vi_candidates": [
+      "biến",
+      "cút",
+      "phắn",
+      "xéo",
+      "biến, cút, phắn, xéo"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "go away|verb",
+   "headword": "go away",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "6bfbd718f3023fd8",
+     "gloss": "To depart or leave a place",
+     "tags": [],
+     "examples": [
+      "I'm not going to buy it. Please go away and don't come back."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "06242c2ddbea5565",
+     "gloss": "To travel somewhere, especially on holiday or vacation",
+     "tags": [],
+     "examples": [
+      "Will you be going away at the weekend?",
+      "Are you going away this year?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "d71ef8118aff9c2e",
+     "gloss": "To go to prison to be incarcerated",
+     "tags": [
+      "euphemistic"
+     ],
+     "examples": [
+      "If you get caught, you're going away for a long time."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8ebbfc135b7319f4",
+     "gloss": "To vanish or disappear",
+     "tags": [],
+     "examples": [
+      "As you get closer the haze goes away.",
+      "This cold just won't go away."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "let into|verb",
+   "headword": "let into",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "89090edfe62520f4",
+     "gloss": "To install something in a flat surface such that it does not stick out",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0e07e92466cf9fda",
+     "gloss": "To attack (someone)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "line in|verb",
+   "headword": "line in",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "732ca9da4a17b1e0",
+     "gloss": "To finish a sketch or outline by using a permanent marker, pencil, etc. to trace over lines made with a softer implement",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "live out|verb",
+   "headword": "live out",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "7f07a80b7c927608",
+     "gloss": "To not reside on the premises of one's employer (used especially of domestic staff such as nannies, cooks, maids, etc.)",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "Our nanny used to live out, but now she lives with us."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "cb35b17c93b402e5",
+     "gloss": "To fulfill or act out a dream or fantasy or aspiration",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Jackie is going to fashion school to live out her dream of becoming a fashion designer."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "70e0a1270f6ce75d",
+     "gloss": "To pass time or to pass the remainder of one's life, especially in a particular place or situation",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "to live out one's days",
+      "He is paying $200,000 a year to live out his days on a cruise liner."
+     ],
      "vi_candidates": []
     }
    ],

@@ -2,31 +2,58 @@
  "chunk": "0355",
  "items": [
   {
-   "key": "spades|noun",
-   "headword": "spades",
+   "key": "throbbing|adj",
+   "headword": "throbbing",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "5f54d9de9bc318ad",
+     "gloss": "Beating or pounding strongly",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "I have a throbbing headache."
+     ],
+     "vi_candidates": [
+      "đập mạnh (tim, mạch... ); nhói, nhoi nhói"
+     ]
+    }
+   ],
+   "vi_general": "rộn ràng",
+   "tatoeba": []
+  },
+  {
+   "key": "throbbing|noun",
+   "headword": "throbbing",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "64a1c23210d36791",
-     "gloss": "One of the four suits of playing cards, marked with the symbol ♠",
-     "tags": [
-      "plural",
-      "plural-only"
-     ],
+     "source_id": "d086f388c3759da5",
+     "gloss": "That which throbs",
+     "tags": [],
      "examples": [],
      "vi_candidates": [
-      "pích",
-      "bích",
-      "pích, bích"
+      "sự đập mạnh, sự đập nhanh, sự rộn lên; tiếng đập mạnh; sự rộn ràng"
      ]
-    },
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "tilting|adj",
+   "headword": "tilting",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
     {
-     "source_id": "15f02140fc4e3a95",
-     "gloss": "A card game in which the spade suit cards are trumps",
+     "source_id": "de525b3b346dcbeb",
+     "gloss": "Having the property that it is the quotient of a projective module by a projective submodule, having an ext functor with itself of 0, and there being a right module as the kernel of a surjective morphism between finite direct sums of its direct summands",
      "tags": [
-      "plural",
-      "plural-only"
+      "not-comparable"
      ],
      "examples": [],
      "vi_candidates": []
@@ -36,28 +63,34 @@
    "tatoeba": []
   },
   {
-   "key": "spleen|noun",
-   "headword": "spleen",
+   "key": "tilting|noun",
+   "headword": "tilting",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "c41199c0cf4ce595",
-     "gloss": "In vertebrates, including humans, a ductless vascular gland, located in the upper left abdomen near the stomach, which destroys old red blood cells, removes debris from the bloodstream, acts as a reservoir of blood, and produces lymphocytes",
+     "source_id": "5965d9be976e83de",
+     "gloss": "The motion of something that tilts; a tilt",
      "tags": [
       "countable",
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "lách",
-      "lá lách",
-      "lá lách, tỳ"
-     ]
+     "vi_candidates": []
     },
     {
-     "source_id": "8308fe1dbbc100b4",
-     "gloss": "A fit of immoderate laughter or merriment",
+     "source_id": "4e4a979f59491ce3",
+     "gloss": "The process by which blister steel is rendered ductile by being forged with a tilt hammer",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "31418502e028391f",
+     "gloss": "A charging with (or as if with) a lance, as in jousting",
      "tags": [
       "countable",
       "uncountable"
@@ -66,125 +99,363 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "sự u uất, sự chán nản u buồn, sự buồn bực; sự hằn học; sự bực tức",
+   "vi_general": "sự nghiêng đi; sự đấu thương (trên ngựa, trên thuyền); sự rèn bằng búa đòn",
    "tatoeba": []
   },
   {
-   "key": "spleen|verb",
-   "headword": "spleen",
+   "key": "treasured|adj",
+   "headword": "treasured",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "5a1fa9b539e8b56e",
+     "gloss": "Valued; especially, having a personal value",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "tungsten|noun",
+   "headword": "tungsten",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "482fdbacde4ea587",
+     "gloss": "A rare metallic chemical element (symbol W, from Latin wolframium) with an atomic number of 74",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "He then explained that tungsten has the highest melting point, and the highest boiling point, of all known elements."
+     ],
+     "vi_candidates": [
+      "vonfam"
+     ]
+    },
+    {
+     "source_id": "e94aca2a06de3fb9",
+     "gloss": "Any of various commercially available alloys principally of tungsten",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "There was a bar of tungsten on the bench, and they were invited to feel how heavy it was."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c3ecfa4a3829e189",
+     "gloss": "A light bulb containing tungsten",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "twig|noun",
+   "headword": "twig",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "e931b4143f2593af",
+     "gloss": "A small thin branch of a tree or bush",
+     "tags": [],
+     "examples": [
+      "They used twigs and leaves as a base to start the fire."
+     ],
+     "vi_candidates": [
+      "cành",
+      "nhánh",
+      "cành con; dây nhánh nhỏ"
+     ]
+    },
+    {
+     "source_id": "b838d3b7c59513da",
+     "gloss": "Somebody, or one of their body parts, not looking developed",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "que dò mạch nước",
+   "tatoeba": [
+    {
+     "en": "He cut a twig from the tree with his knife.",
+     "vi": "Anh ấy cắt một cành con từ cây bằng con dao nhíp của mình."
+    }
+   ]
+  },
+  {
+   "key": "twig|verb",
+   "headword": "twig",
    "pos": "verb",
    "cefr": null,
    "senses": [
     {
-     "source_id": "a1530a52cc6cd652",
-     "gloss": "To annoy or irritate",
+     "source_id": "14ccd243e75d9b48",
+     "gloss": "To realise something; to catch on; to recognize someone or something",
+     "tags": [
+      "colloquial",
+      "regional"
+     ],
+     "examples": [
+      "He hasn't twigged that we're planning a surprise party for him."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ee60c9d6e4d578e0",
+     "gloss": "To be realized and understood; to click",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "49ca7a4090e749ee",
+     "gloss": "To understand the meaning of (a person); to comprehend",
+     "tags": [],
+     "examples": [
+      "Do you twig me?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "321e2d17ed8ffe90",
+     "gloss": "To observe slyly; also, to perceive; to discover",
      "tags": [],
      "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "29b0b8abc1aab554",
-     "gloss": "To complain; to rail; to vent one's spleen",
+     "source_id": "5ce8329a650d5db9",
+     "gloss": "To beat with twigs",
      "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "764b1c11270e2133",
+     "gloss": "To twitch",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3371f0bc986362f9",
+     "gloss": "To tweak",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "hiểu, nắm được; thấy, nhận thấy, cảm thấy",
+   "tatoeba": [
+    {
+     "en": "He cut a twig from the tree with his knife.",
+     "vi": "Anh ấy cắt một cành con từ cây bằng con dao nhíp của mình."
+    }
+   ]
+  },
+  {
+   "key": "txt|noun",
+   "headword": "txt",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "4727aaa12721fc62",
+     "gloss": "text, text message",
+     "tags": [
+      "Internet"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4406058c747373c2",
+     "gloss": "a .txt file",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "txt|verb",
+   "headword": "txt",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "8cf76dc05009fead",
+     "gloss": "To text; to send a text message (to)",
+     "tags": [
+      "Internet",
       "ambitransitive"
      ],
      "examples": [],
      "vi_candidates": []
-    },
-    {
-     "source_id": "870a7944d174169f",
-     "gloss": "To remove the spleen, or, by extension, to gore",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "286a41809e75d2b3",
-     "gloss": "To excise or remove",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
    "vi_general": null,
    "tatoeba": []
   },
   {
-   "key": "starlight|noun",
-   "headword": "starlight",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "ee63ec4caffbc117",
-     "gloss": "Light emitted from stars",
-     "tags": [
-      "uncountable",
-      "usually"
-     ],
-     "examples": [
-      "Meronym: starbeams"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "52f3af48683d3a49",
-     "gloss": "Light emitted by those other than the Sun",
-     "tags": [
-      "idiomatic",
-      "uncountable",
-      "usually"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "ánh sao"
-     ]
-    }
-   ],
-   "vi_general": "ánh sáng sao",
-   "tatoeba": []
-  },
-  {
-   "key": "steadfast|adj",
-   "headword": "steadfast",
+   "key": "unharmed|adj",
+   "headword": "unharmed",
    "pos": "adj",
    "cefr": null,
    "senses": [
     {
-     "source_id": "1b7894ecbab61ed5",
-     "gloss": "Fixed or unchanging; steady",
+     "source_id": "28d5a185902a8eed",
+     "gloss": "Which has not suffered harm; which has not been injured or damaged",
      "tags": [],
      "examples": [],
      "vi_candidates": [
-      "kiên định, không dao động, trước sau như một"
+      "không bị tổn hại, không can gì, bình yên vô sự (người); không suy suyển, nguyên vẹn, toàn vẹn (vật)"
      ]
-    },
-    {
-     "source_id": "172319aa4257e9a6",
-     "gloss": "Firmly loyal or constant; unswerving",
-     "tags": [],
-     "examples": [
-      "steadfast support",
-      "steadfast commitment"
-     ],
-     "vi_candidates": []
     }
    ],
-   "vi_general": "chắc chắn, vững chắc; cố định, không rời",
+   "vi_general": null,
    "tatoeba": []
   },
   {
-   "key": "stomping|adj",
-   "headword": "stomping",
+   "key": "unilaterally|adv",
+   "headword": "unilaterally",
+   "pos": "adv",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "23af7c053542c030",
+     "gloss": "In a unilateral or one-sided way",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "ở về một phía; một bên, đơn phương"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "unintentional|adj",
+   "headword": "unintentional",
    "pos": "adj",
    "cefr": null,
    "senses": [
     {
-     "source_id": "0797c5f0bfe79544",
-     "gloss": "In a way that stomps or suggests stomping; stompy; thumping",
+     "source_id": "45fd23c688f9bcc4",
+     "gloss": "Inadvertent; unwitting",
      "tags": [],
      "examples": [
-      "a stomping techno track"
+      "Near-synonyms: incidental; see also Thesaurus:accidental, Thesaurus:unintentional",
+      "His omission of her name from the acknowledgments section was unintentional; it was fixed for the second print run."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "aa3326dffc3c713e",
+     "gloss": "Unmindful",
+     "tags": [],
+     "examples": [
+      "She kindly remonstrated us for allowing our yoga to be so unintentional; she reminded us that it is supposed to be more than mere absent-minded stretching."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "không cố ý, không chủ tâm",
+   "tatoeba": []
+  },
+  {
+   "key": "unspeakable|adj",
+   "headword": "unspeakable",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "beccd9bd0e761186",
+     "gloss": "Incapable of being spoken or uttered",
+     "tags": [],
+     "examples": [
+      "1855-1882, Walt Whitman, Leaves of Grass, book xv,\nThe endless pride and outstretching of man, unspeakable joys and sorrows."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4bbc96c2aa937172",
+     "gloss": "Impossible to speak about",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3864eff1c430bcdf",
+     "gloss": "Unfit or not permitted to be spoken or described",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5cc7049f44978d0a",
+     "gloss": "Extremely bad or objectionable",
+     "tags": [],
+     "examples": [
+      "an unspeakable fool",
+      "an unspeakable play"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a58fe5700444d7e9",
+     "gloss": "That cannot be referenced in source code, due to having no usable name",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "an instance of an unspeakable type"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "không thể nói được, không diễn tả nổi ; không tả xiết",
+   "tatoeba": []
+  },
+  {
+   "key": "unspeakable|noun",
+   "headword": "unspeakable",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9f41e43d7aa9ba77",
+     "gloss": "Something that cannot or must not be spoken about",
+     "tags": [],
+     "examples": [
+      "Near-synonym: unthinkable"
      ],
      "vi_candidates": []
     }
@@ -193,14 +464,42 @@
    "tatoeba": []
   },
   {
-   "key": "stomping|noun",
-   "headword": "stomping",
-   "pos": "noun",
+   "key": "untimely|adj",
+   "headword": "untimely",
+   "pos": "adj",
    "cefr": null,
    "senses": [
     {
-     "source_id": "967064109d870f5f",
-     "gloss": "The act of one who stomps",
+     "source_id": "1669b2c4c39d88b2",
+     "gloss": "At an inopportune time",
+     "tags": [],
+     "examples": [
+      "untimely remarks"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "89cfc871d15ac038",
+     "gloss": "Early; premature",
+     "tags": [],
+     "examples": [
+      "an untimely death"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sớm, không phi mùa; không đúng lúc, không hợp thời",
+   "tatoeba": []
+  },
+  {
+   "key": "untimely|adv",
+   "headword": "untimely",
+   "pos": "adv",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "f7fb355cb0aa06cc",
+     "gloss": "Prematurely",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -210,719 +509,284 @@
    "tatoeba": []
   },
   {
-   "key": "stoop|noun",
-   "headword": "stoop",
+   "key": "uva|noun",
+   "headword": "uva",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "07377a48d36dd09a",
-     "gloss": "A stooping, bent position of the body",
-     "tags": [],
-     "examples": [
-      "The old man walked with a stoop."
+     "source_id": "a3b00f42963a8f19",
+     "gloss": "Grape, raisin, grape-like fruit",
+     "tags": [
+      "uncountable",
+      "usually"
      ],
+     "examples": [],
      "vi_candidates": [
-      "stoup"
+      "nho, nho chùm"
      ]
-    },
-    {
-     "source_id": "b87f86c2de265d4d",
-     "gloss": "A vessel for holding liquids; like a flagon but without the spout",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "3bf5461f73b257a0",
-     "gloss": "The staircase and landing or porch leading to the entrance of a residence",
-     "tags": [
-      "Canada",
-      "New-Jersey",
-      "New-York",
-      "also"
-     ],
-     "examples": [
-      "...the entrance being at the side of the house and reached by a low front stoop with four or five risers..."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "ca4c28632084c86c",
-     "gloss": "An accelerated descent in flight, as that for an attack",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "433ff83c3dd262ca",
-     "gloss": "The threshold of a doorway; a doorstep",
-     "tags": [
-      "US"
-     ],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
-   "vi_general": ", (Ca-na-đa) hiên trần (hiên không có mái che ở trước nhà); cổng; sự cúi; dáng gù lưng tôm",
+   "vi_general": null,
    "tatoeba": []
   },
   {
-   "key": "stoop|verb",
-   "headword": "stoop",
-   "pos": "verb",
+   "key": "whomever|pron",
+   "headword": "whomever",
+   "pos": "pron",
    "cefr": null,
    "senses": [
     {
-     "source_id": "4409b1b404e7c360",
-     "gloss": "To bend the upper part of the body forward and downward to a half-squatting position; crouch",
-     "tags": [],
+     "source_id": "176b93eeeea227ec",
+     "gloss": "Whatever person or persons (as object of verb or preposition)",
+     "tags": [
+      "formal"
+     ],
      "examples": [
-      "He stooped to tie his shoe-laces."
+      "The letter is addressed to whomever it may concern.",
+      "I'll marry whomever I want."
      ],
      "vi_candidates": [
-      "cúi rạp xuống"
+      "ai, người nào; bất cứ ai, bất cứ người nào, dù ai"
      ]
-    },
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "wondrous|adj",
+   "headword": "wondrous",
+   "pos": "adj",
+   "cefr": "B2",
+   "senses": [
     {
-     "source_id": "41d50ccfe789bc23",
-     "gloss": "To lower oneself; to demean oneself in doing something below one's status, standards, or morals",
+     "source_id": "c419b9acd2f36cac",
+     "gloss": "Wonderful; amazing, inspiring awe; marvelous",
+     "tags": [],
+     "examples": [
+      "We all stared open-mouthed at the wondrous sight."
+     ],
+     "vi_candidates": [
+      "; (văn học) kỳ lạ, phi thường; kỳ diệu, thần kỳ"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "wondrous|adv",
+   "headword": "wondrous",
+   "pos": "adv",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "922dc31b988179d9",
+     "gloss": "In a wonderful degree; remarkably; wondrously",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "lạ lùng, kỳ diệu"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "woof|noun",
+   "headword": "woof",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "efa6c5dc14f0d546",
+     "gloss": "Something which is interwoven with another thing",
      "tags": [
       "figuratively"
      ],
-     "examples": [
-      "Can you believe that a salesman would stoop so low as to hide his customers' car keys until they agreed to the purchase?"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "cac44107c1a94597",
-     "gloss": "Of a bird of prey: to swoop down on its prey",
-     "tags": [
-      "intransitive"
-     ],
      "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "3b05174842b7b7a1",
-     "gloss": "To cause to incline downward; to slant",
+     "source_id": "e88204fffcb49836",
+     "gloss": "An underlying foundation or structure of something; a fabric",
      "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "to stoop a cask of liquor"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "70f5c74fec0e8251",
-     "gloss": "To cause to submit; to prostrate",
-     "tags": [
-      "transitive"
+      "figuratively"
      ],
      "examples": [],
      "vi_candidates": []
-    },
+    }
+   ],
+   "vi_general": "sợi khổ (của tấm vải)",
+   "tatoeba": []
+  },
+  {
+   "key": "workable|adj",
+   "headword": "workable",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
     {
-     "source_id": "27434f46bddf61fb",
-     "gloss": "To yield; to submit; to bend, as by compulsion; to assume a position of humility or subjection",
+     "source_id": "68329476174f8200",
+     "gloss": "Capable of functioning",
      "tags": [],
-     "examples": [],
+     "examples": [
+      "They came up with a workable solution, until they could think of something better."
+     ],
      "vi_candidates": []
     },
     {
-     "source_id": "7180c76bf6f6862d",
-     "gloss": "To descend from rank or dignity; to condescend",
+     "source_id": "18cc0799964f6d80",
+     "gloss": "Able to be worked or fashioned",
      "tags": [],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": "hạ mình; sà xuống (diều hâu); cúi (đầu), khom (người); nghiêng (thùng rượu)",
+   "vi_general": "có thể làm được, có thể thực hiện được, dễ thực hiện; dễ dùng, dễ cho chạy, dễ điều khiển; dễ khai thác; dễ bị ảnh hưởng, dễ sai khiến, dễ điều khiển (người)",
    "tatoeba": []
   },
   {
-   "key": "stroking|noun",
-   "headword": "stroking",
+   "key": "yak|noun",
+   "headword": "yak",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "da48e5c615b7211e",
-     "gloss": "The act of making strokes or giving a stroke",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b8579897b8f8f9a5",
-     "gloss": "The act of laying small gathers (plaits) in cloth in regular order",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "stylistic|adj",
-   "headword": "stylistic",
-   "pos": "adj",
-   "cefr": "C1",
-   "senses": [
-    {
-     "source_id": "38245d2a06ca19f3",
-     "gloss": "Of or pertaining to style, especially to linguistic or literary style",
+     "source_id": "25d0d05befe9074d",
+     "gloss": "An ox-like mammal native to the Himalayas, Mongolia, Myanmar, and Tibet with dark, long, and silky hair, a horse-like tail, and a full, bushy mane",
      "tags": [],
      "examples": [],
      "vi_candidates": [
-      "văn phong; tu từ"
+      "bò tây tạng",
+      "bò Tây tạng"
      ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "supergirl|noun",
-   "headword": "supergirl",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
+    },
     {
-     "source_id": "05b432c7ba21790f",
-     "gloss": "A girl who is particularly successful, talented, or otherwise remarkable",
+     "source_id": "1e8a6087ec554b5e",
+     "gloss": "A talk, particular an informal talk; chattering; gossip",
      "tags": [
-      "informal"
+      "countable",
+      "slang",
+      "uncountable"
      ],
      "examples": [],
      "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "superstitious|adj",
-   "headword": "superstitious",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "d25f4ba070b6b3ce",
-     "gloss": "Susceptible to superstitions",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "mê tín"
-     ]
     },
     {
-     "source_id": "07bce96c6f0b8964",
-     "gloss": "Arising from or having the character of superstitions",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "tentatively|adv",
-   "headword": "tentatively",
-   "pos": "adv",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "b2d6b770995d2542",
-     "gloss": "In a tentative manner",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "ướm, thử; ngập ngừng; thăm dò"
-     ]
-    }
-   ],
-   "vi_general": "không dứt khoát, không quả quyết",
-   "tatoeba": []
-  },
-  {
-   "key": "thinning|adj",
-   "headword": "thinning",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "cfc96666fea036c0",
-     "gloss": "Becoming less thick, dense, or numerous",
+     "source_id": "1302a3eaaf99a2d4",
+     "gloss": "A laugh",
      "tags": [
-      "not-comparable",
-      "usually"
+      "countable",
+      "slang",
+      "uncountable"
      ],
-     "examples": [
-      "thinning hair"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "thinning|noun",
-   "headword": "thinning",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a09d7f3a7e402a2b",
-     "gloss": "Process of removing plants or parts of plants to facilitate the growth of other plants",
-     "tags": [],
      "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "68d5767e83cdbd3b",
-     "gloss": "Wood, leaves, or other plant parts removed during the process of thinning",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "edc8d399c0a9ece9",
-     "gloss": "The action or result of reducing thickness, density, or number",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "thrice|adv",
-   "headword": "thrice",
-   "pos": "adv",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e2b39cd63803babe",
-     "gloss": "Three times",
+     "source_id": "5c1d54caa89a1784",
+     "gloss": "Vomit",
      "tags": [
-      "Australia",
-      "Canada",
-      "New-Zealand",
-      "not-comparable"
+      "countable",
+      "slang",
+      "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      ", (thơ ca) ba lần"
-     ]
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ae4715debb3d92f7",
+     "gloss": "a traditional Korean flute used in court music",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "d3c13853a4669415",
+     "gloss": "A kayak",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "40fbfadef8d6525f",
+     "gloss": "cognac",
+     "tags": [
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "20bcd5334810f0d1",
+     "gloss": "A yakuza member",
+     "tags": [
+      "in-plural",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
    "tatoeba": []
   },
   {
-   "key": "touchy|adj",
-   "headword": "touchy",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "df5e6924e36fd31d",
-     "gloss": "Extremely sensitive or volatile; easily disturbed to the point of becoming unstable; requiring caution or tactfulness",
-     "tags": [],
-     "examples": [
-      "It is an extremely touchy situation, with everybody's patience wearing thin."
-     ],
-     "vi_candidates": [
-      "hay giận dỗi, dễ động lòng"
-     ]
-    },
-    {
-     "source_id": "38abe3263785579b",
-     "gloss": "Easily offended, oversensitive",
-     "tags": [],
-     "examples": [
-      "He can be very touchy when you talk about his estranged son, so be as tactful as possible."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b1559183c4674093",
-     "gloss": "Inclined to engage in physical touch",
-     "tags": [
-      "informal"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Tom is touchy.",
-     "vi": "Tom hay giận dỗi."
-    }
-   ]
-  },
-  {
-   "key": "touchy|verb",
-   "headword": "touchy",
+   "key": "yak|verb",
+   "headword": "yak",
    "pos": "verb",
    "cefr": null,
    "senses": [
     {
-     "source_id": "f9976b04e2eeaed2",
-     "gloss": "To touch",
+     "source_id": "e3305d99a03b2378",
+     "gloss": "To talk, particularly informally but persistently; to chatter or prattle",
      "tags": [
-      "ambitransitive",
-      "childish"
+      "intransitive",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "86e99dcc414ff902",
+     "gloss": "To vomit, usually as a result of excessive alcohol consumption",
+     "tags": [
+      "intransitive",
+      "slang"
      ],
      "examples": [],
      "vi_candidates": []
     }
    ],
    "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Tom is touchy.",
-     "vi": "Tom hay giận dỗi."
-    }
-   ]
-  },
-  {
-   "key": "trampoline|noun",
-   "headword": "trampoline",
-   "pos": "noun",
-   "cefr": "C1",
-   "senses": [
-    {
-     "source_id": "9791120c39e9b1e8",
-     "gloss": "A gymnastic and recreational device consisting of a piece of taut, strong fabric or rubber stretched over a (usually steel) frame using many coiled springs as anchors",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "giàn nhún",
-      "nghệ thuật nhún giàn",
-      "giàn nhún, nghệ thuật nhún giàn"
-     ]
-    },
-    {
-     "source_id": "93cd2aa6e5ec3ac3",
-     "gloss": "A competitive sport in which athletes are judged on routines of tricks performed on a trampoline",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "318483ce93bd1971",
-     "gloss": "Any of a variety of looping or jumping instructions in specific programming languages",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "035819fc18cfdb0a",
-     "gloss": "Any of a variety of indirection techniques in specific programming languages",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "tấm bạt lò xo căng trên khung (để nhào lộn)",
    "tatoeba": []
   },
   {
-   "key": "trampoline|verb",
-   "headword": "trampoline",
-   "pos": "verb",
+   "key": "zhu|noun",
+   "headword": "zhu",
+   "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "9b62101dec1a3131",
-     "gloss": "To jump (as if) on a trampoline",
+     "source_id": "33a810a55055d1ca",
+     "gloss": "An ancient Chinese unit of weight, notionally equivalent to 100 millet seeds or 1/24 of the liang/tael/Chinese ounce, chiefly used in denominating small coins in ancient and early imperial China",
      "tags": [
-      "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "dùng bạt lò xo, sử dụng bạt lò xo"
-     ]
-    },
-    {
-     "source_id": "edf2a9ba94724cbd",
-     "gloss": "To rewrite (computer code) to use trampoline instructions",
-     "tags": [
-      "transitive"
+      "historical"
      ],
      "examples": [
-      "trampolined code"
+      "Modern research showed the correct number of millet seeds greatly exceeded surviving examples of the zhu in weight, until one tried growing older millet strains for several generations without modern agrochemicals. By the third year, his seeds produced a zhu within about 5% of its known historical value."
      ],
      "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "tranquil|adj",
-   "headword": "tranquil",
-   "pos": "adj",
-   "cefr": "C1",
-   "senses": [
-    {
-     "source_id": "5fec904103db6822",
-     "gloss": "Free from emotional or mental disturbance",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "lặng lẽ, yên lặng, yên tĩnh; thanh bình"
-     ]
     },
     {
-     "source_id": "c4bdd9e7aec59e85",
-     "gloss": "Calm; without motion or sound",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "transformative|adj",
-   "headword": "transformative",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e1dcde3455d854e2",
-     "gloss": "That causes a transformation; causing a notable and lasting change",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "biến đổi, thay đổi; biến dạng"
-     ]
-    },
-    {
-     "source_id": "0ae4efd07d06eba4",
-     "gloss": "Chiefly in transformative-generative: of or relating to a theory of generative grammar in which defined operations called transformations produce new sentences from existing ones; transformational",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "trespassing|noun",
-   "headword": "trespassing",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "2613e69eeed2e706",
-     "gloss": "unauthorized entry to private property",
+     "source_id": "faa00328284ca211",
+     "gloss": "An ancient Chinese string instrument thought to have had a rectangular zither-like body with silk strings played with a bow",
      "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "underwriting|noun",
-   "headword": "underwriting",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "b5072575c50bba51",
-     "gloss": "The act of something being underwritten financially",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "sự bảo hiểm (trên biển)"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "unplanned|adj",
-   "headword": "unplanned",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "17cba290c356827a",
-     "gloss": "Unintentional; not intended",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "không có kế hoạch"
-     ]
-    },
-    {
-     "source_id": "e569f6379d73ba4a",
-     "gloss": "Spontaneous and not thought through in advance",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c2445ba47f73a886",
-     "gloss": "Not having any structure or organization",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "unsuspecting|adj",
-   "headword": "unsuspecting",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "1e0b7f1c8efac93e",
-     "gloss": "Not suspecting; without any suspicion",
-     "tags": [],
-     "examples": [
-      "He easily shot the unsuspecting target."
-     ],
-     "vi_candidates": [
-      "không nghi ngờ, không ngờ vực"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "unwelcome|adj",
-   "headword": "unwelcome",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "78f85b06b53e3fde",
-     "gloss": "Not welcome",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "đến không phi lúc (khách); khó chịu, không hay (tin tức)"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "I'm sorry if I made you feel unwelcome.",
-     "vi": "Tôi xin lỗi nếu làm bạn cảm thấy không được chào đón."
-    }
-   ]
-  },
-  {
-   "key": "unwell|adj",
-   "headword": "unwell",
-   "pos": "adj",
-   "cefr": "B1",
-   "senses": [
-    {
-     "source_id": "8ee6c78784861951",
-     "gloss": "Not in good health; not feeling well; somewhat ill",
-     "tags": [],
-     "examples": [
-      "feel unwell"
-     ],
-     "vi_candidates": [
-      "không khoẻ, khó ở, se mình"
-     ]
-    },
-    {
-     "source_id": "f8097077e5e4d14f",
-     "gloss": "Specifically, ill from menstruation; affected with, or having, catamenial; menstruant",
-     "tags": [
-      "dated",
-      "euphemistic"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "thấy tháng, hành kinh (đàn bà)",
-   "tatoeba": []
-  },
-  {
-   "key": "venting|noun",
-   "headword": "venting",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "556dbe49bca4dbbf",
-     "gloss": "The act by which something is vented",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "sự thải ra không trung (khói, hơi... )"
-     ]
-    },
-    {
-     "source_id": "535a7b758a13d8a3",
-     "gloss": "The release of unwanted gas directly into the atmosphere",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "sự làm cho thông thoáng; sự thông gió",
-   "tatoeba": []
-  },
-  {
-   "key": "ville|noun",
-   "headword": "ville",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "edc97f7f571b2d9b",
-     "gloss": "A Vietnamese village",
-     "tags": [
-      "US",
       "historical"
      ],
      "examples": [],
@@ -933,629 +797,230 @@
    "tatoeba": []
   },
   {
-   "key": "warring|adj",
-   "headword": "warring",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "d1764fa9d61cbc62",
-     "gloss": "engaged in war; belligerent",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "đang đánh nhau; đang có chiến tranh; mâu thuẫn; xung khắc"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "warring|noun",
-   "headword": "warring",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a8197851010894c0",
-     "gloss": "The act of engaging in war or conflict",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "whit|noun",
-   "headword": "whit",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "777cde7c922339d9",
-     "gloss": "The smallest part or particle imaginable; an iota",
-     "tags": [
-      "dated"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "not a whit; no whit chẳng tí nào, tuyệt đối không"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "whitehead|noun",
-   "headword": "whitehead",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "768c24d0764fd194",
-     "gloss": "A type of comedo, manifesting as a small whitish bump of the skin due to retention of sebum and dead skin cells in a skin pore blocked by a thin layer of epithelium",
-     "tags": [],
-     "examples": [
-      "Ruth knew that the whiteheads of her teenage acne were a temporary state of affairs, but that did nothing to quell her distress when an eruption hit just before prom."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "89fdf8dfdcd1bee9",
-     "gloss": "A species of passerine bird, endemic to New Zealand (Mohoua albicilla)",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "530d16e30e9eb67c",
-     "gloss": "The blue-winged snow goose, Anser caerulescens caerulescens",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "ebe86dfede0967fc",
-     "gloss": "The surf scoter duck",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "16b09b93c94083ea",
-     "gloss": "A domestic pigeon of a particular breed; a white-tailed monk",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "abode|noun",
-   "headword": "abode",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "c97a058c1587419d",
-     "gloss": "Stay or continuance in a place; sojourn",
-     "tags": [
-      "dated"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "33e6908eb7432ba8",
-     "gloss": "A residence, dwelling or habitation",
-     "tags": [
-      "formal"
-     ],
-     "examples": [
-      "of no fixed abode",
-      "humble abode"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "abomination|noun",
-   "headword": "abomination",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e94719cbbb16bea7",
-     "gloss": "An abominable act; a disgusting vice; a despicable habit",
-     "tags": [
-      "countable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "sự ghê tởm, sự kinh tởm; sự ghét cay ghét đắng"
-     ]
-    },
-    {
-     "source_id": "9f1174b5e3b32a12",
-     "gloss": "The feeling of extreme disgust and hatred",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "49b76cdb597c5549",
-     "gloss": "That which is abominable, shamefully vile; an object that excites disgust and hatred (often with religious undertones)",
-     "tags": [
-      "countable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "vật kinh tởm; việc ghê tởm; hành động đáng ghét",
-   "tatoeba": []
-  },
-  {
-   "key": "acer|noun",
-   "headword": "acer",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "03ddb1e3f15857af",
-     "gloss": "A plant of the genus Acer; a maple",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "acutely|adv",
-   "headword": "acutely",
+   "key": "abundantly|adv",
+   "headword": "abundantly",
    "pos": "adv",
-   "cefr": "C1",
-   "senses": [
-    {
-     "source_id": "6393b9b911cb8113",
-     "gloss": "In an acute manner",
-     "tags": [],
-     "examples": [
-      "I minored in physics at university, so am acutely aware of atomic structure."
-     ],
-     "vi_candidates": [
-      "sâu sắc"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "adherent|adj",
-   "headword": "adherent",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a0781a5cc9ae18f7",
-     "gloss": "Adhesive, sticking to something",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "dính chặt, bám chặt"
-     ]
-    },
-    {
-     "source_id": "228a9b69323753f6",
-     "gloss": "Having the quality of clinging or sticking fast to something",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "d709f86750b9143f",
-     "gloss": "Attaching or pressing against a different organ",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "22919de61e7a6884",
-     "gloss": "Showing adherence to a treatment",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "dính liền với, có quan hệ chặt chẽ với",
-   "tatoeba": []
-  },
-  {
-   "key": "adherent|noun",
-   "headword": "adherent",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "41ef115d5e845e87",
-     "gloss": "A person who has membership in some group, association, or religion",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "người gia nhập đảng, đảng viên, môn đồ; người trung thành, người ủng hộ (học thuyết... )"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "allotment|noun",
-   "headword": "allotment",
-   "pos": "noun",
    "cefr": "C2",
    "senses": [
     {
-     "source_id": "2c48af3cd2ba5adf",
-     "gloss": "The act of allotting",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "sự phân công, sự giao việc (phần việc); sự định dùng (một số tiền vào việc gì)"
-     ]
-    },
-    {
-     "source_id": "14fc30b06e41c70c",
-     "gloss": "Something allotted; a share, part, or portion granted or distributed",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
+     "source_id": "bbaf946c2aba5e69",
+     "gloss": "In an abundant manner; in a sufficient degree; in large measure",
+     "tags": [],
      "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "82d1355b42517bc6",
-     "gloss": "The allowance of a specific amount of money or other credit of a particular thing to a particular person",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "caae107d6f7dc1c7",
-     "gloss": "A plot of land rented from the council for growing fruit and vegetables",
-     "tags": [
-      "UK",
-      "countable",
-      "uncountable"
-     ],
+     "source_id": "c15f762627b275f9",
+     "gloss": "Extremely",
+     "tags": [],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": "sự chia phần, sự phân phối; sự định phần; phần được chia, phần được phân phối; mảnh đất được phân phối để cày cấy; sự phiên chế",
+   "vi_general": "nhiều",
    "tatoeba": []
   },
   {
-   "key": "angelic|adj",
-   "headword": "angelic",
-   "pos": "adj",
-   "cefr": null,
+   "key": "acknowledgment|noun",
+   "headword": "acknowledgment",
+   "pos": "noun",
+   "cefr": "B1",
    "senses": [
     {
-     "source_id": "8705ecb618a70576",
-     "gloss": "Belonging to, or proceeding from, angels; resembling, characteristic of, or partaking of the nature of, an angel",
-     "tags": [],
+     "source_id": "18e1ef54a2c21c1e",
+     "gloss": "The act of acknowledging",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "309c306e5ed779ef",
+     "gloss": "The act of recognizing in a particular character or relationship; recognition of existence, authority, truth, or genuineness",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "He just grunted in acknowledgment of my greeting."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "27b22ccf9cafb7e3",
+     "gloss": "A reward or other expression or token of gratitude",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
      "examples": [],
-     "vi_candidates": [
-      "thiên thần; giống thiên thần; siêu nhân"
-     ]
+     "vi_candidates": []
     },
     {
-     "source_id": "97076861be9d1056",
-     "gloss": "Very sweet-natured, well-behaved, or beautiful",
-     "tags": [],
+     "source_id": "231a46426ba1f221",
+     "gloss": "An expression of gratitude for a benefit or an obligation",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
      "examples": [
-      "an angelic child",
-      "The choir sang in angelic voices."
+      "the acknowledgment of a favor"
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "289bfd01970f4889",
-     "gloss": "Of or pertaining to angelic acid",
-     "tags": [],
+     "source_id": "fbe6f26bed7d8cf5",
+     "gloss": "A message from the addressee informing the originator that the originator's communication has been received and understood",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
      "examples": [
-      "an angelic ester"
+      "the acknowledgment of a wedding invitation"
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "365b4029a58b5165",
-     "gloss": "A regular Hausdorff space is said to be angelic if the closure of each relatively countably compact set A is compact and the closure consists of the limits of sequences in A",
-     "tags": [],
+     "source_id": "a37f0e2e9c6e32e5",
+     "gloss": "A response (ACK) sent by a receiver to indicate successful receipt of a transmission (See Wikipedia article on transmission)",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "196d2e1bd06e89f5",
+     "gloss": "A recognition as genuine or valid; an avowing or admission in legal form",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "acknowledgment of a deed"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "810f3444f8d69b39",
+     "gloss": "The act of a person admitting a child as their own",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "sự nhận, sự công nhận, sự thừa nhận; vật đền đáp, vật tạ ơn; sự đền đáp; sự báo cho biết đã nhận được (thư... )",
    "tatoeba": []
   },
   {
-   "key": "antisocial|adj",
-   "headword": "antisocial",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "b4b8ca1b0e9ee06b",
-     "gloss": "Unwilling or unable to cooperate and associate normally with other people",
-     "tags": [],
-     "examples": [
-      "antisocial person"
-     ],
-     "vi_candidates": [
-      "phản xã hội"
-     ]
-    },
-    {
-     "source_id": "97b20250e6b95d35",
-     "gloss": "Antagonistic, hostile, or unfriendly toward others; menacing",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "54387d8e93d3a989",
-     "gloss": "Opposed to social order or the principles of society; hostile toward society",
-     "tags": [],
-     "examples": [
-      "antisocial ideals"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "antisocial|noun",
-   "headword": "antisocial",
+   "key": "adoration|noun",
+   "headword": "adoration",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "a12feba3866b97c8",
-     "gloss": "An antisocial individual",
-     "tags": [],
+     "source_id": "39b65cf54da25291",
+     "gloss": "An act of religious worship",
+     "tags": [
+      "countable"
+     ],
      "examples": [],
      "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "astral|adj",
-   "headword": "astral",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "debb3376fb501a96",
-     "gloss": "Relating to or resembling the stars; starry",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "sao; gồm những vì sao"
-     ]
     },
     {
-     "source_id": "65e95602bf826bad",
-     "gloss": "Relating to an aster",
-     "tags": [],
+     "source_id": "9d3caf9faed6f09f",
+     "gloss": "Admiration or esteem",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "cf08b58c0c94d85d",
+     "gloss": "The act of adoring; loving devotion or fascination; an intense love sometimes bordering on veneration or infatuation",
+     "tags": [
+      "uncountable"
+     ],
      "examples": [
-      "astral rays",
-      "astral sphere"
+      "Because of Gerald's adoration for Katie, he was blind to her flaws."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "690dfdfec0e2ffe4",
-     "gloss": "Composed of ethereal material or non-physical (sometimes supersensible), and capable of sometimes separating from the physical body (as an astral body) to travel to other places or to other realms of existence (in or via the astral plane)",
-     "tags": [],
+     "source_id": "41c4580fd0f74105",
+     "gloss": "The selection of a pope by acclamation and before any formal ballot (excluded as a voting method in 1621 by Pope Gregory XV)",
+     "tags": [
+      "countable",
+      "historical",
+      "uncountable"
+     ],
      "examples": [],
      "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "astral|noun",
-   "headword": "astral",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
+    },
     {
-     "source_id": "edad9d37b65ff76d",
-     "gloss": "A supernatural being from the astral plane",
-     "tags": [],
+     "source_id": "0a210592db53dfdf",
+     "gloss": "Worship of Christ in the Eucharistic host in the Catholic Church, often while exposed in a monstrance",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "sự kính yêu, sự quý mến; sự mê thích, sự hết sức yêu chuộng, sự yêu thiết tha; sự tôn sùng, sự sùng bái, sự tôn thờ",
    "tatoeba": []
   },
   {
-   "key": "astray|adv",
-   "headword": "astray",
+   "key": "affectionately|adv",
+   "headword": "affectionately",
    "pos": "adv",
-   "cefr": "C1",
+   "cefr": "B2",
    "senses": [
     {
-     "source_id": "0061657e7c47e2d0",
-     "gloss": "Away from the proper path; in a wrong or unknown direction",
+     "source_id": "00320777bb41ccf5",
+     "gloss": "In an affectionate manner",
      "tags": [],
-     "examples": [],
+     "examples": [
+      "Catherine is affectionately known as \"Kit Kat\" to her friends.",
+      "The couple were touching each other affectionately."
+     ],
      "vi_candidates": [
-      "lạc đường, lạc lối"
+      "âu yếm, trìu mến"
      ]
-    },
-    {
-     "source_id": "73651c4716c6f858",
-     "gloss": "Away from what is right and good; into error or evil",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
    "vi_general": null,
    "tatoeba": []
   },
   {
-   "key": "baffling|adj",
-   "headword": "baffling",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "04fafed6656ae60e",
-     "gloss": "Puzzling, perplexing, bewildering",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "01f1c4f6766f3a85",
-     "gloss": "Frustrating",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "baffling|noun",
-   "headword": "baffling",
+   "key": "affliction|noun",
+   "headword": "affliction",
    "pos": "noun",
    "cefr": null,
    "senses": [
     {
-     "source_id": "b0dda443dc879550",
-     "gloss": "An act of foiling or thwarting",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "bal|noun",
-   "headword": "bal",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e0b30b9ff2c8fea4",
-     "gloss": "The surface of a mine",
-     "tags": [
-      "Cornwall"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "banded|adj",
-   "headword": "banded",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "cc81aab915a4e154",
-     "gloss": "Marked with bands of colour",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "đầu thắt giải buộc"
-     ]
-    },
-    {
-     "source_id": "3c3bc6af48d0c614",
-     "gloss": "Divided into bands",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "bao|noun",
-   "headword": "bao",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "ac1467728c0d6b0a",
-     "gloss": "Any of various types of steamed bread or bun used in Chinese cuisine",
+     "source_id": "943460efd40ff7f7",
+     "gloss": "A state of pain, suffering, distress or agony",
      "tags": [
       "countable",
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "bánh bao"
-     ]
-    },
-    {
-     "source_id": "b26545185991f9f8",
-     "gloss": "A mancala board game played in East Africa",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
      "vi_candidates": []
     },
     {
-     "source_id": "6e73fe8214d3edc2",
-     "gloss": "A sandwich or stuffed bun made with this bread",
+     "source_id": "e506debc88991fd1",
+     "gloss": "Something which causes pain, suffering, distress or agony",
      "tags": [
       "countable",
       "uncountable"
@@ -1564,178 +1029,73 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nỗi đau đớn, nỗi đau buồn, nỗi ưu phiền, nỗi khổ sở; tai ách, tai hoạ, hoạn nạn",
    "tatoeba": []
   },
   {
-   "key": "bathed|adj",
-   "headword": "bathed",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "7a02703eaa88571d",
-     "gloss": "clean after having bathed",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "betraying|adj",
-   "headword": "betraying",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a01946a963ad108b",
-     "gloss": "That betrays",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "betraying|noun",
-   "headword": "betraying",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "c8567dd2de54e5fc",
-     "gloss": "betrayal",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "bhai|noun",
-   "headword": "bhai",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e102a76689a84bee",
-     "gloss": "friend, dude, man",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "4b4f7dba59db703d",
-     "gloss": "brother",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "blacklist|noun",
-   "headword": "blacklist",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "6b5adf17c713704c",
-     "gloss": "A list or set of people or entities to be shunned or banned, disallowed or blocked",
-     "tags": [],
-     "examples": [
-      "The software included a lengthy blacklist of disreputable websites to block."
-     ],
-     "vi_candidates": [
-      "danh sách đen",
-      "danh sách đen, sổ bìa đen"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "blacklist|verb",
-   "headword": "blacklist",
+   "key": "allude|verb",
+   "headword": "allude",
    "pos": "verb",
-   "cefr": null,
+   "cefr": "C2",
    "senses": [
     {
-     "source_id": "861ed53b4ae58035",
-     "gloss": "To place on a blacklist; to mark a person or entity as one to be shunned or banned",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "You can blacklist known spammers with that button.",
-      "She blacklisted me from her dorm party since I yakked on her couch last time."
-     ],
-     "vi_candidates": [
-      "đưa vào danh sách đen"
-     ]
-    }
-   ],
-   "vi_general": "ghi vào danh sách đen, ghi vào sổ bìa đen",
-   "tatoeba": []
-  },
-  {
-   "key": "blunder|noun",
-   "headword": "blunder",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "43893876d8225ed7",
-     "gloss": "A clumsy or embarrassing mistake",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "nước sai lầm ngớ ngẩn (in Chess.com)"
-     ]
-    },
-    {
-     "source_id": "4bc8da9c89669d14",
-     "gloss": "A very bad move, usually caused by some tactical oversight",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "điều sai lầm, ngớ ngẩn",
-   "tatoeba": []
-  },
-  {
-   "key": "blunder|verb",
-   "headword": "blunder",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e37127a7d054516a",
-     "gloss": "To make a big mistake, especially when it is careless or stupid",
+     "source_id": "aa60c23368b75afa",
+     "gloss": "To refer to something indirectly or by suggestion; to invoke it by implication rather than mention",
      "tags": [
       "intransitive"
      ],
      "examples": [
-      "to blunder in preparing a medical prescription"
+      "First, she alluded to her husband as \"the man at home looking after the children\". Then she referred to him as \"my George\".",
+      "These speeches . . . do seem to allude unto such ministerial garments as were then in use."
      ],
      "vi_candidates": [
-      "mò mẫm"
+      "nói bóng gió, ám chỉ"
      ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "backfire|noun",
+   "headword": "backfire",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9a454682e90768d2",
+     "gloss": "A premature explosion in the cylinder of a gas or oil engine during the exhaust or the compression stroke, tending to drive the piston in the wrong direction",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     },
     {
-     "source_id": "3df2061ca7fcd4fa",
-     "gloss": "To make a bad move, especially caused by tactical oversight",
+     "source_id": "76700408a357705c",
+     "gloss": "An explosion in the exhaust passages of an internal combustion engine",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "86711afe913c1fe6",
+     "gloss": "An explosion in other equipment",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "backfire|verb",
+   "headword": "backfire",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "044d933c77f7fb0c",
+     "gloss": "Of a gun, cannon, Bunsen burner, etc., to fire in the opposite direction, for example due to an obstruction in the barrel",
      "tags": [
       "intransitive"
      ],
@@ -1743,104 +1103,983 @@
      "vi_candidates": []
     },
     {
-     "source_id": "77e3a2bd97230380",
-     "gloss": "To lose a piece due to having made a bad move [with the piece lost]",
+     "source_id": "fa4578dfdf582fd8",
+     "gloss": "Of a reciprocating engine, to experience a premature ignition of fuel or an ignition of exhaust gases, making a popping sound",
      "tags": [
-      "intransitive",
+      "intransitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "29621270faf442ac",
+     "gloss": "To fail in a manner that brings down further misfortune",
+     "tags": [
+      "idiomatic",
       "transitive"
      ],
      "examples": [
-      "blunder a rook"
+      "His attempt to make money by importing luxury cars backfired horribly when fuel prices tripled.",
+      "Her plan backfired on her."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "53c382eca5f5e1d3",
-     "gloss": "To overlook the possibility of, or end up in, a specified undesirable situation after making a bad move",
-     "tags": [
-      "intransitive",
-      "transitive"
-     ],
+     "source_id": "de773139cf69810a",
+     "gloss": "To set a back fire (small, controlled fire to limit spread of a larger fire)",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "đốt lửa chặn (cho một đám cháy khỏi lan hết cánh đồng cỏ); nổ sớm; đem lại kết quả ngược lại sự mong đợi",
+   "tatoeba": []
+  },
+  {
+   "key": "bethel|noun",
+   "headword": "bethel",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9c6a786c2c331243",
+     "gloss": "A holy place",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ce8a335927b274b9",
+     "gloss": "A chapel, especially one for sailors, converted from an old ship",
+     "tags": [],
      "examples": [
-      "blunder a draw",
-      "blunder a mate in one"
+      "1867, The Sailor's Magazine, Volumes 29-30, The American Seamen's Friend Society, page 196,\nUnder the care of this body are two Floating Bethels, one in the East and the other in the North River, a \"Missionary at large,\" and the \"New Sailor's Home,\" 338 Pearl Street. The average attendance at the Bethels is about 110 each."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "a225e93e277a3322",
-     "gloss": "To move in an unsteady way",
+     "source_id": "e82d02b9259fe627",
+     "gloss": "A chapter of Job's Daughters International",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "nhà thờ của những người không theo quốc giáo; nhà thờ của thuỷ thủ",
+   "tatoeba": []
+  },
+  {
+   "key": "bookshop|noun",
+   "headword": "bookshop",
+   "pos": "noun",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "1e1a3185acf6dc5a",
+     "gloss": "A shop that sells books",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "hiệu sách",
+      "nhà sách"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "bora|noun",
+   "headword": "bora",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "4ceef47d3b743827",
+     "gloss": "A cold, often dry, northeasterly wind which blows, sometimes in violent gusts, down from mountains on the eastern shore of the Adriatic Sea. It also applies to cold, squally, downslope winds in other parts of the world",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "451453e8aa9879cb",
+     "gloss": "An initiation ceremony for males among the Aboriginal people of New South Wales",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "gió bora",
+   "tatoeba": []
+  },
+  {
+   "key": "bower|noun",
+   "headword": "bower",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "4fa9d0e3bdc86d85",
+     "gloss": "A bedroom or private apartments, especially for a woman in a medieval castle",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "07d3c93502168723",
+     "gloss": "A dwelling; a picturesque country cottage, especially one that is used as a retreat",
+     "tags": [
+      "literary"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b07820bc7d01d986",
+     "gloss": "A shady, leafy shelter or recess in a garden or woods",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "53e0fb76fb850403",
+     "gloss": "A large structure made of grass, twigs, etc., and decorated with bright objects, used by male bower birds during courtship displays",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b6c481a4b270c69e",
+     "gloss": "A peasant; a farmer",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "32bd9a1b02e6517c",
+     "gloss": "Either of the two highest trumps in the card games euchre and five hundred (where the joker is omitted)",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "84c56cd0bbd7a427",
+     "gloss": "A type of ship's anchor, carried at the bow",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "7bf5be225f829120",
+     "gloss": "One who bows or bends",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "lùm cây, nhà nghỉ mát trong lùm cây; nhà ở; buồng the, phòng khuê; neo đằng mũi (tàu) ((cũng) bower anchor)",
+   "tatoeba": []
+  },
+  {
+   "key": "bower|verb",
+   "headword": "bower",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "3c5ba300238031ca",
+     "gloss": "To embower; to enclose",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "bree|noun",
+   "headword": "bree",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "38ec4566e962c017",
+     "gloss": "The brow; forehead",
+     "tags": [
+      "Scotland"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b932a2e5a22aadd3",
+     "gloss": "Broth",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "mi mắt; lông mày; trán; nước dùng",
+   "tatoeba": []
+  },
+  {
+   "key": "bridesmaid|noun",
+   "headword": "bridesmaid",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "24b6fe6a61e58516",
+     "gloss": "A woman who attends a bride during her wedding ceremony, as part of the main wedding party",
+     "tags": [],
+     "examples": [
+      "I'd love to be your bridesmaid at the wedding."
+     ],
+     "vi_candidates": [
+      "phù dâu",
+      "cô phù dâu"
+     ]
+    },
+    {
+     "source_id": "1df8ea5d8c35e0e8",
+     "gloss": "A person or team that perennially finishes well, but never first",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "bridesmaid|verb",
+   "headword": "bridesmaid",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "96d1e1ce8e27079d",
+     "gloss": "To act as a bridesmaid for; to attend a bride during her wedding ceremony",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "brooding|adj",
+   "headword": "brooding",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "cef69edaf426dde5",
+     "gloss": "Broody; incubating eggs by sitting on them",
+     "tags": [],
+     "examples": [
+      "A brooding hen can be aggressive."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fb2af6feb62d739c",
+     "gloss": "Deeply or seriously thoughtful",
+     "tags": [],
+     "examples": [
+      "You like T. S. Eliot's \"The Waste Land\"? You must be so brooding and deep."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "brooding|noun",
+   "headword": "brooding",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "a7f21d40d417c14b",
+     "gloss": "A spell of brooding; the time when someone broods",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "celeb|noun",
+   "headword": "celeb",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "ed8b0a9f9f9f19fc",
+     "gloss": "A celebrity; a famous person or one who is celebrated by others",
+     "tags": [
+      "informal"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "chesterfield|noun",
+   "headword": "chesterfield",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "b2ced5a6dbbc7f4a",
+     "gloss": "A couch, sofa, or love seat with padded arms and back of the same height, often curved outward at the top",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "797e508ceaca2389",
+     "gloss": "Any couch or sofa",
+     "tags": [
+      "California",
+      "Canada",
+      "dated"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "clapped|adj",
+   "headword": "clapped",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "b45892c1a2e908c7",
+     "gloss": "Extremely ugly; physically unattractive",
+     "tags": [
+      "Multicultural-London-English",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Tom clapped.",
+     "vi": "Tom đã vỗ tay."
+    },
+    {
+     "en": "I clapped.",
+     "vi": "Tôi vỗ tay."
+    }
+   ]
+  },
+  {
+   "key": "coerce|verb",
+   "headword": "coerce",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "edd68ef1c23d76b1",
+     "gloss": "To restrain by force, especially by law or authority; to repress; to curb",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3a43b53f0ee60584",
+     "gloss": "To use force, threat, fraud, or intimidation in an attempt to compel one to act against their will",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "They coerced their children into going to the country park."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9e2a7b94702f41d6",
+     "gloss": "To force an attribute, normally of a data type, to take on the attribute of another data type",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "buộc, ép, ép buộc",
+   "tatoeba": []
+  },
+  {
+   "key": "conspirator|noun",
+   "headword": "conspirator",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "dc2f4849db4903c0",
+     "gloss": "One of a group that acts in harmony to do something unlawful and unethical; a person who is part of a conspiracy",
+     "tags": [],
+     "examples": [
+      "The conspirators were rounded up by the police and arrested."
+     ],
+     "vi_candidates": [
+      "người âm mưu"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "conspire|verb",
+   "headword": "conspire",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "88a26c1c4c2db444",
+     "gloss": "To secretly plot or make plans together, often with the intention to bring bad or illegal results; to collude, to connive, to plot",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [],
+     "vi_candidates": [
+      "chung sức",
+      "hiệp lực",
+      "âm mưu",
+      "mưu hại",
+      "âm mưu, mưu hại; chung sức, hiệp lực, quy tụ lại, kết hợp lại, hùn vào"
+     ]
+    },
+    {
+     "source_id": "cc0f1f3090c6eedc",
+     "gloss": "To agree, to concur to one end",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "The press, the pulpit, and the stage / Conspire to censure and expose our age."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6a742152ebe15d80",
+     "gloss": "To work together to bring about",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Rain and sweat conspired to smudge her mascara."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "conspiring|noun",
+   "headword": "conspiring",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "c69af1cd4c2e3912",
+     "gloss": "conspiracy",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "contraceptive|adj",
+   "headword": "contraceptive",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "fefad2b0ee54fcf4",
+     "gloss": "That acts to prevent conception as a result of sexual intercourse",
+     "tags": [],
+     "examples": [
+      "She was careful to take her contraceptive pill at the same time every day."
+     ],
+     "vi_candidates": [
+      "để tránh thụ thai"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "contraceptive|noun",
+   "headword": "contraceptive",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "2e54898541e13d38",
+     "gloss": "A mechanism or means by which conception as a result of sexual intercourse can be prevented or made less likely",
+     "tags": [],
+     "examples": [
+      "Putting a pig's bladder over one's penis before intercourse is not a good contraceptive."
+     ],
+     "vi_candidates": [
+      "dụng cụ tránh thụ thai; thuốc tránh thụ thai"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "conversational|adj",
+   "headword": "conversational",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "2fb87cae9a04dee2",
+     "gloss": "Easy in conversation, chatty",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c478b515e81e26b9",
+     "gloss": "Of, relating to, or in the style of a conversation; informal and chatty",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5f2bd7f6b3942df4",
+     "gloss": "Involving a two-way exchange of messages, such as between a client and a server",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c7ca0c867cc56f0e",
+     "gloss": "Capable of engaging in conversation",
+     "tags": [],
+     "examples": [
+      "The patient is awake and conversational.",
+      "My aim is to become conversational in German."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sự nói chuyện, (thuộc) sự chuyện trò; thích nói chuyện, vui chuyện (người)",
+   "tatoeba": []
+  },
+  {
+   "key": "corrosive|adj",
+   "headword": "corrosive",
+   "pos": "adj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "bd6b127c3e8cf011",
+     "gloss": "Eating away; having the power of gradually wearing, hanging, or destroying the texture or substance of a body; as the corrosive action of an acid",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "ăn mòn"
+     ]
+    },
+    {
+     "source_id": "07b0f723a1577229",
+     "gloss": "Having the quality of fretting or vexing. Abrasive or undermining within social relationships",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1c9373847069cef5",
+     "gloss": "Destroying or undermining something gradually",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "gặm mòn, phá huỷ dần; có tác dụng xâm thực",
+   "tatoeba": []
+  },
+  {
+   "key": "corrosive|noun",
+   "headword": "corrosive",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "ec3881263364fe4a",
+     "gloss": "That which has the quality of eating or wearing away gradually",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9bc9dcb064f122ce",
+     "gloss": "Any solid, liquid or gas capable of irreparably harming living tissues or damaging material on contact",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "chất gặm mòn",
+   "tatoeba": []
+  },
+  {
+   "key": "counterpoint|noun",
+   "headword": "counterpoint",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "34e37448008b4c61",
+     "gloss": "A melody added to an existing one, especially one added to provide harmony whilst each retains its simultaneous identity; a composition consisting of such contrapuntal melodies",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b7647f97929aa2a8",
+     "gloss": "Any similar contrasting element in a work of art",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "683655641612ca35",
+     "gloss": "An opposite point",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "[…] Priests; who affecting in them selves and their followers a certein Angelical puritie, fell sodainly to the very counterpoint of justifying bestialitie."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "đối âm",
+   "tatoeba": []
+  },
+  {
+   "key": "counterpoint|verb",
+   "headword": "counterpoint",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "a31f2ff0cf8e39a8",
+     "gloss": "To compose or arrange such music",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "f39bd090b4789606",
+     "gloss": "To serve as an opposing point against",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "courting|noun",
+   "headword": "courting",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "5dd322da80583ab0",
+     "gloss": "courtship; amorous advances",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "cowardice|noun",
+   "headword": "cowardice",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "36515e92b6c3ccdb",
+     "gloss": "Lack of courage",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": [
+      "tính nhút nhát",
+      "tính nhát gan, tính nhút nhát; tính hèn nhát"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "crusher|noun",
+   "headword": "crusher",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9fe014cc8ecc18a1",
+     "gloss": "Someone or something that crushes",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "39343e64a083f3c0",
+     "gloss": "A machine designed to crush rocks",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "587e160a08a08547",
+     "gloss": "A policeman",
+     "tags": [
+      "dated",
+      "slang"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "máy nghiền, máy tán, máy đập (đá), người nghiền, người tán, người đập; cú đấm búa tạ đòn trí mạng; câu trả lời đanh thép; sự kiện hùng hồn",
+   "tatoeba": []
+  },
+  {
+   "key": "cuddling|noun",
+   "headword": "cuddling",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "e5ecc34d44ffede7",
+     "gloss": "The act of giving a cuddle",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "cyclops|noun",
+   "headword": "cyclops",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "1fa4b5e27cebfa30",
+     "gloss": "A one-eyed giant from Greek and Roman mythology",
+     "tags": [
+      "Greek",
+      "Roman"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b0371835c052091a",
+     "gloss": "A one-eyed creature of any species",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "847dfbf147028c04",
+     "gloss": "Any copepod in the genus Cyclops",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0722b5a07f89899d",
+     "gloss": "A small magnifying lens in the crystal of a watch to aid in reading the date",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3d7924b020d4a674",
+     "gloss": "A person with only one working eye",
+     "tags": [
+      "derogatory"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "người khổng lồ một mắt (thần thoại Hy lạp)",
+   "tatoeba": []
+  },
+  {
+   "key": "daw|noun",
+   "headword": "daw",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "1693985f1a6d2ec1",
+     "gloss": "A western jackdaw, Coloeus monedula, a passerine bird in the crow family (Corvidae), more commonly called jackdaw",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "quạ gáy xám"
+     ]
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "daw|verb",
+   "headword": "daw",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "d5d891db1f64a968",
+     "gloss": "To dawn",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "derail|noun",
+   "headword": "derail",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "26de4097082614c4",
+     "gloss": "Synonym of derailer: A device placed on railway tracks in order to cause a train to derail",
+     "tags": [],
+     "examples": [
+      "The derail was placed deliberately so that the train would fall into the river."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "91b12a7a26d600c2",
+     "gloss": "An instance of diverting a conversation or debate from its original topic",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "derail|verb",
+   "headword": "derail",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "8899c14322948205",
+     "gloss": "To cause to come off the tracks",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "The train was destroyed when it was derailed by the collision."
+     ],
+     "vi_candidates": [
+      "trật bánh",
+      "làm trật bánh (xe lửa... ); trật bánh (xe lửa... )"
+     ]
+    },
+    {
+     "source_id": "5e07270763aff782",
+     "gloss": "To come off the tracks",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3b848935f603b0ea",
+     "gloss": "To deviate from the previous course or direction",
      "tags": [
       "figuratively",
-      "intransitive",
-      "sometimes"
+      "intransitive"
      ],
      "examples": [
-      "I was never distinguished for address, and have often even blundered in making my bow."
+      "The conversation derailed once James brought up politics."
      ],
      "vi_candidates": []
     },
     {
-     "source_id": "f9d368e9da77a9ff",
-     "gloss": "To enter a place or become involved in a difficult situation by mistake",
+     "source_id": "9e930a3243dc8138",
+     "gloss": "To cause to deviate from a set course or direction",
      "tags": [
-      "intransitive"
+      "figuratively",
+      "transitive"
      ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "vấp váp; sai lầm, ngớ ngẩn; làm hỏng (một công việc); quản lý tồi (cơ sở kinh doanh)",
-   "tatoeba": []
-  },
-  {
-   "key": "booing|noun",
-   "headword": "booing",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "b9f886de960942a7",
-     "gloss": "A disapproving exclamation by a member of an audience",
-     "tags": [],
      "examples": [
-      "The riot sometimes spills over into the audience, and Kosky bears the proud scars of the booings he has endured."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "brownish|adj",
-   "headword": "brownish",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "1b603878c7a397d2",
-     "gloss": "Of a colour which resembles brown; somewhat brown",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "bummed|adj",
-   "headword": "bummed",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "5a83ffb2cc86fae5",
-     "gloss": "Synonym of bummed out",
-     "tags": [],
-     "examples": [
-      "I'm really bummed that we didn't get a company dinner this summer."
+      "The protesting students derailed the professor's lecture."
      ],
      "vi_candidates": []
     }

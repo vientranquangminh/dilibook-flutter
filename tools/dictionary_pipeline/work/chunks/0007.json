@@ -2,305 +2,6 @@
  "chunk": "0007",
  "items": [
   {
-   "key": "please|adv",
-   "headword": "please",
-   "pos": "adv",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "d5fcd559c2a4bd16",
-     "gloss": "Used to make a polite request",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "Please, pass the bread.",
-      "Would you please sign this form?"
-     ],
-     "vi_candidates": [
-      "xin",
-      "vui lòng",
-      "xin, vui lòng"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Please go.",
-     "vi": "Hãy đi đi."
-    },
-    {
-     "en": "Please eat.",
-     "vi": "Hãy ăn đi."
-    },
-    {
-     "en": "Please stop.",
-     "vi": "Xin hãy dừng lại."
-    }
-   ]
-  },
-  {
-   "key": "please|intj",
-   "headword": "please",
-   "pos": "intj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "c17fe1e511f512d0",
-     "gloss": "Used as an affirmative to an offer",
-     "tags": [
-      "often"
-     ],
-     "examples": [
-      "Near-synonym: thank you",
-      "May I help you? —(Yes,) please."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "256826e5f26a4d42",
-     "gloss": "Said as a request to repeat information",
-     "tags": [
-      "Cincinnati"
-     ],
-     "examples": [
-      "Customer while ordering: Can I get a [unintelligible]? Restaurant employee: Please?"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "391f0ca835f38beb",
-     "gloss": "An expression of annoyance, impatience, or exasperation",
-     "tags": [],
-     "examples": [
-      "Oh, please, do we have to hear that again?",
-      "So it's safe to let a 10-year-old use a gun? Please."
-     ],
-     "vi_candidates": [
-      "thôi mà",
-      "trời ơi",
-      "thôi mà, trời ơi"
-     ]
-    }
-   ],
-   "vi_general": "mong ông (bà...) làm ơn (ngụ ý lễ phép, tôn kính); xin lỗi; xin nhắc lại",
-   "tatoeba": [
-    {
-     "en": "Please go.",
-     "vi": "Hãy đi đi."
-    },
-    {
-     "en": "Please eat.",
-     "vi": "Hãy ăn đi."
-    },
-    {
-     "en": "Please stop.",
-     "vi": "Xin hãy dừng lại."
-    }
-   ]
-  },
-  {
-   "key": "please|verb",
-   "headword": "please",
-   "pos": "verb",
-   "cefr": "B1",
-   "senses": [
-    {
-     "source_id": "98e2d8f9f1fe1124",
-     "gloss": "To make happy or satisfy; to give pleasure to",
-     "tags": [
-      "ambitransitive"
-     ],
-     "examples": [
-      "Her presentation pleased the executives.",
-      "I'm pleased to see you've been behaving yourself."
-     ],
-     "vi_candidates": [
-      "làm vui lòng, làm hài lòng, làm vừa lòng, làm vừa ý; làm thích, làm vui"
-     ]
-    },
-    {
-     "source_id": "b5ce2d780235b658",
-     "gloss": "To desire; to will; to be pleased by",
-     "tags": [
-      "ergative",
-      "intransitive"
-     ],
-     "examples": [
-      "Just do as you please.",
-      "He doesn't think, he just says whatever he pleases."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "thích, muốn",
-   "tatoeba": [
-    {
-     "en": "Please go.",
-     "vi": "Hãy đi đi."
-    },
-    {
-     "en": "Please eat.",
-     "vi": "Hãy ăn đi."
-    },
-    {
-     "en": "Please stop.",
-     "vi": "Xin hãy dừng lại."
-    }
-   ]
-  },
-  {
-   "key": "put|noun",
-   "headword": "put",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "c0768485212f56ce",
-     "gloss": "The act of putting; an action; a movement; a thrust; a push",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [
-      "the put of a ball"
-     ],
-     "vi_candidates": [
-      "sự ném, sự đẩy (tạ... )"
-     ]
-    },
-    {
-     "source_id": "5c98608132261bca",
-     "gloss": "An old card game",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "putt; , (từ lóng) người gàn dở, người quê kệch",
-   "tatoeba": [
-    {
-     "en": "Just stay put.",
-     "vi": "Ở yên đó."
-    },
-    {
-     "en": "Put the box down.",
-     "vi": "Đặt cái hộp xuống."
-    },
-    {
-     "en": "Put your shoes on.",
-     "vi": "Xỏ giày vào đi."
-    }
-   ]
-  },
-  {
-   "key": "put|verb",
-   "headword": "put",
-   "pos": "verb",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "6cc2866aa0b91067",
-     "gloss": "To physically place (something or somebody, in, at, around, etc. someplace)",
-     "tags": [],
-     "examples": [
-      "She put her books on the table.",
-      "The police put him in a cell."
-     ],
-     "vi_candidates": [
-      "để",
-      "đặt",
-      "để, đặt, bỏ, đút, cho vào (ở đâu, vào cái gì... ); để, đặt vào, sắp đặt, sắp xếp (trong một tình trạng nào); làm cho, bắt phải"
-     ]
-    },
-    {
-     "source_id": "9983bfa93b83320b",
-     "gloss": "To place in abstract; to attach or attribute; to assign",
-     "tags": [],
-     "examples": [
-      "The government put restrictions on vehicle imports.",
-      "I put £100 on the winning horse."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "95cd049eb74c3521",
-     "gloss": "To bring or set (into a certain relation, state or condition)",
-     "tags": [],
-     "examples": [
-      "Put your house in order!",
-      "He is putting all his energy into this one task."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c6db6dd55bade548",
-     "gloss": "To express (something in a certain manner)",
-     "tags": [],
-     "examples": [
-      "When you put it that way, I guess I can see your point.",
-      "To put it bluntly, he's an idiot."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "a342efb5abcb22af",
-     "gloss": "To set before one for judgment, acceptance, or rejection; to bring to the attention",
-     "tags": [],
-     "examples": [
-      "I put it to you, Sir, that you are a thief and a liar.",
-      "to put a question; to put a case"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8c85afdf3192f89f",
-     "gloss": "To set as a calculation or estimate",
-     "tags": [],
-     "examples": [
-      "They have put the cost of repairs at around £10 million."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5ad9e738f7f5b26a",
-     "gloss": "To steer; to direct one's course; to go",
-     "tags": [],
-     "examples": [
-      "to put to sea"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5580d3e14fde8259",
-     "gloss": "To sell (assets) under the terms of a put option",
-     "tags": [],
-     "examples": [
-      "He got out of his Procter and Gamble bet by putting his shares at 80."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "đưa, đưa ra, đem ra; dùng, sử dụng; diễn đạt, diễn tả, nói, dịch ra; đánh giá, ước lượng, cho là",
-   "tatoeba": [
-    {
-     "en": "Just stay put.",
-     "vi": "Ở yên đó."
-    },
-    {
-     "en": "Put the box down.",
-     "vi": "Đặt cái hộp xuống."
-    },
-    {
-     "en": "Put your shoes on.",
-     "vi": "Xỏ giày vào đi."
-    }
-   ]
-  },
-  {
    "key": "back down|verb",
    "headword": "back down",
    "pos": "verb",
@@ -436,15 +137,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "45317b44dfde2edc",
-     "gloss": "To alight; to get off from a vehicle",
-     "tags": [
-      "Philippines"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "1e43cde80440dd47",
      "gloss": "Synonym of set, to disappear below the horizon",
      "tags": [
@@ -507,6 +199,19 @@
       "The news didn't go down well with her parents."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "deb48c9d026ca04d",
+     "gloss": "To be pleasant, etc., when eaten or drunk",
+     "tags": [
+      "UK",
+      "colloquial",
+      "intransitive"
+     ],
+     "examples": [
+      "That meal went down a treat."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -527,9 +232,7 @@
      "examples": [
       "The train went through the tunnel."
      ],
-     "vi_candidates": [
-      "thực hiện"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "888444b4161dadfe",
@@ -606,7 +309,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "kiểm tra, kiểm, soát; to enact or recite the entire length of (something); trải qua, trải nghiệm, chịu đựng; mặc đến lúc rách (quần áo, v.v.)",
+   "vi_general": "thực hiện; kiểm tra, kiểm, soát; to enact or recite the entire length of (something); trải qua, trải nghiệm, chịu đựng",
    "tatoeba": []
   },
   {
@@ -1827,13 +1530,6 @@
    "cefr": "A2",
    "senses": [
     {
-     "source_id": "0504df3d47f9da48",
-     "gloss": "Something that is number two in a series",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "50a934c7020a1f6f",
      "gloss": "A unit of time historically and commonly defined as a sixtieth of a minute which the International System of Units more precisely defines as the duration of 9,192,631,770 periods of radiation corresponding to the transition between two hyperfine levels of caesium-133 in a ground state at a temperature of absolute zero and at rest",
      "tags": [],
@@ -1848,17 +1544,8 @@
      ]
     },
     {
-     "source_id": "b21e0ec520e0f9ef",
-     "gloss": "One who supports another in a contest or combat, such as a dueller's assistant",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "(người) phụ tá"
-     ]
-    },
-    {
-     "source_id": "528901e6d37b00d4",
-     "gloss": "Something that is next in rank, quality, precedence, position, status, or authority",
+     "source_id": "0504df3d47f9da48",
+     "gloss": "Something that is number two in a series",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -1871,23 +1558,11 @@
      "vi_candidates": []
     },
     {
-     "source_id": "0b384116a0f38e37",
-     "gloss": "One who supports or seconds a motion, or the act itself, as required in certain meetings to pass judgement etc",
-     "tags": [],
-     "examples": [
-      "If we want the motion to pass, we will need a second."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "ee31833dde0a974a",
-     "gloss": "The place that is next below or after first in a race or contest",
+     "source_id": "528901e6d37b00d4",
+     "gloss": "Something that is next in rank, quality, precedence, position, status, or authority",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "hạng nhì",
-      "hạng hai"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "9bd4eddf9813f6a9",
@@ -1903,6 +1578,38 @@
       "chốc",
       "lúc"
      ]
+    },
+    {
+     "source_id": "ee31833dde0a974a",
+     "gloss": "The place that is next below or after first in a race or contest",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "hạng nhì",
+      "hạng hai"
+     ]
+    },
+    {
+     "source_id": "86e226dc7ed6212b",
+     "gloss": "A manufactured item that, though still usable, fails to meet quality control standards",
+     "tags": [
+      "plural-normally"
+     ],
+     "examples": [
+      "They were discounted because they contained blemishes, nicks or were otherwise factory seconds."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "eba61d6d6f6cfa9f",
+     "gloss": "An additional helping of food",
+     "tags": [
+      "plural-normally"
+     ],
+     "examples": [
+      "That was good barbecue. I hope I can get seconds."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": "người về nhì (trong cuộc đua); người thứ hai, vật thứ hai; viên phó; người phụ tá võ sĩ (trong cuộc thử thách đấu gươm); người săn sóc võ sĩ; người ủng hộ; người tán thành",
@@ -1928,19 +1635,6 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "90529ab09ce0b204",
-     "gloss": "To agree as a second person to (a proposal), usually to reach a necessary quorum of two. (See etymology 3 for translations.)",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "I second the motion."
-     ],
-     "vi_candidates": [
-      "giúp đỡ, phụ lực, ủng hộ"
-     ]
-    },
-    {
      "source_id": "7bfaa22618218cff",
      "gloss": "To transfer temporarily to alternative employment",
      "tags": [
@@ -1953,25 +1647,11 @@
      "vi_candidates": []
     },
     {
-     "source_id": "2cbc3eb9df2086b9",
-     "gloss": "To follow in the next place; to succeed",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "4047b42376236d38",
      "gloss": "To assist or support; to back",
      "tags": [
       "transitive"
      ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8db2a5bb23aed951",
-     "gloss": "To climb after a lead climber",
-     "tags": [],
      "examples": [],
      "vi_candidates": []
     },
@@ -1986,7 +1666,8 @@
      ],
      "vi_candidates": [
       "ủng hộ",
-      "tán thành"
+      "tán thành",
+      "giúp đỡ, phụ lực, ủng hộ; tán thành (một đề nghị)"
      ]
     },
     {
@@ -1997,9 +1678,34 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "90529ab09ce0b204",
+     "gloss": "To agree as a second person to (a proposal), usually to reach a necessary quorum of two. (See etymology 3 for translations.)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "I second the motion."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "2cbc3eb9df2086b9",
+     "gloss": "To follow in the next place; to succeed",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8db2a5bb23aed951",
+     "gloss": "To climb after a lead climber",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "tán thành (một đề nghị); thuyên chuyển; cho (một sĩ quan) nghỉ để giao công tác mới; biệt phái một thời gian; chuyển về công việc thứ hai tạm thời",
+   "vi_general": "thuyên chuyển; cho (một sĩ quan) nghỉ để giao công tác mới; biệt phái một thời gian; chuyển về công việc thứ hai tạm thời",
    "tatoeba": [
     {
      "en": "Hey, wait a second.",
@@ -2186,9 +1892,7 @@
      "examples": [
       "He went away on vacation."
      ],
-     "vi_candidates": [
-      "xa, xa cách, rời xa, xa ra, đi (xa)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ba656d8f5772a00f",
@@ -2272,7 +1976,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "biến đi, mất đi, hết đi; không ngừng liên tục; không chậm trễ, ngay lập tức",
+   "vi_general": "xa, xa cách, rời xa, xa ra, đi (xa); biến đi, mất đi, hết đi; không ngừng liên tục; không chậm trễ, ngay lập tức",
    "tatoeba": [
     {
      "en": "I ran away.",
@@ -2584,15 +2288,6 @@
      ]
     },
     {
-     "source_id": "5e99803f8d8c5c13",
-     "gloss": "leftover, remaining",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "985807c5aaf210bf",
      "gloss": "Anticlockwise, particularly when describing a change in direction or orientation",
      "tags": [],
@@ -2625,6 +2320,15 @@
      "examples": [
       "left dislocation"
      ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5e99803f8d8c5c13",
+     "gloss": "leftover, remaining",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [],
      "vi_candidates": []
     }
    ],
@@ -2711,9 +2415,7 @@
      "gloss": "The left side or direction",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "phía bên trái, phía đối diện của bên phải"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ed73ed35f0d9e833",
@@ -2746,7 +2448,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "phía đằng Tây khi một người đang đang nhìn hướng Bắc",
+   "vi_general": "phía bên trái, phía đối diện của bên phải; phía đằng Tây khi một người đang đang nhìn hướng Bắc",
    "tatoeba": [
     {
      "en": "Tom left.",
@@ -2779,13 +2481,6 @@
       "Any number of people can be reading from a given repository at a time.",
       "There are, in addition to all the red socks, a number that don’t suit me either."
      ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "38632bc861a4aa87",
-     "gloss": "Something that numbs",
-     "tags": [],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -2868,6 +2563,20 @@
       "I'm definitely interested. Here's my number. Call me back anytime."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "dc038844854a1b57",
+     "gloss": "Of a word or phrase, the state of being singular, dual or plural, shown by inflection",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "Adjectives and nouns should agree in gender, number, and case."
+     ],
+     "vi_candidates": [
+      "số"
+     ]
     }
    ],
    "vi_general": "đám, bọn, nhóm, toán; việc diễn, việc đóng (phim, kịch...); cuộc biểu diễn; nhịp điệu; câu thơ",
@@ -2901,9 +2610,7 @@
      "examples": [
       "I don’t know how many books are in the library, but they must number in the thousands."
      ],
-     "vi_candidates": [
-      "đếm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "1d05b4f646251a11",
@@ -2972,7 +2679,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "kể vào, liệt vào, tính vào; đánh số, ghi số; lên tới, tới, gồm có, có dân số là (tổng số); thọ (bao nhiêu tuổi)",
+   "vi_general": "đếm; kể vào, liệt vào, tính vào; đánh số, ghi số; lên tới, tới, gồm có, có dân số là (tổng số)",
    "tatoeba": [
     {
      "en": "That's a big number.",
@@ -3259,54 +2966,6 @@
    ]
   },
   {
-   "key": "days|noun",
-   "headword": "days",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "cabadf8a19dd1b2f",
-     "gloss": "A particular time or period of vague extent",
-     "tags": [
-      "plural",
-      "plural-only"
-     ],
-     "examples": [
-      "Things were more relaxed in Grandpa's days.",
-      "His days of being the king are over."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "cac59209a7fd58dc",
-     "gloss": "Life",
-     "tags": [
-      "plural",
-      "plural-only"
-     ],
-     "examples": [
-      "That's how he ended his days."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "It's been three days.",
-     "vi": "Ba ngày đã trôi qua."
-    },
-    {
-     "en": "It rained three days ago.",
-     "vi": "Trời mưa vào ba ngày trước."
-    },
-    {
-     "en": "Tom died three days later.",
-     "vi": "Tom chết ba ngày sau đó."
-    }
-   ]
-  },
-  {
    "key": "lot|noun",
    "headword": "lot",
    "pos": "noun",
@@ -3320,9 +2979,7 @@
       "win the whole lot (of money); i.e. jackpot",
       "lots of people think so"
      ],
-     "vi_candidates": [
-      "thăm, việc rút thăm; sự chọn bằng cách rút thăm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3022ff11ee7d0eb7",
@@ -3387,7 +3044,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "phần do rút thăm định; phần tham gia; số, phận, số phận, số mệnh; mảnh, lô (đất); mớ, lô; (số nhiều) rất nhiều, vô số, hàng đống, hàng đàn",
+   "vi_general": "thăm, việc rút thăm; sự chọn bằng cách rút thăm; phần do rút thăm định; phần tham gia; số, phận, số phận, số mệnh; mảnh, lô (đất)",
    "tatoeba": [
     {
      "en": "I walk a lot.",
@@ -3417,9 +3074,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "chia ra làm nhiều phần, chia ra làm nhiều mảnh, chia ra làm nhiều lô (đất, hàng để bán)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "bf61b2c8ac36fddc",
@@ -3433,7 +3088,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": ", (thông tục) trông non, trông cậy (ở ai, cái gì)",
+   "vi_general": "chia ra làm nhiều phần, chia ra làm nhiều mảnh, chia ra làm nhiều lô (đất, hàng để bán); , (thông tục) trông non, trông cậy (ở ai, cái gì)",
    "tatoeba": [
     {
      "en": "I walk a lot.",
@@ -3467,13 +3122,6 @@
       "tên",
       "tên, danh"
      ]
-    },
-    {
-     "source_id": "373fa41fb69382c3",
-     "gloss": "Any of several types of true yam (Dioscorea) used in Caribbean Spanish cooking",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "75ab10b2a073ee41",
@@ -3526,6 +3174,15 @@
      "source_id": "f154bd79294f1d67",
      "gloss": "An identifier, generally a unique string of characters",
      "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4e86d64722f09fba",
+     "gloss": "An investor in Lloyd's of London bearing unlimited liability",
+     "tags": [
+      "UK"
+     ],
      "examples": [],
      "vi_candidates": []
     }
@@ -4031,7 +3688,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đánh bạc; đóng trong kịch, tuồng... ); biểu diễn; nã vào (súng); phun vào (vòi cứu hoả); giỡn, lung linh, lấp lánh, óng ánh, lóng lánh, chập chờn, nhấp nhô",
+   "vi_general": "đánh bạc; ; biểu diễn; nã vào (súng); phun vào (vòi cứu hoả); giỡn, lung linh, lấp lánh, óng ánh, lóng lánh, chập chờn, nhấp nhô",
    "tatoeba": [
     {
      "en": "Play with me.",
@@ -4435,15 +4092,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "4eb8403842a0eef7",
-     "gloss": "Of a batsman, to settle and become comfortable with the conditions at the beginning of his innings",
-     "tags": [
-      "reflexive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "f7d590a6dc71077b",
      "gloss": "To pass (someone) the ball into an attacking position",
      "tags": [
@@ -4808,6 +4456,363 @@
     {
      "en": "Fat hens lay few eggs.",
      "vi": "Những con gà mái béo thì đẻ ít trứng."
+    }
+   ]
+  },
+  {
+   "key": "let|noun",
+   "headword": "let",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9ade61b5655ab9bf",
+     "gloss": "The hindrance caused by the net during serve, only if the ball falls legally",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5b55a2743fe411a5",
+     "gloss": "The allowing of possession of a property etc. in exchange for rent",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sự ngăn cản, sự cản trở",
+   "tatoeba": [
+    {
+     "en": "Let us in.",
+     "vi": "Hãy để chúng tôi vào."
+    },
+    {
+     "en": "Let me try.",
+     "vi": "Để tôi thử."
+    },
+    {
+     "en": "Let it rain.",
+     "vi": "Cứ để trời mưa."
+    }
+   ]
+  },
+  {
+   "key": "let|verb",
+   "headword": "let",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "06619283ef0efa89",
+     "gloss": "To allow to, not to prevent (+ infinitive, but usually without to)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "After he knocked for hours, I decided to let him come in.",
+      "I never let myself worry about the future."
+     ],
+     "vi_candidates": [
+      "trở",
+      "để",
+      "để cho, cho phép; để cho thuê"
+     ]
+    },
+    {
+     "source_id": "3c6e965a7d82ad6a",
+     "gloss": "To allow to be or do without interference; to not disturb or meddle with; to leave alone",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Let me be!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "683106fc7d35753e",
+     "gloss": "To allow the release of (a fluid)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "The physicians let about a pint of his blood, but to no avail."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8f17b0f8278c5bf2",
+     "gloss": "To allow possession of (a property etc.) in exchange for rent",
+     "tags": [
+      "UK",
+      "transitive"
+     ],
+     "examples": [
+      "I decided to let the farmhouse to a couple while I was working abroad."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ea97b4976e36823c",
+     "gloss": "To give, grant, or assign, as a work, privilege, or contract; often with out",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "to let the building of a bridge;  to let out the lathing and the plastering"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "44c05131b9a99233",
+     "gloss": "Used to introduce a first or third person imperative verb construction",
+     "tags": [
+      "auxiliary",
+      "transitive"
+     ],
+     "examples": [
+      "Let's put on a show!",
+      "Let us have a moment of silence."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c7ca021cc59f168a",
+     "gloss": "To cause (+ bare infinitive)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Can you let me know what time you'll be arriving?"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "cho thuê",
+   "tatoeba": [
+    {
+     "en": "Let us in.",
+     "vi": "Hãy để chúng tôi vào."
+    },
+    {
+     "en": "Let me try.",
+     "vi": "Để tôi thử."
+    },
+    {
+     "en": "Let it rain.",
+     "vi": "Cứ để trời mưa."
+    }
+   ]
+  },
+  {
+   "key": "real|adj",
+   "headword": "real",
+   "pos": "adj",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "7892b01d9e6107c7",
+     "gloss": "True, genuine, not merely nominal or apparent",
+     "tags": [],
+     "examples": [
+      "City hall has its place, but this pub is the real heart of the town."
+     ],
+     "vi_candidates": [
+      "thật",
+      "thiệt",
+      "thực",
+      "thực, thực tế, có thực; thật (không phải giả, không phải nhân tạo)"
+     ]
+    },
+    {
+     "source_id": "637ba02f527dc388",
+     "gloss": "Genuine, not artificial, counterfeit, or fake",
+     "tags": [],
+     "examples": [
+      "This is real leather."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8a5e2453d4721cad",
+     "gloss": "Genuine, unfeigned, sincere",
+     "tags": [],
+     "examples": [
+      "These are real tears!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c034a8a9a6a26ef9",
+     "gloss": "Actually being, existing, or occurring; not fictitious or imaginary",
+     "tags": [],
+     "examples": [
+      "a description of real life"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "45acd5760f098a90",
+     "gloss": "That has objective, physical existence",
+     "tags": [],
+     "examples": [
+      "No one has ever seen a real unicorn."
+     ],
+     "vi_candidates": [
+      "thật",
+      "thiệt",
+      "thực"
+     ]
+    },
+    {
+     "source_id": "d21dd458e1b42062",
+     "gloss": "Having been adjusted to remove the effects of inflation; measured in purchasing power (contrast nominal)",
+     "tags": [],
+     "examples": [
+      "My dad calculated my family's real consumption per month.",
+      "What is the real GNP of this polity?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "635efdbdfefed857",
+     "gloss": "Relating to the result of the actions of rational agents; relating to neoclassical economic models as opposed to Keynesian models",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "55c9453e26d65b05",
+     "gloss": "Being either a rational number, or the limit of a convergent infinite sequence of rational numbers: being one of a set of numbers with a one-to-one correspondence to the points on a line",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "chân chính, đúng, xứng đáng với tên gọi; bất động",
+   "tatoeba": [
+    {
+     "en": "Are ghosts real?",
+     "vi": "Ma có thật không?"
+    },
+    {
+     "en": "Are vampires real?",
+     "vi": "Ma cà rồng có thật không?"
+    },
+    {
+     "en": "Is that real blood?",
+     "vi": "Đó là máu thật đúng không?"
+    }
+   ]
+  },
+  {
+   "key": "real|adv",
+   "headword": "real",
+   "pos": "adv",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "04cb84fe4215041c",
+     "gloss": "Really; very",
+     "tags": [
+      "US",
+      "colloquial",
+      "not-comparable"
+     ],
+     "examples": [
+      "When I told him the truth, he got real mad.",
+      "Se looked at me real strange."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Are ghosts real?",
+     "vi": "Ma có thật không?"
+    },
+    {
+     "en": "Are vampires real?",
+     "vi": "Ma cà rồng có thật không?"
+    },
+    {
+     "en": "Is that real blood?",
+     "vi": "Đó là máu thật đúng không?"
+    }
+   ]
+  },
+  {
+   "key": "real|noun",
+   "headword": "real",
+   "pos": "noun",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "abbc8cb78c8be04c",
+     "gloss": "A unit of currency used in Brazil since 1994. Symbol: R$",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "39665b9cd91dce84",
+     "gloss": "Former unit of currency of Spain and Spain's colonies",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "16dbf3a417d46d4f",
+     "gloss": "A coin worth one real",
+     "tags": [
+      "countable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a4456771bdde2e96",
+     "gloss": "A commodity; see realty",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "80d1f26c8e929437",
+     "gloss": "One of the three genders that the common gender can be separated into in the Scandinavian languages",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8ba70a8b85adaa1c",
+     "gloss": "A real number",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "31315f3886472815",
+     "gloss": "A unit of currency used in Portugal and its colonies from 1430 until 1911, and in Brazil from 1790 until 1942",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "thực tế",
+   "tatoeba": [
+    {
+     "en": "Are ghosts real?",
+     "vi": "Ma có thật không?"
+    },
+    {
+     "en": "Are vampires real?",
+     "vi": "Ma cà rồng có thật không?"
+    },
+    {
+     "en": "Is that real blood?",
+     "vi": "Đó là máu thật đúng không?"
     }
    ]
   }

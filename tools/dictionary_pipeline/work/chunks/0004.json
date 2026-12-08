@@ -2,6 +2,180 @@
  "chunk": "0004",
  "items": [
   {
+   "key": "work on|verb",
+   "headword": "work on",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "3b55a1525dcbb89b",
+     "gloss": "To apply mental or physical effort to (something) in order to shape, form, improve, investigate, solve it, etc",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "John's in the studio working on the plans for the new house.",
+      "I've been working on this problem for several days, but I still haven't figured it out."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "96a85e950f4007ff",
+     "gloss": "To exercise influence on someone",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Leave it to me. I'll try to work on the boss to give us the day off."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "dc104eaca5d33a4e",
+     "gloss": "Used other than figuratively or idiomatically: see work, on",
+     "tags": [],
+     "examples": [
+      "Do you work on Sundays?"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "got|verb",
+   "headword": "got",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "1b5c2aa12fa9f99d",
+     "gloss": "Expressing obligation; used with have",
+     "tags": [
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "I can’t go out tonight: I’ve got to study for my exams."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0627c68298df7f58",
+     "gloss": "Must; have/has (to)",
+     "tags": [
+      "colloquial",
+      "no-past-participle",
+      "no-present-participle"
+     ],
+     "examples": [
+      "I got to go study."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "7f1b7346d7ddcbf3",
+     "gloss": "Have/has",
+     "tags": [
+      "colloquial",
+      "no-past-participle",
+      "no-present-participle",
+      "nonstandard",
+      "regional"
+     ],
+     "examples": [
+      "They got a new car.",
+      "He got a lot of nerve."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b060daed980026f0",
+     "gloss": "Have; there is (indicates the possession or existence of something)",
+     "tags": [
+      "Manglish",
+      "Singlish",
+      "invariable"
+     ],
+     "examples": [
+      "You got problem is it?",
+      "Got ants over here."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5c912733c95c1c6e",
+     "gloss": "Marks the completive or experiential aspect",
+     "tags": [
+      "Singlish",
+      "auxiliary",
+      "invariable"
+     ],
+     "examples": [
+      "You got shower?",
+      "I got ski."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "98736a0085672187",
+     "gloss": "Used as a marker of realis modality",
+     "tags": [
+      "Singlish",
+      "auxiliary",
+      "invariable"
+     ],
+     "examples": [
+      "I got go Taiwan next year."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "bc62838aa91017d2",
+     "gloss": "Used to emphasize that an action has been done",
+     "tags": [
+      "Singlish",
+      "auxiliary",
+      "invariable"
+     ],
+     "examples": [
+      "I got tell them just now."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "bb80f6122b1be09f",
+     "gloss": "Marks the habitual aspect in the present or past tense",
+     "tags": [
+      "Singlish",
+      "auxiliary",
+      "invariable"
+     ],
+     "examples": [
+      "I got cook meals for them.",
+      "You got play badminton?"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Got it!",
+     "vi": "Hiểu rồi!"
+    },
+    {
+     "en": "Tom got rich.",
+     "vi": "Tom trở nên giàu có."
+    },
+    {
+     "en": "We got fired.",
+     "vi": "Chúng tôi bị sa thải."
+    }
+   ]
+  },
+  {
    "key": "many|adj",
    "headword": "many",
    "pos": "adj",
@@ -96,9 +270,7 @@
      "examples": [
       "Democracy must balance the rights of the few against the will of the many."
      ],
-     "vi_candidates": [
-      "nhiều, nhiều cái, nhiều người"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "2b7449c2524eadbf",
@@ -108,7 +280,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nhiều, nhiều cái, nhiều người",
    "tatoeba": [
     {
      "en": "He has many friends.",
@@ -858,9 +1030,7 @@
      "examples": [
       "The local government did not have much say in the matter."
      ],
-     "vi_candidates": [
-      "vải chéo"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "fc8ec9f30747072e",
@@ -882,15 +1052,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "13cb586d6c293a78",
-     "gloss": "A strainer for milk",
-     "tags": [
-      "Scotland"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "cf42cf00c2be2a20",
      "gloss": "Tried quality; temper; proof",
      "tags": [],
@@ -903,9 +1064,18 @@
      "tags": [],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "13cb586d6c293a78",
+     "gloss": "A strainer for milk",
+     "tags": [
+      "Scotland"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "lời nói, tiếng nói; dịp nói; quyền ăn nói (quyền tham gia quyết định về một vấn đề)",
+   "vi_general": "vải chéo; lời nói, tiếng nói; dịp nói; quyền ăn nói (quyền tham gia quyết định về một vấn đề)",
    "tatoeba": [
     {
      "en": "Say \"aah.\"",
@@ -939,13 +1109,6 @@
      "vi_candidates": [
       "nói"
      ]
-    },
-    {
-     "source_id": "005265d427fe7a5f",
-     "gloss": "To try; to assay",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "e6410542d5a5815b",
@@ -1017,6 +1180,17 @@
      "gloss": "To speak; to express an opinion; to make answer; to reply",
      "tags": [
       "intransitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "cece0ed997724f37",
+     "gloss": "To bet as a wager on an outcome; by extension, used to express belief in an outcome by the speaker",
+     "tags": [
+      "especially",
+      "informal",
+      "transitive"
      ],
      "examples": [],
      "vi_candidates": []
@@ -1357,20 +1531,23 @@
      ]
     },
     {
-     "source_id": "bede52d1544b0bb9",
-     "gloss": "For the non-striker to take a few steps down the pitch, in preparation to taking a run, just as the bowler bowls the ball",
+     "source_id": "a9705e1614ce5f5b",
+     "gloss": "To halt the flow or movement of something",
      "tags": [
       "idiomatic",
       "intransitive"
      ],
-     "examples": [],
+     "examples": [
+      "When I flushed the toilet, the plumbing backed up and burst."
+     ],
      "vi_candidates": []
     },
     {
-     "source_id": "19893c580ef70218",
-     "gloss": "For a fielder to position himself behind the wicket (relative to a team-mate who is throwing the ball at the wicket) so as to stop the ball, and prevent overthrows",
+     "source_id": "436463dc2fbc9a03",
+     "gloss": "To fill up because of a backlog",
      "tags": [
       "idiomatic",
+      "informal",
       "intransitive"
      ],
      "examples": [],
@@ -1395,9 +1572,7 @@
      "examples": [
       "Turn the cloth over so that the patterned side is down."
      ],
-     "vi_candidates": [
-      "xuống, xuôi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b19a6a954b867af5",
@@ -1486,7 +1661,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "chán nản, nản lòng, thất vọng; , (thể dục, thể thao) kém điểm (đối phương)",
+   "vi_general": "xuống, xuôi; chán nản, nản lòng, thất vọng; , (thể dục, thể thao) kém điểm (đối phương)",
    "tatoeba": [
     {
      "en": "Sit down.",
@@ -1637,17 +1812,48 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "ad1e2a1df6ef41ef",
-     "gloss": "A negative aspect; a downer, a downside",
+     "source_id": "22f6f0da4adae87c",
+     "gloss": "Soft, fluffy immature feathers which grow on young birds. Used as insulating material in duvets, sleeping bags and jackets",
      "tags": [
-      "predicative"
+      "countable",
+      "predicative",
+      "uncountable"
      ],
-     "examples": [
-      "I love almost everything about my job. The only down is that I can't take Saturdays off."
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "9a1f55c0cd6f608e",
+     "gloss": "The pubescence of plants; the hairy crown or envelope of the seeds of certain plants, such as the thistle",
+     "tags": [
+      "countable",
+      "predicative",
+      "uncountable"
      ],
-     "vi_candidates": [
-      "cảnh sa sút, vận xuống dốc"
-     ]
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fee0b9c77898fee6",
+     "gloss": "The soft hair of the face when beginning to appear",
+     "tags": [
+      "countable",
+      "predicative",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "30a10994337b1c31",
+     "gloss": "That which is made of down, as a bed or pillow; that which affords ease and repose, like a bed of down",
+     "tags": [
+      "countable",
+      "predicative",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
     },
     {
      "source_id": "beb9addd2ef131a5",
@@ -1670,27 +1876,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "22f6f0da4adae87c",
-     "gloss": "Soft, fluffy immature feathers which grow on young birds. Used as insulating material in duvets, sleeping bags and jackets",
-     "tags": [
-      "countable",
-      "predicative",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "0dc8324d274309d9",
-     "gloss": "A grudge (on someone)",
-     "tags": [
-      "dated",
-      "predicative"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "ab798a67f9864f4d",
      "gloss": "A field, especially one used for horse racing",
      "tags": [
@@ -1698,26 +1883,6 @@
       "plural-normally",
       "predicative",
       "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "9a1f55c0cd6f608e",
-     "gloss": "The pubescence of plants; the hairy crown or envelope of the seeds of certain plants, such as the thistle",
-     "tags": [
-      "countable",
-      "predicative",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "e0cfa8a239b9d540",
-     "gloss": "A downer, depressant",
-     "tags": [
-      "predicative"
      ],
      "examples": [],
      "vi_candidates": []
@@ -1734,9 +1899,20 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "ad1e2a1df6ef41ef",
+     "gloss": "A negative aspect; a downer, a downside",
+     "tags": [
+      "predicative"
+     ],
+     "examples": [
+      "I love almost everything about my job. The only down is that I can't take Saturdays off."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "sự ghét (chỉ muốn nện cho một trận); lông tơ chim (để nhồi gối... ); lông tơ (ở trái cây, ở má... ); vùng cao nguyên, vùng đồi",
+   "vi_general": "cảnh sa sút, vận xuống dốc; sự ghét (chỉ muốn nện cho một trận); lông tơ chim (để nhồi gối... ); lông tơ (ở trái cây, ở má... )",
    "tatoeba": [
     {
      "en": "Sit down.",
@@ -1765,9 +1941,7 @@
      "examples": [
       "The ball rolled down the hill."
      ],
-     "vi_candidates": [
-      "xuống, xuôi, xuôi dọc theo"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "abd0d30596227311",
@@ -1822,7 +1996,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ở phía thấp, ở dưới",
+   "vi_general": "xuống, xuôi, xuôi dọc theo; ở phía thấp, ở dưới",
    "tatoeba": [
     {
      "en": "Sit down.",
@@ -1855,18 +2029,6 @@
       "The storm downed several old trees along the highway.",
       "A single rifle shot downed the mighty beast."
      ],
-     "vi_candidates": [
-      "đặt xuống, hạ xuống, bỏ xuống"
-     ]
-    },
-    {
-     "source_id": "8103e7b89760684f",
-     "gloss": "To cover, ornament, line, or stuff with down",
-     "tags": [
-      "predicative",
-      "transitive"
-     ],
-     "examples": [],
      "vi_candidates": []
     },
     {
@@ -1942,9 +2104,21 @@
       "He downed it at the seven-yard line."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "4066483e9c4e10ce",
+     "gloss": "To sink (a ball) into a hole or pocket",
+     "tags": [
+      "predicative",
+      "transitive"
+     ],
+     "examples": [
+      "He downed two balls on the break."
+     ],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "đánh gục, đánh ngã (ai); hạ, bắn rơi (máy bay)",
+   "vi_general": "đặt xuống, hạ xuống, bỏ xuống; đánh gục, đánh ngã (ai); hạ, bắn rơi (máy bay)",
    "tatoeba": [
     {
      "en": "Sit down.",
@@ -2336,9 +2510,7 @@
      "examples": [
       "Newton and Einstein are two of the greats of the history of science."
      ],
-     "vi_candidates": [
-      "(dùng như số nhiều) những người vĩ đại. (Số nhiều: kỳ thi tốt nghiệp tú tài văn chương (tại trường đại học Ôc-phớt))"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "345a10560eaccff6",
@@ -2359,7 +2531,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "(dùng như số nhiều) những người vĩ đại. (Số nhiều: kỳ thi tốt nghiệp tú tài văn chương (tại trường đại học Ôc-phớt))",
    "tatoeba": [
     {
      "en": "Boston is great.",
@@ -2442,13 +2614,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "f02df605eff5a065",
-     "gloss": "To score a try",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "83b4a2c5474b4462",
      "gloss": "To impress someone; to achieve a goal; to be successful",
      "tags": [
@@ -2467,6 +2632,20 @@
       "slang"
      ],
      "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6ad85011c890967d",
+     "gloss": "To use a drug one is addicted to; to provide an addict with a dose",
+     "tags": [
+      "intransitive",
+      "slang",
+      "transitive"
+     ],
+     "examples": [
+      "She needs to get over every day.",
+      "He can get me over."
+     ],
      "vi_candidates": []
     }
    ],
@@ -2663,9 +2842,11 @@
      "vi_candidates": []
     },
     {
-     "source_id": "84181fef74c36bbf",
-     "gloss": "To appeal for a dismissal",
-     "tags": [],
+     "source_id": "5d20166d5ac48396",
+     "gloss": "To go bankrupt; to be ruined",
+     "tags": [
+      "intransitive"
+     ],
      "examples": [],
      "vi_candidates": []
     }
@@ -2688,9 +2869,7 @@
      "examples": [
       "Interstate highways form a nationwide system of through roads."
      ],
-     "vi_candidates": [
-      "suốt, thẳng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "698bddbdeb039ef2",
@@ -2770,7 +2949,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "suốt, thẳng",
    "tatoeba": [
     {
      "en": "The proposal went through.",
@@ -2802,9 +2981,7 @@
       "The arrow went straight through.",
       "I didn't like the look of the place, so I drove through without stopping."
      ],
-     "vi_candidates": [
-      "qua, xuyên qua, suốt, từ đầu đến cuối"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "0ae2650ac0ceb8cf",
@@ -2876,7 +3053,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đến cùng, hết; hoàn toàn; đã nói chuyện được (qua dây nói); (từ Mỹ, nghĩa Mỹ) đã nói xong (qua dây nói)",
+   "vi_general": "qua, xuyên qua, suốt, từ đầu đến cuối; đến cùng, hết; hoàn toàn; đã nói chuyện được (qua dây nói); (từ Mỹ, nghĩa Mỹ) đã nói xong (qua dây nói)",
    "tatoeba": [
     {
      "en": "The proposal went through.",
@@ -3160,9 +3337,7 @@
      "examples": [
       "When we last met, he was based in Toronto."
      ],
-     "vi_candidates": [
-      "cuối cùng, sau cùng, lần cuối"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "e6ebad9b88261fac",
@@ -3178,7 +3353,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "cuối cùng, sau cùng, lần cuối",
    "tatoeba": [
     {
      "en": "Tom was last.",
@@ -3248,9 +3423,7 @@
      "gloss": "A tool in the form of a foot on which an item of footwear (such as a boot or shoe) is placed for shaping while it is being manufactured or repaired",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "khuôn giày, cốt giày"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "a275f2de544ef9c9",
@@ -3260,7 +3433,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "lát (đơn vị đo trọng tải của tàu thuỷ, bằng 2.000 kg); người cuối cùng, người sau cùng; lần cuối, lần sau cùng; giờ phút cuối cùng; lúc chết, lúc lâm chung",
+   "vi_general": "khuôn giày, cốt giày; lát (đơn vị đo trọng tải của tàu thuỷ, bằng 2.000 kg); người cuối cùng, người sau cùng; lần cuối, lần sau cùng; giờ phút cuối cùng",
    "tatoeba": [
     {
      "en": "Tom was last.",
@@ -3298,17 +3471,6 @@
      ]
     },
     {
-     "source_id": "6c47db8ab16209f8",
-     "gloss": "To shape (an item of footwear such as a boot or shoe) during its manufacture or repair while it is placed on a last (noun etymology 3, noun sense 1)",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "to last a boot"
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "233f746dbe16aa1b",
      "gloss": "To hold out, continue undefeated or entire",
      "tags": [
@@ -3327,6 +3489,17 @@
       "slang"
      ],
      "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "6c47db8ab16209f8",
+     "gloss": "To shape (an item of footwear such as a boot or shoe) during its manufacture or repair while it is placed on a last (noun etymology 3, noun sense 1)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "to last a boot"
+     ],
      "vi_candidates": []
     }
    ],
@@ -3467,9 +3640,7 @@
       "It’s a long while since anyone lived there, so it’s a ruin now.",
       "We had to wait a short while."
      ],
-     "vi_candidates": [
-      "lúc, chốc, lát"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "89e02079d0fee17d",
@@ -3490,7 +3661,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "lúc, chốc, lát",
    "tatoeba": [
     {
      "en": "Do not read while walking.",
@@ -3555,9 +3726,7 @@
      "examples": [
       "I whiled away the hours whilst waiting for him to arrive"
      ],
-     "vi_candidates": [
-      "lãng phí, làm mất, để trôi qua; giết (thì giờ)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "80f3ff31c824b738",
@@ -3569,7 +3738,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "lãng phí, làm mất, để trôi qua; giết (thì giờ)",
    "tatoeba": [
     {
      "en": "Do not read while walking.",
@@ -3600,9 +3769,7 @@
      "examples": [
       "The car is all right. It gets me there, anyway."
      ],
-     "vi_candidates": [
-      "xem được, vừa vừa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3a796190a3a4f4c0",
@@ -3616,7 +3783,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "xem được, vừa vừa",
    "tatoeba": []
   },
   {
@@ -3720,6 +3887,79 @@
    "tatoeba": []
   },
   {
+   "key": "best|adj",
+   "headword": "best",
+   "pos": "adj",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "56024306020432c9",
+     "gloss": "Most; largest",
+     "tags": [],
+     "examples": [
+      "Unpacking took the best part of a week."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "fa4f288d245fd5e4",
+     "gloss": "Most superior; most favorable",
+     "tags": [],
+     "examples": [
+      "In my opinion, mushrooms are the best pizza toppings."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Tom isn't the best.",
+     "vi": "Tom không phải là số một."
+    },
+    {
+     "en": "We became best friends.",
+     "vi": "Chúng tôi đã trở thành bạn thân."
+    },
+    {
+     "en": "Hunger is the best sauce.",
+     "vi": "Khi đói thì ăn gì cũng ngon."
+    }
+   ]
+  },
+  {
+   "key": "best|adv",
+   "headword": "best",
+   "pos": "adv",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "325a063dc4f37624",
+     "gloss": "To the most advantage; with the most success, cause, profit, benefit, or propriety",
+     "tags": [],
+     "examples": [
+      "You'd best save a backup copy, just in case the morons lose the one that you sent and then try to act like you never sent one."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Tom isn't the best.",
+     "vi": "Tom không phải là số một."
+    },
+    {
+     "en": "We became best friends.",
+     "vi": "Chúng tôi đã trở thành bạn thân."
+    },
+    {
+     "en": "Hunger is the best sauce.",
+     "vi": "Khi đói thì ăn gì cũng ngon."
+    }
+   ]
+  },
+  {
    "key": "best|noun",
    "headword": "best",
    "pos": "noun",
@@ -3796,6 +4036,15 @@
      "vi_candidates": []
     },
     {
+     "source_id": "41651f73869a2850",
+     "gloss": "To beat in a contest",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
      "source_id": "986d07a6c44b57f0",
      "gloss": "Had best",
      "tags": [
@@ -3805,15 +4054,6 @@
      "examples": [
       "It's getting late. You best get on home."
      ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "41651f73869a2850",
-     "gloss": "To beat in a contest",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
      "vi_candidates": []
     }
    ],
@@ -4103,20 +4343,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "7f20adce21fc0d3a",
-     "gloss": "Zero, no score",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [
-      "So that’s fifteen-love to Kournikova."
-     ],
-     "vi_candidates": [
-      "không",
-      "điểm không, không (quần vợt)"
-     ]
-    },
-    {
      "source_id": "d238117ee8d4b41b",
      "gloss": "A profound and caring affection towards someone",
      "tags": [
@@ -4132,15 +4358,6 @@
       "ái tình",
       "tình yêu, mối tình, ái tình; thần ái tình"
      ]
-    },
-    {
-     "source_id": "190101e7ef2402cd",
-     "gloss": "Nothing; no recompense",
-     "tags": [
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "cb8659efe1688b38",
@@ -4189,9 +4406,33 @@
       "cưng",
       "người yêu"
      ]
+    },
+    {
+     "source_id": "58a5cdf5350de380",
+     "gloss": "A term of friendly address, regardless of feelings",
+     "tags": [
+      "Commonwealth",
+      "colloquial",
+      "countable",
+      "uncountable"
+     ],
+     "examples": [
+      "Hello love, how can I help you?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1f37273f0167518f",
+     "gloss": "A thing, activity, etc. which is the object of one's deep liking or enthusiasm",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "lòng yêu, tình thương; người yêu, người tình; người đáng yêu; vật đáng yêu",
+   "vi_general": "lòng yêu, tình thương; người yêu, người tình; người đáng yêu; vật đáng yêu; điểm không, không (quần vợt)",
    "tatoeba": [
     {
      "en": "What's love?",
@@ -4488,16 +4729,16 @@
    "vi_general": null,
    "tatoeba": [
     {
+     "en": "We're men.",
+     "vi": "Chúng ta là đàn ông."
+    },
+    {
+     "en": "Men are idiots.",
+     "vi": "Đàn ông ai cũng ngu."
+    },
+    {
      "en": "I'm a free man.",
      "vi": "Tôi là một người đàn ông tự do."
-    },
-    {
-     "en": "He's a patient man.",
-     "vi": "Anh ấy là một người kiên trì."
-    },
-    {
-     "en": "Who is that old man?",
-     "vi": "Ông già kia là ai vậy?"
     }
    ]
   },
@@ -4518,13 +4759,6 @@
       "đàn ông",
       "đàn ông, nam nhi"
      ]
-    },
-    {
-     "source_id": "3c311c5445b77966",
-     "gloss": "A command used to display help pages in Unix and Unix-like operating systems",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
     },
     {
      "source_id": "1a4823c41330be74",
@@ -4581,21 +4815,28 @@
       "How did God create man?\nGod created man male and female, after his own image, in knowledge, righteousness, and holiness, with dominion over the creatures."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "decf58c85dc63edf",
+     "gloss": "A member of the genus Homo, especially of the species Homo sapiens",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
    "vi_general": "người, con người; loài người; chồng; người (chỉ quân lính trong một đơn vị quân đội, công nhân trong một xí nghiệp, công xưởng...); người hầu, đầy tớ (trai)",
    "tatoeba": [
     {
+     "en": "We're men.",
+     "vi": "Chúng ta là đàn ông."
+    },
+    {
+     "en": "Men are idiots.",
+     "vi": "Đàn ông ai cũng ngu."
+    },
+    {
      "en": "I'm a free man.",
      "vi": "Tôi là một người đàn ông tự do."
-    },
-    {
-     "en": "He's a patient man.",
-     "vi": "Anh ấy là một người kiên trì."
-    },
-    {
-     "en": "Who is that old man?",
-     "vi": "Ông già kia là ai vậy?"
     }
    ]
   },
@@ -4652,16 +4893,16 @@
    "vi_general": null,
    "tatoeba": [
     {
+     "en": "We're men.",
+     "vi": "Chúng ta là đàn ông."
+    },
+    {
+     "en": "Men are idiots.",
+     "vi": "Đàn ông ai cũng ngu."
+    },
+    {
      "en": "I'm a free man.",
      "vi": "Tôi là một người đàn ông tự do."
-    },
-    {
-     "en": "He's a patient man.",
-     "vi": "Anh ấy là một người kiên trì."
-    },
-    {
-     "en": "Who is that old man?",
-     "vi": "Ông già kia là ai vậy?"
     }
    ]
   },
@@ -4680,9 +4921,7 @@
      "examples": [
       "The ship was manned with a small crew."
      ],
-     "vi_candidates": [
-      "cung cấp người; đóng quân"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "48f578fc5f35ad54",
@@ -4707,19 +4946,19 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "giữ vị trí ở, đứng vào vị trí ở (ổ súng đại bác); làm cho mạnh mẽ, làm cho cường tráng; làm cho can đảm lên",
+   "vi_general": "cung cấp người; đóng quân; giữ vị trí ở, đứng vào vị trí ở (ổ súng đại bác); làm cho mạnh mẽ, làm cho cường tráng; làm cho can đảm lên",
    "tatoeba": [
+    {
+     "en": "We're men.",
+     "vi": "Chúng ta là đàn ông."
+    },
+    {
+     "en": "Men are idiots.",
+     "vi": "Đàn ông ai cũng ngu."
+    },
     {
      "en": "I'm a free man.",
      "vi": "Tôi là một người đàn ông tự do."
-    },
-    {
-     "en": "He's a patient man.",
-     "vi": "Anh ấy là một người kiên trì."
-    },
-    {
-     "en": "Who is that old man?",
-     "vi": "Ông già kia là ai vậy?"
     }
    ]
   },
@@ -4739,9 +4978,7 @@
       "home manufactures",
       "home comforts"
      ],
-     "vi_candidates": [
-      "gia đình, ở gia đình, ở nhà"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ffe6881be204087d",
@@ -4755,7 +4992,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "nước nhà, ở trong nước, nội; địa phương; ở gần nhà; vị trí thứ nhất, đầu tiên",
+   "vi_general": "gia đình, ở gia đình, ở nhà; nước nhà, ở trong nước, nội; địa phương; ở gần nhà",
    "tatoeba": [
     {
      "en": "Go home.",
@@ -4787,9 +5024,7 @@
       "go home",
       "come home"
      ],
-     "vi_candidates": [
-      "về nhà, trở về nhà, đến nhà, ở nhà"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "836507194696d814",
@@ -4870,7 +5105,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "về nước, hồi hương, về quê hương; trúng, trúng địch; (bóng) chạm nọc, trúng tim đen; đến cùng",
+   "vi_general": "về nhà, trở về nhà, đến nhà, ở nhà; về nước, hồi hương, về quê hương; trúng, trúng địch; (bóng) chạm nọc, trúng tim đen; đến cùng",
    "tatoeba": [
     {
      "en": "Go home.",
@@ -4904,6 +5139,7 @@
       "gia đình",
       "nhà ở",
       "nhà cửa",
+      "đích",
       "nhà, chỗ ở; nhà, gia đình, tổ ấm"
      ]
     },
@@ -4986,7 +5222,7 @@
      ]
     }
    ],
-   "vi_general": "chỗ sinh sống (sinh vật); đích (của một số trò chơi)",
+   "vi_general": "chỗ sinh sống (sinh vật)",
    "tatoeba": [
     {
      "en": "Go home.",
@@ -5159,9 +5395,7 @@
      "examples": [
       "Every golfer wants to hit the ball long and straight."
      ],
-     "vi_candidates": [
-      "lâu, trong một thời gian dài"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "646ea01e8ce4a65d",
@@ -5214,7 +5448,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "suốt trong cả một khoảng thời gian dài; lâu, đã lâu, từ lâu",
+   "vi_general": "lâu, trong một thời gian dài; suốt trong cả một khoảng thời gian dài; lâu, đã lâu, từ lâu",
    "tatoeba": [
     {
      "en": "So long.",
@@ -5241,9 +5475,7 @@
      "gloss": "A long vowel",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "thời gian lâu"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "780efb0570e3f602",
@@ -5287,7 +5519,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "vụ nghỉ hè",
+   "vi_general": "thời gian lâu; vụ nghỉ hè",
    "tatoeba": [
     {
      "en": "So long.",
@@ -5310,17 +5542,6 @@
    "cefr": null,
    "senses": [
     {
-     "source_id": "00d397875fab8b23",
-     "gloss": "To take a long position in",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "nóng lòng, mong mỏi, ước mong, ao ước"
-     ]
-    },
-    {
      "source_id": "3f1979732692401b",
      "gloss": "To await, aspire, desire greatly (something to occur or to be true)",
      "tags": [
@@ -5330,9 +5551,18 @@
       "She longed for him to come back."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "00d397875fab8b23",
+     "gloss": "To take a long position in",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nóng lòng, mong mỏi, ước mong, ao ước",
    "tatoeba": [
     {
      "en": "So long.",
@@ -5393,9 +5623,7 @@
      "examples": [
       "Let’s have a look under the hood of the car."
      ],
-     "vi_candidates": [
-      "cái nhìn, cái ngó, cái dòm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b2eaae24d5aaeb9c",
@@ -5421,7 +5649,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "vẻ, vẻ mặt, nét mặt, vẻ ngoài",
+   "vi_general": "cái nhìn, cái ngó, cái dòm; vẻ, vẻ mặt, nét mặt, vẻ ngoài",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -5453,9 +5681,7 @@
       "They kept looking at me.",
       "Don’t look in the closet."
      ],
-     "vi_candidates": [
-      "nhìn, xem, ngó, để ý, chú ý"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "4aae97a987a90f7c",
@@ -5537,7 +5763,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "mở to mắt nhìn, giương mắt nhìn; ngó đến, để ý đến, đoái đến, lưu ý; mong đợi, tính đến, toan tính; hướng về, xoay về, quay về, ngoảnh về",
+   "vi_general": "nhìn, xem, ngó, để ý, chú ý; mở to mắt nhìn, giương mắt nhìn; ngó đến, để ý đến, đoái đến, lưu ý; mong đợi, tính đến, toan tính",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -5600,9 +5826,7 @@
      "examples": [
       "The baby looks something like his father."
      ],
-     "vi_candidates": [
-      "something like (thông tục) mới thật là"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "f3c473e0e90d168c",
@@ -5618,7 +5842,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "hơi hơi, gọi là, chút ít",
+   "vi_general": "something like (thông tục) mới thật là; hơi hơi, gọi là, chút ít",
    "tatoeba": [
     {
      "en": "Do something.",
@@ -5645,9 +5869,7 @@
      "gloss": "An object whose nature is yet to be defined",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "một điều gì đó, một việc gì đó; cái gì đó"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c8137b0369d2ccde",
@@ -5660,7 +5882,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "điều này, việc này; cái đúng, cái có lý; chức vị nào đó; người có chức nào đó; tầm quan trọng nào đó",
+   "vi_general": "một điều gì đó, một việc gì đó; cái gì đó; điều này, việc này; cái đúng, cái có lý; chức vị nào đó; người có chức nào đó; tầm quan trọng nào đó",
    "tatoeba": [
     {
      "en": "Do something.",
@@ -6430,9 +6652,7 @@
      "examples": [
       "The ground was littered with used syringes left behind by drug abusers."
      ],
-     "vi_candidates": [
-      "được dùng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "1079a357a338e037",
@@ -6451,7 +6671,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "cũ, đồ dùng rồi (đồ vật); quen",
+   "vi_general": "được dùng; cũ, đồ dùng rồi (đồ vật); quen",
    "tatoeba": [
     {
      "en": "I used to smoke.",
@@ -6567,42 +6787,6 @@
      "vi": "Sao không phải cả hai?"
     }
    ]
-  },
-  {
-   "key": "love on|verb",
-   "headword": "love on",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "ad5db38504c8a35a",
-     "gloss": "To show affection to",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "make after|verb",
-   "headword": "make after",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "f7a0a6ad656050d1",
-     "gloss": "To chase",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
   }
  ]
 }

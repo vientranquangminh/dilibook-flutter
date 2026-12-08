@@ -2,6 +2,538 @@
  "chunk": "0003",
  "items": [
   {
+   "key": "want|noun",
+   "headword": "want",
+   "pos": "noun",
+   "cefr": "B2",
+   "senses": [
+    {
+     "source_id": "e8a0d3589b57f30d",
+     "gloss": "A desire, wish, longing",
+     "tags": [
+      "countable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a6c2659af8b69d6a",
+     "gloss": "Lack, absence, deficiency",
+     "tags": [
+      "countable"
+     ],
+     "examples": [
+      "She showed a want of caution in renting her house to complete strangers."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "c047ea4fa3e7d515",
+     "gloss": "Poverty",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "da064f63a8a7f238",
+     "gloss": "Something needed or desired; a thing of which the loss is felt",
+     "tags": [
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4a398557d1340b2e",
+     "gloss": "A depression in coal strata, hollowed out before the subsequent deposition took place",
+     "tags": [
+      "UK",
+      "countable",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "sự thiếu, sự không có, sự khuyết; sự cần, sự cần thiết; nhu cầu, những cái cần thiết; cảnh túng thiếu, cảnh nghèo",
+   "tatoeba": [
+    {
+     "en": "I want one.",
+     "vi": "Tôi muốn một cái."
+    },
+    {
+     "en": "I want beer.",
+     "vi": "Tôi muốn bia."
+    },
+    {
+     "en": "I want juice.",
+     "vi": "Tôi muốn nước ép."
+    }
+   ]
+  },
+  {
+   "key": "want|verb",
+   "headword": "want",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "32473154555cc8f6",
+     "gloss": "To wish for or desire (something); to feel a need or desire for; to crave, hanker, or demand",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "I want you as a friend, not a foe.",
+      "What do you want to eat?  I want you to leave.  I never wanted to go back to live with my mother."
+     ],
+     "vi_candidates": [
+      "muốn",
+      "cần",
+      "cần, cần có, cần dùng; muốn, muốn có"
+     ]
+    },
+    {
+     "source_id": "cd55c55221776bf0",
+     "gloss": "To make it easy or tempting to do something undesirable, or to make it hard or challenging to refrain from doing it",
+     "tags": [
+      "broadly",
+      "transitive"
+     ],
+     "examples": [
+      "The game developers of Candy Crush want you to waste large, copious amounts of your money on in-game purchases to buy boosters and lives.",
+      "Depression wants you to feel like the world is dark and that you are not worthy of happiness. The first step to making your life better from this day forward is to stop believing these lies."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ed44eede3de1703d",
+     "gloss": "To wish, desire, or demand to see, have the presence of or do business with",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Ma’am, you are exactly the professional we want for this job.",
+      "Danish police want him for embezzlement."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e9dbc9a04578864c",
+     "gloss": "To desire (to experience desire); to wish",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "You can leave if you want.",
+      "TYRION: You don't want it?\nBRAN: I don't really want anymore."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "2d467eacaf8e6494",
+     "gloss": "To be advised to do or aim for something (compare should, ought)",
+     "tags": [
+      "colloquial",
+      "interrogative",
+      "second-person",
+      "usually"
+     ],
+     "examples": [
+      "You’ll want to repeat this three or four times to get the best result."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "db96fb484a57641e",
+     "gloss": "To lack and be in need of or require (something, such as a noun or verbal noun)",
+     "tags": [
+      "colloquial",
+      "transitive"
+     ],
+     "examples": [
+      "That chair wants fixing and a clean.",
+      "What you really want is a good smack!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "13d2363e6d4e0060",
+     "gloss": "To be lacking or deficient or absent",
+     "tags": [
+      "dated",
+      "intransitive"
+     ],
+     "examples": [
+      "There was something wanting in the play."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "dd471deb6998fc86",
+     "gloss": "To be in a state of destitution; to be needy; to lack",
+     "tags": [
+      "dated",
+      "intransitive"
+     ],
+     "examples": [
+      "The paupers desperately want."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "thiếu, không có; tìm, kiếm, tìm bắt, truy nã; túng thiếu",
+   "tatoeba": [
+    {
+     "en": "I want one.",
+     "vi": "Tôi muốn một cái."
+    },
+    {
+     "en": "I want beer.",
+     "vi": "Tôi muốn bia."
+    },
+    {
+     "en": "I want juice.",
+     "vi": "Tôi muốn nước ép."
+    }
+   ]
+  },
+  {
+   "key": "because|adv",
+   "headword": "because",
+   "pos": "adv",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "5662fdba350006f4",
+     "gloss": "On account, for sake [with of]",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "My life is ruined because of you!"
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "That's because you're a girl.",
+     "vi": "Cái đó là tại vì bạn là con gái."
+    },
+    {
+     "en": "I stayed indoors because it rained.",
+     "vi": "Tôi ở trong nhà vì trời mưa."
+    },
+    {
+     "en": "I stayed home because I was sick.",
+     "vi": "Tôi ở nhà vì tôi bị ốm."
+    }
+   ]
+  },
+  {
+   "key": "because|conj",
+   "headword": "because",
+   "pos": "conj",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "6283c0ae3e013274",
+     "gloss": "By or for the cause that; on this account that; for the reason that",
+     "tags": [],
+     "examples": [
+      "I hid myself because I was afraid."
+     ],
+     "vi_candidates": [
+      "tại vì",
+      "vì",
+      "bởi vì",
+      "vì, bởi vì"
+     ]
+    },
+    {
+     "source_id": "69ae106e5ec120b9",
+     "gloss": "As is known, inferred, or determined from the fact that",
+     "tags": [],
+     "examples": [
+      "It must be broken, because I pressed the button and nothing happened.",
+      "I don't think he is a nice person, because he yells at people for no reason."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "tại",
+   "tatoeba": [
+    {
+     "en": "That's because you're a girl.",
+     "vi": "Cái đó là tại vì bạn là con gái."
+    },
+    {
+     "en": "I stayed indoors because it rained.",
+     "vi": "Tôi ở trong nhà vì trời mưa."
+    },
+    {
+     "en": "I stayed home because I was sick.",
+     "vi": "Tôi ở nhà vì tôi bị ốm."
+    }
+   ]
+  },
+  {
+   "key": "because|intj",
+   "headword": "because",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "e6a9959a3aef6eb5",
+     "gloss": "Used alone to refuse to provide a full answer to a question begun with \"why\", usually taken as an anapodoton of the elided full phrase \"Because I said so\"",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "That's because you're a girl.",
+     "vi": "Cái đó là tại vì bạn là con gái."
+    },
+    {
+     "en": "I stayed indoors because it rained.",
+     "vi": "Tôi ở trong nhà vì trời mưa."
+    },
+    {
+     "en": "I stayed home because I was sick.",
+     "vi": "Tôi ở nhà vì tôi bị ốm."
+    }
+   ]
+  },
+  {
+   "key": "because|prep",
+   "headword": "because",
+   "pos": "prep",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "d157abd48b8654c4",
+     "gloss": "On account of, because of",
+     "tags": [
+      "Internet",
+      "colloquial"
+     ],
+     "examples": [
+      "He rejected me because revenge, I guess.",
+      "It doesn't work because reasons."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "That's because you're a girl.",
+     "vi": "Cái đó là tại vì bạn là con gái."
+    },
+    {
+     "en": "I stayed indoors because it rained.",
+     "vi": "Tôi ở trong nhà vì trời mưa."
+    },
+    {
+     "en": "I stayed home because I was sick.",
+     "vi": "Tôi ở nhà vì tôi bị ốm."
+    }
+   ]
+  },
+  {
+   "key": "get about|verb",
+   "headword": "get about",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "9edd8734d9f030cd",
+     "gloss": "To be mobile, physically active",
+     "tags": [
+      "informal"
+     ],
+     "examples": [
+      "I can't get about so much since I hurt my hip."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "a865a95101a285a1",
+     "gloss": "To become widely known; to be leaked to the public or a wider audience",
+     "tags": [
+      "informal"
+     ],
+     "examples": [
+      "If this story gets about then I'm finished."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "efc2f9d52b9a137a",
+     "gloss": "To visit a variety of different places",
+     "tags": [
+      "informal"
+     ],
+     "examples": [
+      "That's the third party Brenda's been to this week. She certainly gets about."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "get out|intj",
+   "headword": "get out",
+   "pos": "intj",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "c645eaac5b5f5e62",
+     "gloss": "Commanding a person to leave",
+     "tags": [
+      "literally"
+     ],
+     "examples": [
+      "Get out! I never want to see you in here again!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "19b243bfded403b2",
+     "gloss": "Indicating incredulity",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "1e9755876c21f16e",
+     "gloss": "Expressing disapproval or disgust, especially after a bad joke",
+     "tags": [
+      "Ireland",
+      "UK",
+      "slang"
+     ],
+     "examples": [
+      "Just get out."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
+   "key": "get out|verb",
+   "headword": "get out",
+   "pos": "verb",
+   "cefr": null,
+   "senses": [
+    {
+     "source_id": "8dee99a5b7d3e210",
+     "gloss": "To leave or escape",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "In case of fire, get out by the nearest exit.",
+      "You have to get out on a bull to succeed in a rodeo."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "04e65bf5a1c69da8",
+     "gloss": "To come out of a situation; to escape a fate",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "Never take life seriously. Nobody gets out alive anyway."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "11fd500f9be8f33e",
+     "gloss": "To be released, especially from hospital or prison",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "He's been in prison for six months, but he gets out next week."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4920c45296bdb3ab",
+     "gloss": "To remove one's money from an investment; to end an investment",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "I think copper prices will plummet this fall, so I'm getting out while I can."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "692b2b1013549677",
+     "gloss": "To help (someone) leave",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "We must get the children out first."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "b2795ff4d02a8779",
+     "gloss": "To take (something) from its container or storage place, so as to use or display it",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "Get the playing cards out and we'll have a game of snap.",
+      "It's time to get the Christmas decorations out."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "068c78057f7e962d",
+     "gloss": "To leave the inside of a vehicle such as a car. (Note: for public transport, get off is more common.)",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "I'll get out at the end of the road and walk from there."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8391083def099b68",
+     "gloss": "To become known",
+     "tags": [
+      "intransitive"
+     ],
+     "examples": [
+      "Somehow the secret got out.",
+      "We have to act before that fact gets out on us."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": []
+  },
+  {
    "key": "get up|verb",
    "headword": "get up",
    "pos": "verb",
@@ -188,15 +720,6 @@
      ],
      "examples": [],
      "vi_candidates": []
-    },
-    {
-     "source_id": "7775869182b84c96",
-     "gloss": "To declare (the batsman) out for having taken longer than two minutes to appear on the field",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -242,17 +765,6 @@
    "cefr": "B1",
    "senses": [
     {
-     "source_id": "513582769766533e",
-     "gloss": "The act of going",
-     "tags": [
-      "countable",
-      "uncommon",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "a737a7074f0aa0b3",
      "gloss": "A strategic board game, originally from China and today also popular in Japan and Korea, in which two players (black and white) attempt to control the largest area of the board with their counters",
      "tags": [
@@ -262,6 +774,17 @@
      "vi_candidates": [
       "cờ vây"
      ]
+    },
+    {
+     "source_id": "513582769766533e",
+     "gloss": "The act of going",
+     "tags": [
+      "countable",
+      "uncommon",
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
     },
     {
      "source_id": "d79495d4245d5ffb",
@@ -626,9 +1149,7 @@
       "“So, what have you been doing?” “Well, we went for a picnic; and then it started raining, so we came home early.”",
       "Well, I am sorry. — It’s okay, Anna."
      ],
-     "vi_candidates": [
-      "quái, lạ quá"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "86b176f9e32ad298",
@@ -688,7 +1209,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đấy, thế đấy; thế nào, sao; thôi, thôi được, thôi nào; nào nào; thôi thế là; được, ừ",
+   "vi_general": "quái, lạ quá; đấy, thế đấy; thế nào, sao; thôi, thôi được, thôi nào; nào nào; thôi thế là",
    "tatoeba": [
     {
      "en": "Well done!",
@@ -803,9 +1324,7 @@
       "intransitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "phun ra, vọt ra, tuôn ra (nước, nước mắt, máu)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "290dbaa8eeb7eb64",
@@ -819,7 +1338,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "phun ra, vọt ra, tuôn ra (nước, nước mắt, máu)",
    "tatoeba": [
     {
      "en": "Well done!",
@@ -1191,13 +1710,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "bdffdddfd70cef59",
-     "gloss": "The letter for the w sound in Pitman shorthand",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "c9342cac4f38add1",
      "gloss": "A means to enter or leave a place",
      "tags": [],
@@ -1258,6 +1770,15 @@
       "When I returned home, I found my house and belongings in a most terrible way."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "468c5eeb7bb184fe",
+     "gloss": "Possibility (usually in the phrases ‘any way’ and ‘no way’)",
+     "tags": [],
+     "examples": [
+      "There's no way I'm going to clean up after you."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": "đoạn đường, quãng đường, khoảng cách; phía, phương, hướng, chiều; cách, phương pháp, phương kế, biện pháp; cá tính, lề thói",
@@ -1275,55 +1796,6 @@
      "vi": "Ra bãi biển đi lối nào?"
     }
    ]
-  },
-  {
-   "key": "180|noun",
-   "headword": "180",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "a03fb88a0edf8c8f",
-     "gloss": "An instance of spinning 180 degrees, so that one is facing in the opposite direction",
-     "tags": [],
-     "examples": [
-      "He did a 180 off the diving board."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "c374f523ba8ad6b4",
-     "gloss": "The exact opposite",
-     "tags": [
-      "figuratively"
-     ],
-     "examples": [
-      "The friendly welcome was a 180 from what she had been expecting."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6c1a5a6d19071f3e",
-     "gloss": "A complete change of direction or opinion",
-     "tags": [
-      "broadly",
-      "figuratively"
-     ],
-     "examples": [
-      "She used to like turnips, but she did a 180 and now hates them."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "2d58d067a480906e",
-     "gloss": "A turn where all three darts hit the treble 20 sector, scoring 180 points (the maximum possible)",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
   },
   {
    "key": "go in|verb",
@@ -1435,6 +1907,66 @@
    ]
   },
   {
+   "key": "most|adv",
+   "headword": "most",
+   "pos": "adv",
+   "cefr": "A2",
+   "senses": [
+    {
+     "source_id": "820ba8a632e4ac84",
+     "gloss": "Forms the superlative of many adjectives",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "This is the most important example.",
+      "Correctness is most important."
+     ],
+     "vi_candidates": [
+      "... nhất"
+     ]
+    },
+    {
+     "source_id": "70b668ae803fda60",
+     "gloss": "With a superlative adjective ending in -est",
+     "tags": [
+      "not-comparable",
+      "proscribed"
+     ],
+     "examples": [
+      "the most tallest building in the world"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "e8da7ae0434da40f",
+     "gloss": "To a great extent or degree; highly; very",
+     "tags": [
+      "not-comparable"
+     ],
+     "examples": [
+      "This is a most unusual specimen."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": "nhất, hơn cả; lắm, vô cùng, cực kỳ",
+   "tatoeba": [
+    {
+     "en": "What scares you most?",
+     "vi": "Điều gì khiến bạn sợ nhất?"
+    },
+    {
+     "en": "Most people think I'm crazy.",
+     "vi": "Nhiều người nghĩ là tôi điên."
+    },
+    {
+     "en": "Most people don't like losing.",
+     "vi": "Hầu hết mọi người không thích thua cuộc."
+    }
+   ]
+  },
+  {
    "key": "most|noun",
    "headword": "most",
    "pos": "noun",
@@ -1450,9 +1982,7 @@
      "examples": [
       "The most I can offer for the house is $150,000."
      ],
-     "vi_candidates": [
-      "hầu hết, phần lớn, phần nhiều, đa số, tối đa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "60d070809e99b195",
@@ -1479,7 +2009,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": ", (từ lóng) cái cừ nhất, cái chiến nhất",
+   "vi_general": "hầu hết, phần lớn, phần nhiều, đa số, tối đa; , (từ lóng) cái cừ nhất, cái chiến nhất",
    "tatoeba": [
     {
      "en": "What scares you most?",
@@ -1542,9 +2072,7 @@
       "I don't like melon much, and I don’t much care for milk chocolate either: I find them both much too sweet.",
       "However much I eat, I never get fat."
      ],
-     "vi_candidates": [
-      "nhiều, lắm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "11074f3dabdee11c",
@@ -1586,7 +2114,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "hầu như",
+   "vi_general": "nhiều, lắm; hầu như",
    "tatoeba": [
     {
      "en": "There's so much.",
@@ -1709,9 +2237,7 @@
       "the fierce hatred of a very woman",
       "the very blood and bone of our grammar"
      ],
-     "vi_candidates": [
-      "thực, thực sự"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "284852b8c3b651a5",
@@ -1740,7 +2266,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "chính, ngay; chỉ",
+   "vi_general": "thực, thực sự; chính, ngay; chỉ",
    "tatoeba": [
     {
      "en": "It's very big.",
@@ -2380,17 +2906,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "95de7306d5ec72de",
-     "gloss": "To suggest (that someone ought to do something, or that something ought to be the case) by, or as if by, using the word should",
-     "tags": [
-      "auxiliary",
-      "defective",
-      "modal"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "9776c335d6b2e06d",
      "gloss": "Used to give advice or opinion that an action is, or would have been, beneficial or desirable",
      "tags": [
@@ -2500,6 +3015,25 @@
      "vi_candidates": [
       "nên"
      ]
+    },
+    {
+     "source_id": "d2e7ab48758ed123",
+     "gloss": "Used to express a conditional outcome",
+     "tags": [
+      "auxiliary",
+      "defective",
+      "formal",
+      "literary",
+      "modal",
+      "no-past",
+      "no-present-participle",
+      "participle",
+      "past"
+     ],
+     "examples": [
+      "If I had not been so tired, I should have laughed heartily."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -2687,18 +3221,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "2f2259910e64081d",
-     "gloss": "To use and adopt (information) in order to understand an issue, make a decision, etc.; to go by",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "We can't go on what this map says; it's twenty years out of date.",
-      "I didn't make a decision because I didn't have anything to go on."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "137104f5a6248f84",
      "gloss": "To continue an action",
      "tags": [
@@ -2759,6 +3281,18 @@
       "Smith went on for Jones at left back after Jones got injured."
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "2f2259910e64081d",
+     "gloss": "To use and adopt (information) in order to understand an issue, make a decision, etc.; to go by",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "We can't go on what this map says; it's twenty years out of date.",
+      "I didn't make a decision because I didn't have anything to go on."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -2817,16 +3351,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "d93868cb18787a76",
-     "gloss": "To gather may, or flowers in general",
-     "tags": [
-      "intransitive",
-      "poetic"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "bbb25c7996b9769c",
      "gloss": "To have permission to, be allowed. Used in granting permission and in questions to make polite requests",
      "tags": [
@@ -2845,16 +3369,6 @@
      ]
     },
     {
-     "source_id": "3d44fbed93865bc3",
-     "gloss": "To celebrate May Day",
-     "tags": [
-      "intransitive",
-      "poetic"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "3dc761d515d8acf9",
      "gloss": "Expressing a present possibility; possibly",
      "tags": [
@@ -2868,7 +3382,8 @@
       "Schrödinger's cat may or may not be in the box."
      ],
      "vi_candidates": [
-      "có lẽ"
+      "có lẽ",
+      "có thể, có lẽ"
      ]
     },
     {
@@ -2913,9 +3428,29 @@
      ],
      "examples": [],
      "vi_candidates": []
+    },
+    {
+     "source_id": "d93868cb18787a76",
+     "gloss": "To gather may, or flowers in general",
+     "tags": [
+      "intransitive",
+      "poetic"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "3d44fbed93865bc3",
+     "gloss": "To celebrate May Day",
+     "tags": [
+      "intransitive",
+      "poetic"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
-   "vi_general": "có thể, có lẽ; có thể (dùng thay cho cách giả định); chúc, cầu mong",
+   "vi_general": "có thể (dùng thay cho cách giả định); chúc, cầu mong",
    "tatoeba": [
     {
      "en": "May I begin?",
@@ -3170,9 +3705,7 @@
       "Here is where I met my spouse twelve years ago.",
       "An Alzheimer patient's here may in his mind be anywhere he called home in the time he presently re-lives."
      ],
-     "vi_candidates": [
-      "nơi đây, chốn này"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3447ebcb09fae6dc",
@@ -3200,7 +3733,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nơi đây, chốn này",
    "tatoeba": [
     {
      "en": "I'm here.",
@@ -3885,9 +4418,7 @@
      "examples": [
       "Righting all the wrongs of the war immediately will be impossible."
      ],
-     "vi_candidates": [
-      "lấy lại cho ngay, lấy lại cho thẳng (hướng đi của ô tô, tàu thuỷ...)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "79cf990df317cb42",
@@ -3923,7 +4454,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "sửa sai, chỉnh đốn lại, uốn nắn lại; bênh vực; lại đứng thẳng lên được; không ngả nghiêng tròng trành (tàu thuỷ)",
+   "vi_general": "lấy lại cho ngay, lấy lại cho thẳng (hướng đi của ô tô, tàu thuỷ...); sửa sai, chỉnh đốn lại, uốn nắn lại; bênh vực; lại đứng thẳng lên được; không ngả nghiêng tròng trành (tàu thuỷ)",
    "tatoeba": [
     {
      "en": "Turn right.",
@@ -4198,9 +4729,7 @@
      "examples": [
       "we moved to this town a year ago; I quit smoking exactly one year ago"
      ],
-     "vi_candidates": [
-      "năm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "6ff04a361599b0ce",
@@ -4261,44 +4790,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tuổi",
-   "tatoeba": [
-    {
-     "en": "He died one year ago.",
-     "vi": "Anh ấy đã chết một năm trước."
-    },
-    {
-     "en": "It happened one year ago.",
-     "vi": "Nó đã xảy ra một năm trước."
-    },
-    {
-     "en": "Tom is graduating this year.",
-     "vi": "Tom sẽ tốt nghiệp năm nay."
-    }
-   ]
-  },
-  {
-   "key": "years|noun",
-   "headword": "years",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "720cd19b91a648ef",
-     "gloss": "A very long time",
-     "tags": [
-      "colloquial",
-      "excessive",
-      "plural",
-      "plural-only"
-     ],
-     "examples": [
-      "It took years for the bus to come."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
+   "vi_general": "năm; tuổi",
    "tatoeba": [
     {
      "en": "Thirty years passed.",
@@ -4309,8 +4801,8 @@
      "vi": "Điều đó đã xảy ra nhiều năm trước đây."
     },
     {
-     "en": "He died five years ago.",
-     "vi": "Anh ấy đã chết năm năm trước."
+     "en": "He died one year ago.",
+     "vi": "Anh ấy đã chết một năm trước."
     }
    ]
   },
@@ -4677,9 +5169,7 @@
      "examples": [
       "He didn't want to make an unsecured loan to the business because it didn't look like a going concern."
      ],
-     "vi_candidates": [
-      "đang đi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "a1bd3a007577368d",
@@ -4705,7 +5195,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đang chạy, đang hoạt động, đang tiến hành đều; có, hiện có, tồn tại",
+   "vi_general": "đang đi; đang chạy, đang hoạt động, đang tiến hành đều; có, hiện có, tồn tại",
    "tatoeba": [
     {
      "en": "How's work going?",
@@ -4735,9 +5225,7 @@
       "uncountable"
      ],
      "examples": [],
-     "vi_candidates": [
-      "sự ra đi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "53f448ed23f35120",
@@ -4812,43 +5300,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "trạng thái đường sá (xấu, tốt...); việc đi lại; tốc độ (của xe lửa...)",
-   "tatoeba": [
-    {
-     "en": "How's work going?",
-     "vi": "Công việc của bạn như thế nào?"
-    },
-    {
-     "en": "Let's keep going.",
-     "vi": "Chúng ta đi tiếp thôi nào."
-    },
-    {
-     "en": "We're going home.",
-     "vi": "Bọn con đang về nhà."
-    }
-   ]
-  },
-  {
-   "key": "going|verb",
-   "headword": "going",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "61a4c3a913eb6793",
-     "gloss": "Attending or visiting (a stated event, place, etc.) habitually or regularly",
-     "tags": [
-      "in-compounds"
-     ],
-     "examples": [
-      "theatre-going, church-going, movie-going"
-     ],
-     "vi_candidates": [
-      "phân từ hiện tại của go"
-     ]
-    }
-   ],
-   "vi_general": null,
+   "vi_general": "sự ra đi; trạng thái đường sá (xấu, tốt...); việc đi lại; tốc độ (của xe lửa...)",
    "tatoeba": [
     {
      "en": "How's work going?",
@@ -4985,9 +5437,7 @@
       "Near-synonym: no later than",
       "Brush your teeth before you go to bed."
      ],
-     "vi_candidates": [
-      "trước khi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "987a0abc5308b0b1",
@@ -5001,7 +5451,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thà... chứ không",
+   "vi_general": "trước khi; thà... chứ không",
    "tatoeba": [
     {
      "en": "Tom came before noon.",
@@ -6048,9 +6498,7 @@
      "examples": [
       "the still of the night"
      ],
-     "vi_candidates": [
-      "sự yên lặng, sự yên tĩnh, sự tĩnh mịch"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "655cf00014a29f7e",
@@ -6104,7 +6552,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "bức ảnh chụp (khác với bức ảnh in ra từ một cuốn phim chiếu bóng); bức tranh tĩnh vật; máy cất; máy cất rượu",
+   "vi_general": "sự yên lặng, sự yên tĩnh, sự tĩnh mịch; bức ảnh chụp (khác với bức ảnh in ra từ một cuốn phim chiếu bóng); bức tranh tĩnh vật; máy cất; máy cất rượu",
    "tatoeba": [
     {
      "en": "Stand still.",
@@ -6133,9 +6581,7 @@
      "examples": [
       "to still the raging sea"
      ],
-     "vi_candidates": [
-      "làm cho yên lặng, làm cho bất động"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3f3af8a2c3719a71",
@@ -6152,7 +6598,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "làm cho yên lòng, làm cho êm, làm cho dịu; lặng, lắng đi; chưng cất; cất (rượu)",
+   "vi_general": "làm cho yên lặng, làm cho bất động; làm cho yên lòng, làm cho êm, làm cho dịu; lặng, lắng đi; chưng cất; cất (rượu)",
    "tatoeba": [
     {
      "en": "Stand still.",
@@ -6329,15 +6775,6 @@
      ]
     },
     {
-     "source_id": "03bb63aca8bd2048",
-     "gloss": "To catch the ball; especially as a wicket-keeper and after the batsman has missed or edged it",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "f986e44430094699",
      "gloss": "To appropriate or transfer into one's own possession, sometimes by physically carrying off",
      "tags": [
@@ -6388,6 +6825,18 @@
      "vi_candidates": [
       "nhận"
      ]
+    },
+    {
+     "source_id": "0b2449a3b68698ef",
+     "gloss": "To receive or accept (something) as payment or compensation",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "The store doesn't take checks.",
+      "She wouldn't take any money for her help."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": "mang, mang theo, đem, đem theo; đưa, dẫn, dắt; đi, theo; thuê, mướn, mua",
@@ -6570,182 +7019,6 @@
    ],
    "vi_general": null,
    "tatoeba": []
-  },
-  {
-   "key": "work on|verb",
-   "headword": "work on",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "3b55a1525dcbb89b",
-     "gloss": "To apply mental or physical effort to (something) in order to shape, form, improve, investigate, solve it, etc",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "John's in the studio working on the plans for the new house.",
-      "I've been working on this problem for several days, but I still haven't figured it out."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "96a85e950f4007ff",
-     "gloss": "To exercise influence on someone",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "Leave it to me. I'll try to work on the boss to give us the day off."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "dc104eaca5d33a4e",
-     "gloss": "Used other than figuratively or idiomatically: see work, on",
-     "tags": [],
-     "examples": [
-      "Do you work on Sundays?"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
-  },
-  {
-   "key": "got|verb",
-   "headword": "got",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "1b5c2aa12fa9f99d",
-     "gloss": "Expressing obligation; used with have",
-     "tags": [
-      "no-past-participle",
-      "no-present-participle"
-     ],
-     "examples": [
-      "I can’t go out tonight: I’ve got to study for my exams."
-     ],
-     "vi_candidates": [
-      "quá khứ và phân từ quá khứ của get"
-     ]
-    },
-    {
-     "source_id": "b060daed980026f0",
-     "gloss": "Have; there is (indicates the possession or existence of something)",
-     "tags": [
-      "Manglish",
-      "Singlish",
-      "invariable"
-     ],
-     "examples": [
-      "You got problem is it?",
-      "Got ants over here."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "0627c68298df7f58",
-     "gloss": "Must; have/has (to)",
-     "tags": [
-      "colloquial",
-      "no-past-participle",
-      "no-present-participle"
-     ],
-     "examples": [
-      "I got to go study."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "5c912733c95c1c6e",
-     "gloss": "Marks the completive or experiential aspect",
-     "tags": [
-      "Singlish",
-      "auxiliary",
-      "invariable"
-     ],
-     "examples": [
-      "You got shower?",
-      "I got ski."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "7f1b7346d7ddcbf3",
-     "gloss": "Have/has",
-     "tags": [
-      "colloquial",
-      "no-past-participle",
-      "no-present-participle",
-      "nonstandard",
-      "regional"
-     ],
-     "examples": [
-      "They got a new car.",
-      "He got a lot of nerve."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "98736a0085672187",
-     "gloss": "Used as a marker of realis modality",
-     "tags": [
-      "Singlish",
-      "auxiliary",
-      "invariable"
-     ],
-     "examples": [
-      "I got go Taiwan next year."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bc62838aa91017d2",
-     "gloss": "Used to emphasize that an action has been done",
-     "tags": [
-      "Singlish",
-      "auxiliary",
-      "invariable"
-     ],
-     "examples": [
-      "I got tell them just now."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bb80f6122b1be09f",
-     "gloss": "Marks the habitual aspect in the present or past tense",
-     "tags": [
-      "Singlish",
-      "auxiliary",
-      "invariable"
-     ],
-     "examples": [
-      "I got cook meals for them.",
-      "You got play badminton?"
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Got it!",
-     "vi": "Hiểu rồi!"
-    },
-    {
-     "en": "Tom got rich.",
-     "vi": "Tom trở nên giàu có."
-    },
-    {
-     "en": "We got fired.",
-     "vi": "Chúng tôi bị sa thải."
-    }
-   ]
   }
  ]
 }

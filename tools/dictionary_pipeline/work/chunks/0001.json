@@ -17,9 +17,7 @@
       "The hotter(,) the better. (comma usually omitted in such very short expressions)",
       "The more I think about it, the weaker it looks."
      ],
-     "vi_candidates": [
-      "càng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5101b0c5d422a4c8",
@@ -46,7 +44,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "càng",
    "tatoeba": [
     {
      "en": "Fix the fan.",
@@ -212,9 +210,7 @@
       "Please push the door to.",
       "I pulled the door to after me."
      ],
-     "vi_candidates": [
-      "vào, lại"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "b49879d3d6fe95c4",
@@ -226,7 +222,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "vào, lại",
    "tatoeba": [
     {
      "en": "Go to bed.",
@@ -655,6 +651,15 @@
    "cefr": null,
    "senses": [
     {
+     "source_id": "bde1eae59c835e17",
+     "gloss": "across",
+     "tags": [],
+     "examples": [
+      "Do you have the answer for 23a?"
+     ],
+     "vi_candidates": []
+    },
+    {
      "source_id": "5295cb7e040adb88",
      "gloss": "All",
      "tags": [
@@ -662,15 +667,6 @@
       "not-comparable"
      ],
      "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "bde1eae59c835e17",
-     "gloss": "across",
-     "tags": [],
-     "examples": [
-      "Do you have the answer for 23a?"
-     ],
      "vi_candidates": []
     }
    ],
@@ -956,9 +952,7 @@
       "He've a got a great venture on hand, but what a [it] be he tell'th no man.",
       "Doctors, they knaws nowt, fur a [they] says what's nawways true."
      ],
-     "vi_candidates": [
-      "nó, anh ấy, ông ấy...; nó, bà ấy, chị ấy, cô ấy...; cái đó, điều đó, con vật đó; chúng nó, chúng, họ"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "9d7ff56b4c5c4148",
@@ -981,7 +975,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "nó, anh ấy, ông ấy...; nó, bà ấy, chị ấy, cô ấy...; cái đó, điều đó, con vật đó; chúng nó, chúng, họ",
    "tatoeba": [
     {
      "en": "Find a job.",
@@ -1012,9 +1006,7 @@
      "examples": [
       "Is Mr. Smith in?"
      ],
-     "vi_candidates": [
-      "trong, nội"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "dce0c9d329ea94a2",
@@ -1083,7 +1075,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "cầm quyền",
+   "vi_general": "trong, nội; cầm quyền",
    "tatoeba": [
     {
      "en": "Breathe in.",
@@ -1115,9 +1107,7 @@
       "Suddenly a strange man walked in.",
       "Would you like that to take away or eat in?"
      ],
-     "vi_candidates": [
-      "vào"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "03e2a62c88858250",
@@ -1167,7 +1157,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ở nhà; đến, đến bến, cặp bến; đang nắm chính quyền; đang mùa; đang thịnh hành, đang là cái mốt",
+   "vi_general": "vào; ở nhà; đến, đến bến, cặp bến; đang nắm chính quyền",
    "tatoeba": [
     {
      "en": "Breathe in.",
@@ -1196,9 +1186,7 @@
      "examples": [
       "His parents got him an in with the company."
      ],
-     "vi_candidates": [
-      "dạng viết tắt của inch"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5ad6c12d4df7e8e9",
@@ -1441,124 +1429,38 @@
    ]
   },
   {
-   "key": "be|verb",
-   "headword": "be",
+   "key": "is|verb",
+   "headword": "is",
    "pos": "verb",
    "cefr": "A1",
    "senses": [
     {
-     "source_id": "08f76897bb9befcd",
-     "gloss": "Used with past participles of verbs to form the passive voice",
+     "source_id": "8cacb113e53a737d",
+     "gloss": "Used in phrases with existential there (also here and where) when the semantic subject is plural",
      "tags": [
-      "auxiliary"
+      "colloquial"
      ],
      "examples": [
-      "The dog was saved by the boy."
+      "There is three of them there."
      ],
      "vi_candidates": [
-      "được",
-      "bị",
-      "là",
-      "bị, được; thì, là"
-     ]
-    },
-    {
-     "source_id": "90f8659b6a0e6981",
-     "gloss": "Used with present participles of verbs to form the continuous aspect",
-     "tags": [],
-     "examples": [
-      "The woman is walking.",
-      "I shall be writing to you soon."
-     ],
-     "vi_candidates": [
-      "đang"
-     ]
-    },
-    {
-     "source_id": "e3bd783190214fd4",
-     "gloss": "Used with to-infinitives of verbs to express intent, obligation, appropriateness, or relative future occurrence",
-     "tags": [],
-     "examples": [
-      "I am to leave tomorrow.",
-      "They are to stay here until I return."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "ef566154f838cde9",
-     "gloss": "Used with past participles of certain intransitive verbs to form the perfect aspect",
-     "tags": [],
-     "examples": [
-      "He is finished.",
-      "He is gone."
-     ],
-     "vi_candidates": [
-      "từng"
-     ]
-    },
-    {
-     "source_id": "fec0afda9d373383",
-     "gloss": "To tend to do, often do; marks the habitual aspect",
-     "tags": [
-      "Caribbean",
-      "Ireland",
-      "auxiliary"
-     ],
-     "examples": [
-      "1996, David Sheffield, Barry W. Blaustein, Tom Shadyac and Steve Oedekerk, screenplay of The Nutty Professor\nWomen be shoppin’! You cannot stop a woman from shoppin’!"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "8b30fb59bb82600a",
-     "gloss": "To exist",
-     "tags": [
-      "with-dummy-subject"
-     ],
-     "examples": [
-      "There is just one woman in town who can help us.",
-      "(or, dialectally:) It is just one woman in town who can help us."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "ee5980059b766f6a",
-     "gloss": "Used to declare the subject and object identical or equivalent",
-     "tags": [],
-     "examples": [
-      "Hi, I’m Jim.",
-      "3 times 5 is fifteen."
-     ],
-     "vi_candidates": [
-      "là"
-     ]
-    },
-    {
-     "source_id": "314cd0237bb88856",
-     "gloss": "Used to indicate that a predicate nominal applies to the subject",
-     "tags": [],
-     "examples": [
-      "Rex is a dog.",
-      "A dog is an animal."
-     ],
-     "vi_candidates": [
-      "là"
+      "xem be"
      ]
     }
    ],
-   "vi_general": "phải, định, sẽ; trở nên, trở thành; giá; có, tồn tại, ở, sống",
+   "vi_general": null,
    "tatoeba": [
     {
-     "en": "Be calm.",
-     "vi": "Bình tĩnh nào."
+     "en": "Is he Tom?",
+     "vi": "Đó là Tom à?"
     },
     {
-     "en": "Be brave.",
-     "vi": "Dũng cảm lên."
+     "en": "Is it bad?",
+     "vi": "Nó có tồi không?"
     },
     {
-     "en": "Be strong.",
-     "vi": "Mạnh mẽ lên."
+     "en": "Is it red?",
+     "vi": "Nó có đỏ không?"
     }
    ]
   },
@@ -1795,9 +1697,7 @@
       "He told me that the book is a good read.",
       "I believe that it is true."
      ],
-     "vi_candidates": [
-      "rằng, là"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5ba6d68d74b75144",
@@ -1874,7 +1774,7 @@
      ]
     }
    ],
-   "vi_general": "để, để mà; đến nỗi; giá mà",
+   "vi_general": "rằng, là; để, để mà; đến nỗi; giá mà",
    "tatoeba": [
     {
      "en": "That hurt.",
@@ -2064,9 +1964,7 @@
      "examples": [
       "Have you gentlemen come to see the lady who fell backwards off a bus?"
      ],
-     "vi_candidates": [
-      "anh, chị, ông, bà, ngài, ngươi, mày; các anh, các chị, các ông, các bà, các ngài, các người, chúng mày"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ebdf897fb705b469",
@@ -2087,7 +1985,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "được sử dụng trước tính ngữ để nhấn mạnh",
+   "vi_general": "anh, chị, ông, bà, ngài, ngươi, mày; các anh, các chị, các ông, các bà, các ngài, các người, chúng mày; được sử dụng trước tính ngữ để nhấn mạnh",
    "tatoeba": [
     {
      "en": "You run.",
@@ -2340,9 +2238,7 @@
      "gloss": "One who is neither a he nor a she; a creature; a dehumanized being",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "em bé, được chỉ định (làm gì trong trò chơi trẻ con)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "fba2d75a7aede381",
@@ -2411,7 +2307,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tình hình chung, hoàn cảnh, cuộc sống nói chung; trong trò chơi đuổi bắt, người phải đuổi người khác; trò chơi đuổi bắt; dạng viết tắt của Italian vermouth (“vecmut Ý”)",
+   "vi_general": "em bé, được chỉ định (làm gì trong trò chơi trẻ con); tình hình chung, hoàn cảnh, cuộc sống nói chung; trong trò chơi đuổi bắt, người phải đuổi người khác; trò chơi đuổi bắt",
    "tatoeba": [
     {
      "en": "Do it.",
@@ -2451,18 +2347,6 @@
      "tags": [],
      "examples": [
       "She took the baby and held it in her arms."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "6704a638508e3aec",
-     "gloss": "A third-person singular personal pronoun used to refer to an animate referent who is transgender or non-binary",
-     "tags": [
-      "derogatory",
-      "offensive"
-     ],
-     "examples": [
-      "1977-1980, Lou Sullivan, personal diary, quoted in 2019, Ellis Martin, Zach Ozma (editors), We Both Laughed In Pleasure\nNext morning bought her [a drag queen] breakfast & she asked for a couple dollars to get a drink. Gave her $3, walked her to a bar. […] Some teenage boys watched us walking & began shouting. When I left her at the bar door & kissed her goodbye, they began shouting \"Ugh! You kissed it!!\""
      ],
      "vi_candidates": []
     },
@@ -2514,6 +2398,15 @@
       "Are you getting it regularly?"
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "0af58c373d16546d",
+     "gloss": "Sex appeal, especially that which goes beyond physical appearance",
+     "tags": [
+      "uncountable"
+     ],
+     "examples": [],
+     "vi_candidates": []
     }
    ],
    "vi_general": "cái đó, điều đó, con vật đó; trời, thời tiết; ngày; đường",
@@ -2547,9 +2440,7 @@
      "examples": [
       "All the lights are on, so they must be home."
      ],
-     "vi_candidates": [
-      "đang, đang có, đang hoạt động, được bật lên"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "8f9df685a382f2d5",
@@ -2638,7 +2529,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "về bên trái (crickê)",
+   "vi_general": "đang, đang có, đang hoạt động, được bật lên; về bên trái (crickê)",
    "tatoeba": [
     {
      "en": "Go on.",
@@ -2669,9 +2560,7 @@
      "examples": [
       "turn the television on"
      ],
-     "vi_candidates": [
-      "tiếp, tiếp tục, tiếp diễn, tiến lên"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "6db89f5dee64d93b",
@@ -2730,20 +2619,9 @@
       "That horse is twenty-to-one on, so you need to stake twenty pounds just to win one pound."
      ],
      "vi_candidates": []
-    },
-    {
-     "source_id": "f2f42564e5a28ddd",
-     "gloss": "Of a ball, into a pottable position",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "The black was previously unavailable, but in potting that red, he's now pushed the black on."
-     ],
-     "vi_candidates": []
     }
    ],
-   "vi_general": "đang, đang có, đang hoạt động; vào",
+   "vi_general": "tiếp, tiếp tục, tiếp diễn, tiến lên; đang, đang có, đang hoạt động; vào",
    "tatoeba": [
     {
      "en": "Go on.",
@@ -3304,6 +3182,164 @@
    ]
   },
   {
+   "key": "was|verb",
+   "headword": "was",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "61163043d5377eed",
+     "gloss": "Used in phrases with existential there when the semantic subject is (usually third-person) plural",
+     "tags": [
+      "colloquial"
+     ],
+     "examples": [
+      "There was three of them there."
+     ],
+     "vi_candidates": [
+      "thì, là; có, tồn tại, ở, sống"
+     ]
+    }
+   ],
+   "vi_general": "trở nên, trở thành; xảy ra, diễn ra; giá; be to phải, định, sẽ",
+   "tatoeba": [
+    {
+     "en": "Was he Tom?",
+     "vi": "Anh ấy là Tom đúng không?"
+    },
+    {
+     "en": "Tom was old.",
+     "vi": "Tom già."
+    },
+    {
+     "en": "It was pizza.",
+     "vi": "Nó đã từng là một cái pizza."
+    }
+   ]
+  },
+  {
+   "key": "be|verb",
+   "headword": "be",
+   "pos": "verb",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "08f76897bb9befcd",
+     "gloss": "Used with past participles of verbs to form the passive voice",
+     "tags": [
+      "auxiliary"
+     ],
+     "examples": [
+      "The dog was saved by the boy."
+     ],
+     "vi_candidates": [
+      "được",
+      "bị",
+      "là",
+      "bị, được; thì, là"
+     ]
+    },
+    {
+     "source_id": "90f8659b6a0e6981",
+     "gloss": "Used with present participles of verbs to form the continuous aspect",
+     "tags": [],
+     "examples": [
+      "The woman is walking.",
+      "I shall be writing to you soon."
+     ],
+     "vi_candidates": [
+      "đang"
+     ]
+    },
+    {
+     "source_id": "e3bd783190214fd4",
+     "gloss": "Used with to-infinitives of verbs to express intent, obligation, appropriateness, or relative future occurrence",
+     "tags": [],
+     "examples": [
+      "I am to leave tomorrow.",
+      "They are to stay here until I return."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ef566154f838cde9",
+     "gloss": "Used with past participles of certain intransitive verbs to form the perfect aspect",
+     "tags": [],
+     "examples": [
+      "He is finished.",
+      "He is gone."
+     ],
+     "vi_candidates": [
+      "từng"
+     ]
+    },
+    {
+     "source_id": "fec0afda9d373383",
+     "gloss": "To tend to do, often do; marks the habitual aspect",
+     "tags": [
+      "Caribbean",
+      "Ireland",
+      "auxiliary"
+     ],
+     "examples": [
+      "1996, David Sheffield, Barry W. Blaustein, Tom Shadyac and Steve Oedekerk, screenplay of The Nutty Professor\nWomen be shoppin’! You cannot stop a woman from shoppin’!"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "8b30fb59bb82600a",
+     "gloss": "To exist",
+     "tags": [
+      "with-dummy-subject"
+     ],
+     "examples": [
+      "There is just one woman in town who can help us.",
+      "(or, dialectally:) It is just one woman in town who can help us."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "ee5980059b766f6a",
+     "gloss": "Used to declare the subject and object identical or equivalent",
+     "tags": [],
+     "examples": [
+      "Hi, I’m Jim.",
+      "3 times 5 is fifteen."
+     ],
+     "vi_candidates": [
+      "là"
+     ]
+    },
+    {
+     "source_id": "314cd0237bb88856",
+     "gloss": "Used to indicate that a predicate nominal applies to the subject",
+     "tags": [],
+     "examples": [
+      "Rex is a dog.",
+      "A dog is an animal."
+     ],
+     "vi_candidates": [
+      "là"
+     ]
+    }
+   ],
+   "vi_general": "phải, định, sẽ; trở nên, trở thành; giá; có, tồn tại, ở, sống",
+   "tatoeba": [
+    {
+     "en": "Be calm.",
+     "vi": "Bình tĩnh nào."
+    },
+    {
+     "en": "Be brave.",
+     "vi": "Dũng cảm lên."
+    },
+    {
+     "en": "Be strong.",
+     "vi": "Mạnh mẽ lên."
+    }
+   ]
+  },
+  {
    "key": "on to|prep",
    "headword": "on to",
    "pos": "prep",
@@ -3362,20 +3398,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "4c52ac8a06b806cb",
-     "gloss": "Used to intensify an adjective; very much; extremely",
-     "tags": [
-      "Australia",
-      "New-Zealand",
-      "especially",
-      "slang"
-     ],
-     "examples": [
-      "sweet as"
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "096e1124a406123a",
      "gloss": "Considered to be, in relation to something else; in the relation (specified)",
      "tags": [
@@ -3393,6 +3415,20 @@
       "not-comparable"
      ],
      "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4c52ac8a06b806cb",
+     "gloss": "Used to intensify an adjective; very much; extremely",
+     "tags": [
+      "Australia",
+      "New-Zealand",
+      "especially",
+      "slang"
+     ],
+     "examples": [
+      "sweet as"
+     ],
      "vi_candidates": []
     }
    ],
@@ -3426,9 +3462,7 @@
       "Do as I say!",
       "I'm under a lot of pressure, as you know."
      ],
-     "vi_candidates": [
-      "lúc khi, trong khi mà; đúng lúc mà ((cũng) just as)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "1faac0a099c76c2a",
@@ -3496,7 +3530,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "vì, bởi vì; để, cốt để; tuy rằng, dù rằng",
+   "vi_general": "lúc khi, trong khi mà; đúng lúc mà ((cũng) just as); vì, bởi vì; để, cốt để; tuy rằng, dù rằng",
    "tatoeba": [
     {
      "en": "Do as you like.",
@@ -3524,20 +3558,11 @@
      "tags": [],
      "examples": [],
      "vi_candidates": [
-      "đồng át (tiền La mã)"
+      "đồng át (tiền La mã); (hiếm) Dạng thay thế của a's"
      ]
-    },
-    {
-     "source_id": "7bbe03a0824eaefc",
-     "gloss": "Any of several coins of Rome, coined in bronze or later copper; or the equivalent value",
-     "tags": [
-      "Ancient-Rome"
-     ],
-     "examples": [],
-     "vi_candidates": []
     }
    ],
-   "vi_general": "(hiếm) Dạng thay thế của a's",
+   "vi_general": null,
    "tatoeba": [
     {
      "en": "Do as you like.",
@@ -3620,9 +3645,7 @@
       "usually"
      ],
      "examples": [],
-     "vi_candidates": [
-      "sự lừa bịp; hành động lừa bịp"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3ae3167f2af802f4",
@@ -3648,7 +3671,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "sự lừa bịp; hành động lừa bịp",
    "tatoeba": [
     {
      "en": "Have faith.",
@@ -4343,9 +4366,7 @@
      "examples": [
       "a by path; a by room"
      ],
-     "vi_candidates": [
-      "bye"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "f2170fd01203a9f8",
@@ -4359,7 +4380,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "bye",
    "tatoeba": [
     {
      "en": "I came by car.",
@@ -4584,9 +4605,7 @@
      "examples": [
       "Christmas comes but once a year, so we can but wait till then."
      ],
-     "vi_candidates": [
-      "chỉ, chỉ là, chỉ mới"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "80cf1f4257c8a351",
@@ -4615,7 +4634,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tuy nhiên, tuy thế, tuy vậy",
+   "vi_general": "chỉ, chỉ là, chỉ mới; tuy nhiên, tuy thế, tuy vậy",
    "tatoeba": [
     {
      "en": "She couldn't help but cry.",
@@ -4727,9 +4746,7 @@
       "It has to be done—no ifs, ands, or buts.",
       "But—and this is a big but—you have to come home by sundown."
      ],
-     "vi_candidates": [
-      "cái \"nhưng mà\"; điều phản đối, điều trái lại"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "29f00d5d30b81348",
@@ -4755,7 +4772,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "phòng bên ngoài của một nhà tranh hai phòng",
+   "vi_general": "cái \"nhưng mà\"; điều phản đối, điều trái lại; phòng bên ngoài của một nhà tranh hai phòng",
    "tatoeba": [
     {
      "en": "She couldn't help but cry.",
@@ -4785,9 +4802,7 @@
       "Everyone but Father left early.",
       "I like everything but that."
      ],
-     "vi_candidates": [
-      "trừ ra, ngoài ra"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "fd4d9a4a882478c0",
@@ -4799,7 +4814,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ngoài ra",
+   "vi_general": "trừ ra, ngoài ra; ngoài ra",
    "tatoeba": [
     {
      "en": "She couldn't help but cry.",
@@ -5052,40 +5067,6 @@
    ]
   },
   {
-   "key": "or|adj",
-   "headword": "or",
-   "pos": "adj",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "9095c68a9326c5c3",
-     "gloss": "Of gold or yellow tincture on a coat of arms",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "vàng"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Is that good or bad?",
-     "vi": "Cái đó tốt hay xấu?"
-    },
-    {
-     "en": "Hurry or we'll be late.",
-     "vi": "Nhanh lên, không là muộn đấy."
-    },
-    {
-     "en": "Somebody is or was here.",
-     "vi": "Có ai đó đang hoặc đã ở đây."
-    }
-   ]
-  },
-  {
    "key": "or|conj",
    "headword": "or",
    "pos": "conj",
@@ -5167,41 +5148,6 @@
    ]
   },
   {
-   "key": "or|noun",
-   "headword": "or",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "acd6e2c28d66c948",
-     "gloss": "The gold or yellow tincture on a coat of arms",
-     "tags": [
-      "countable",
-      "uncountable"
-     ],
-     "examples": [],
-     "vi_candidates": [
-      "vàng"
-     ]
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "Is that good or bad?",
-     "vi": "Cái đó tốt hay xấu?"
-    },
-    {
-     "en": "Hurry or we'll be late.",
-     "vi": "Nhanh lên, không là muộn đấy."
-    },
-    {
-     "en": "Somebody is or was here.",
-     "vi": "Có ai đó đang hoặc đã ở đây."
-    }
-   ]
-  },
-  {
    "key": "we|det",
    "headword": "we",
    "pos": "det",
@@ -5257,18 +5203,6 @@
       "chúng tôi",
       "chúng tôi, chúng ta"
      ]
-    },
-    {
-     "source_id": "a37f05ba00aa6988",
-     "gloss": "Us",
-     "tags": [
-      "Geordie"
-     ],
-     "examples": [
-      "He was a propa gadgie, and always bought we drinks after a long shift.",
-      "And what have you done for we since? Nowt!"
-     ],
-     "vi_candidates": []
     },
     {
      "source_id": "41b507844a8f33f0",
@@ -5367,6 +5301,23 @@
       "Good evening everyone. How are we all tonight?"
      ],
      "vi_candidates": []
+    },
+    {
+     "source_id": "30ae90e9c6a5e7d9",
+     "gloss": "An individual being addressed; used especially to a person in the speaker's care, or to whom advice or instruction is being given. (Sometimes called the nurse's we or the doctor's we.)",
+     "tags": [
+      "colloquial",
+      "first-person",
+      "nominative",
+      "personal",
+      "plural",
+      "pronoun"
+     ],
+     "examples": [
+      "Hello Mrs Miggins. How are we feeling this morning?",
+      "You've been spending all your money boozing when you have a wife and family to support. I think we need to get our priorities straight."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -5401,9 +5352,7 @@
       "I'll be there in half an hour.",
       "'E's staying at an 'otel. (compare He's staying at a hotel.)"
      ],
-     "vi_candidates": [
-      "xem a"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "2eb1ab7fa47bb593",
@@ -5427,7 +5376,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "xem a",
    "tatoeba": [
     {
      "en": "I'm an actor.",
@@ -5590,16 +5539,16 @@
    "vi_general": null,
    "tatoeba": [
     {
-     "en": "You're mine.",
-     "vi": "Em là của anh."
+     "en": "I'm your age.",
+     "vi": "Tớ bằng tuổi cậu."
     },
     {
-     "en": "You're ugly.",
-     "vi": "Bạn xấu xí."
+     "en": "Comb your hair.",
+     "vi": "Chải tóc đi."
     },
     {
-     "en": "You're bossy.",
-     "vi": "Bạn thật hống hách."
+     "en": "Cut your nails.",
+     "vi": "Cắt móng tay đi."
     }
    ]
   },
@@ -5622,9 +5571,7 @@
      "examples": [
       "She was sitting all alone.\n It suddenly went all quiet.\nI'm all done, Mommy! I did it all by myself."
      ],
-     "vi_candidates": [
-      "hoàn toàn, toàn bộ, tất cả, trọn vẹn"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "ce5511bcc1f06542",
@@ -5661,7 +5608,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "hoàn toàn, toàn bộ, tất cả, trọn vẹn",
    "tatoeba": [
     {
      "en": "We all lie.",
@@ -5747,9 +5694,7 @@
      "examples": [
       "She gave her all, and collapsed at the finish line."
      ],
-     "vi_candidates": [
-      "tất cả, tất thảy, hết thảy, toàn thể, toàn bộ"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "f1b67a99cc783ffb",
@@ -5775,7 +5720,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "tất cả, tất thảy, hết thảy, toàn thể, toàn bộ",
    "tatoeba": [
     {
      "en": "We all lie.",
@@ -6110,9 +6055,7 @@
       "So, let's go home.",
       "So, what'll you have?"
      ],
-     "vi_candidates": [
-      "được!, được thôi!; cứ đứng yên! cứ yên! ((cũng) soh)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "d6c5a9351d61b384",
@@ -6134,7 +6077,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "được!, được thôi!; cứ đứng yên! cứ yên! ((cũng) soh)",
    "tatoeba": [
     {
      "en": "So long.",
@@ -6161,9 +6104,7 @@
      "gloss": "A syllable used in solfège to represent the fifth note of a major scale",
      "tags": [],
      "examples": [],
-     "vi_candidates": [
-      "thế"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "113befe8f6f0ada8",
@@ -6182,7 +6123,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "thế",
    "tatoeba": [
     {
      "en": "So long.",
@@ -6844,9 +6785,7 @@
      "examples": [
       "One day the prince set forth to kill the dragon that had brought terror to his father’s kingdom for centuries."
      ],
-     "vi_candidates": [
-      "một"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "41a706af4acb06eb",
@@ -6905,7 +6844,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "như thế không thay đổi",
+   "vi_general": "một; như thế không thay đổi",
    "tatoeba": [
     {
      "en": "I saw one.",
@@ -7020,13 +6959,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "8a74bfe890989ad0",
-     "gloss": "One run scored by hitting the ball and running between the wickets; a single",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "42808a002d497b12",
      "gloss": "A joke or amusing anecdote",
      "tags": [],
@@ -7060,6 +6992,16 @@
      "tags": [],
      "examples": [
       "Just a quick one before work"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "06220dfe1565b93c",
+     "gloss": "A person or thing (having some specified characteristic or attribute)",
+     "tags": [],
+     "examples": [
+      "Now, he's a curious one.",
+      "Well, well, well, it seems the silent one does have a voice, after all."
      ],
      "vi_candidates": []
     }
@@ -7157,19 +7099,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "a438b385ae5cebd5",
-     "gloss": "Used as a relative pronoun at the end of a relative clause",
-     "tags": [
-      "Manglish",
-      "Singlish",
-      "uncommon"
-     ],
-     "examples": [
-      "The bird that make a lot of noise one is gone already."
-     ],
-     "vi_candidates": []
-    },
-    {
      "source_id": "e84862c88354cfdb",
      "gloss": "The first mentioned of two things or people, as opposed to the other",
      "tags": [
@@ -7216,8 +7145,22 @@
      "vi_candidates": [
       "thứ",
       "cái",
-      "loại"
+      "loại",
+      "thứ, cái, loại"
      ]
+    },
+    {
+     "source_id": "a438b385ae5cebd5",
+     "gloss": "Used as a relative pronoun at the end of a relative clause",
+     "tags": [
+      "Manglish",
+      "Singlish",
+      "uncommon"
+     ],
+     "examples": [
+      "The bird that make a lot of noise one is gone already."
+     ],
+     "vi_candidates": []
     }
    ],
    "vi_general": null,
@@ -7346,33 +7289,6 @@
      "vi_candidates": []
     },
     {
-     "source_id": "1b6bef057b91a1df",
-     "gloss": "Buttocks",
-     "tags": [
-      "Canada",
-      "US",
-      "childish",
-      "mildly",
-      "slang",
-      "vulgar"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "a76c670d21d911f8",
-     "gloss": "The breasts of a woman",
-     "tags": [
-      "Canada",
-      "US",
-      "mildly",
-      "slang",
-      "vulgar"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "7cb1397616050032",
      "gloss": "Jail or prison",
      "tags": [
@@ -7397,6 +7313,23 @@
      "source_id": "2712a5196a8b196d",
      "gloss": "A cylindrical buoy or marker used to denote a port-side lateral mark",
      "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "d1bf8a7b4d3a902d",
+     "gloss": "A chimney pot",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "5ad892fa0f946a9e",
+     "gloss": "An E-meter used in Scientology auditing",
+     "tags": [
+      "in-plural",
+      "slang"
+     ],
      "examples": [],
      "vi_candidates": []
     }
@@ -7434,9 +7367,7 @@
       "She can speak English, French, and German.",
       "I can play football."
      ],
-     "vi_candidates": [
-      "đóng hộp (thịt, cá, quả...)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "c8394b91e10f1041",
@@ -7529,7 +7460,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ghi vào băng ghi âm, thu vào đĩa (bản nhạc); đuổi ra khỏi trường (học sinh); đuổi ra, thải ra; chấm dứt, chặn lại, ngăn lại; bỏ tù, bắt giam",
+   "vi_general": "đóng hộp (thịt, cá, quả...); ghi vào băng ghi âm, thu vào đĩa (bản nhạc); đuổi ra khỏi trường (học sinh); đuổi ra, thải ra; chấm dứt, chặn lại, ngăn lại",
    "tatoeba": [
     {
      "en": "Can I go?",
@@ -7558,9 +7489,7 @@
      "examples": [
       "Of course, man's will is often regulated by his reason."
      ],
-     "vi_candidates": [
-      "ý chí, chí, ý định, lòng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "8526eb12f65d55a5",
@@ -7595,7 +7524,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "sự hăng say; sự quyết chí, sự quyết tâm; nguyện vọng, ý muốn; ý thích; tờ di chúc, chúc thư",
+   "vi_general": "ý chí, chí, ý định, lòng; sự hăng say; sự quyết chí, sự quyết tâm; nguyện vọng, ý muốn; ý thích; tờ di chúc, chúc thư",
    "tatoeba": [
     {
      "en": "I will go.",
@@ -7634,16 +7563,6 @@
      ]
     },
     {
-     "source_id": "4c9b8f5577d5600d",
-     "gloss": "To instruct (that something be done) in one's will",
-     "tags": [
-      "intransitive",
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
      "source_id": "1ab854ddedd7ad21",
      "gloss": "To be able to, to have the capacity to",
      "tags": [
@@ -7652,17 +7571,6 @@
      ],
      "examples": [
       "Unfortunately, only one of these gloves will actually fit over my hand."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "83bee1cd0caa16b9",
-     "gloss": "To bequeath (something) to someone in one's will (legal document)",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "He willed his stamp collection to the local museum."
      ],
      "vi_candidates": []
     },
@@ -7676,18 +7584,6 @@
      "examples": [
       "He will be home by now. He always gets home before 6 o'clock.",
       "I can't find my umbrella. I will've left it at home this morning."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b4c354184bf8b144",
-     "gloss": "To exert one's force of will (intention) in order to compel, or attempt to compel, something to happen or someone to do something",
-     "tags": [
-      "transitive"
-     ],
-     "examples": [
-      "All the fans were willing their team to win the game.",
-      "Her parents were watching her run, willing her on."
      ],
      "vi_candidates": []
     },
@@ -7714,6 +7610,42 @@
      "examples": [
       "Will you marry me?",
       "What will you drink?"
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "0aef196403bae42e",
+     "gloss": "To wish, desire (something)",
+     "tags": [
+      "literary",
+      "no-past-participle",
+      "transitive",
+      "uncommon"
+     ],
+     "examples": [
+      "Do what you will.",
+      "God willed it."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "4c9b8f5577d5600d",
+     "gloss": "To instruct (that something be done) in one's will",
+     "tags": [
+      "intransitive",
+      "transitive"
+     ],
+     "examples": [],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "83bee1cd0caa16b9",
+     "gloss": "To bequeath (something) to someone in one's will (legal document)",
+     "tags": [
+      "transitive"
+     ],
+     "examples": [
+      "He willed his stamp collection to the local museum."
      ],
      "vi_candidates": []
     }
@@ -8046,9 +7978,7 @@
       "My partner and I have like minds.",
       "The two cats were as like as though they had come from the same litter."
      ],
-     "vi_candidates": [
-      "giống, giống nhau, như nhau, tương tự, cùng loại"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "044b703d026720d7",
@@ -8076,7 +8006,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "thực đúng, đúng như mong đợi; thích, sãn sàng, sãn lòng, vui lòng; có vẻ như; gần, khoảng độ",
+   "vi_general": "giống, giống nhau, như nhau, tương tự, cùng loại; thực đúng, đúng như mong đợi; thích, sãn sàng, sãn lòng, vui lòng; có vẻ như",
    "tatoeba": [
     {
      "en": "I like pie.",
@@ -8107,9 +8037,7 @@
      "examples": [
       "1966, Advertising slogan for Winston cigarettes\nWinston tastes good like a cigarette should"
      ],
-     "vi_candidates": [
-      "thay cho as như"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "65c811d01074c653",
@@ -8137,7 +8065,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "thay cho as như",
    "tatoeba": [
     {
      "en": "I like pie.",
@@ -8168,9 +8096,7 @@
      "examples": [
       "Tell me your likes and dislikes."
      ],
-     "vi_candidates": [
-      "người thuộc loại như; vật thuộc loại như"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3d9968addbcefb98",
@@ -8208,7 +8134,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "cái thích",
+   "vi_general": "người thuộc loại như; vật thuộc loại như; cái thích",
    "tatoeba": [
     {
      "en": "I like pie.",
@@ -8492,9 +8418,7 @@
       "I looked about at the scenery that surrounded me.",
       "all the blessings / Of a glad father compass thee about"
      ],
-     "vi_candidates": [
-      "xung quanh, quanh quẩn, đây đó, rải rác"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5d6e3c10f2996bbb",
@@ -8579,7 +8503,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "đằng sau; khoảng chừng, gần; vòng",
+   "vi_general": "xung quanh, quanh quẩn, đây đó, rải rác; đằng sau; khoảng chừng, gần; vòng",
    "tatoeba": [
     {
      "en": "Think about it.",
@@ -8705,9 +8629,7 @@
       "uncommon"
      ],
      "examples": [],
-     "vi_candidates": [
-      "lái (thuyền... ) theo hướng khác"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "339d96493fa1b022",
@@ -8723,7 +8645,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "lái (thuyền... ) theo hướng khác",
    "tatoeba": [
     {
      "en": "Think about it.",
@@ -8754,9 +8676,7 @@
      "examples": [
       "Turn the cloth over so that the patterned side is up."
      ],
-     "vi_candidates": [
-      "lên (đi về một thành phố lớn hay thủ đô), ngược (đi về hướng bắc)"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "2b44a5996271e7eb",
@@ -8838,7 +8758,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": null,
+   "vi_general": "lên (đi về một thành phố lớn hay thủ đô), ngược (đi về hướng bắc)",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -8987,9 +8907,7 @@
      "examples": [
       "Up is a good way to go."
      ],
-     "vi_candidates": [
-      "sự lên, sự thăng"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "fc5b5580290958e8",
@@ -9027,7 +8945,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "người đang lên; dốc lên; sự thành công; chuyến tàu về (thủ đô); chuyến tàu ngược",
+   "vi_general": "sự lên, sự thăng; người đang lên; dốc lên; sự thành công",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -9057,9 +8975,7 @@
       "The cat climbed up the tree.",
       "They walk up the steps."
      ],
-     "vi_candidates": [
-      "lên, ngược lên; ở trên"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "44248f107c104802",
@@ -9099,6 +9015,17 @@
      "vi_candidates": []
     },
     {
+     "source_id": "b79b198b9acd5e96",
+     "gloss": "At (a given place, especially one imagined to be higher or more distant from a central location)",
+     "tags": [
+      "colloquial"
+     ],
+     "examples": [
+      "I'll see you later up the snooker club."
+     ],
+     "vi_candidates": []
+    },
+    {
      "source_id": "d574cb311a227868",
      "gloss": "Of a person: having sex with",
      "tags": [
@@ -9109,20 +9036,9 @@
       "Phwoar, look at that bird. I'd love to be up her."
      ],
      "vi_candidates": []
-    },
-    {
-     "source_id": "b79b198b9acd5e96",
-     "gloss": "At (a given place, especially one imagined to be higher or more distant from a central location)",
-     "tags": [
-      "colloquial"
-     ],
-     "examples": [
-      "I'll see you later up the snooker club."
-     ],
-     "vi_candidates": []
     }
    ],
-   "vi_general": "ngược (gió, dòng nước...); ở cuối",
+   "vi_general": "lên, ngược lên; ở trên; ngược (gió, dòng nước...); ở cuối",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -9155,9 +9071,7 @@
      "examples": [
       "We upped anchor and sailed away."
      ],
-     "vi_candidates": [
-      "đột nhiên đứng dậy; đột nhiên nói; đột nhiên làm"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5ba07508f7e6c404",
@@ -9211,7 +9125,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tăng vọt lên (giá cả, mức sản xuất...)",
+   "vi_general": "đột nhiên đứng dậy; đột nhiên nói; đột nhiên làm; tăng vọt lên (giá cả, mức sản xuất...)",
    "tatoeba": [
     {
      "en": "Look up.",
@@ -9243,9 +9157,7 @@
       "I worked away cleaning the U-bend until all the gunge was out.",
       "This building is unsafe. Keep out!"
      ],
-     "vi_candidates": [
-      "ở ngoài, ở xa"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "3e8484d615750343",
@@ -9326,7 +9238,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "quá. Xem out-",
+   "vi_general": "ở ngoài, ở xa; quá. Xem out-",
    "tatoeba": [
     {
      "en": "Breathe out.",
@@ -9358,9 +9270,7 @@
       "The magician tapped the hat, and a rabbit jumped out.",
       "There was a hole in the bucket, and all the water leaked out."
      ],
-     "vi_candidates": [
-      "ngoài, ở ngoài, ra ngoài"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "91cc6cefbcc9d7c7",
@@ -9445,7 +9355,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "ra; hẳn, hoàn toàn hết; không nắm chính quyền; đang bãi công",
+   "vi_general": "ngoài, ở ngoài, ra ngoài; ra; hẳn, hoàn toàn hết; không nắm chính quyền",
    "tatoeba": [
     {
      "en": "Breathe out.",
@@ -9529,20 +9439,11 @@
       "They wrote the law to give those organizations an out.",
       "What's my out if things go wrong?"
      ],
-     "vi_candidates": [
-      "lối thoát; cách cáo từ, cách thoái thác"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "cf5b24160d4c7444",
      "gloss": "A state in which a member of the batting team is removed from play due to the application of various rules of the game such as striking out, hitting a fly ball which is caught by the fielding team before bouncing, etc",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "4e6a3dfb7088e3b4",
-     "gloss": "A dismissal; a state in which a member of the batting team finishes his turn at bat, due to the application of various rules of the game, such as the bowler knocking over the batsman's wicket with the ball",
      "tags": [],
      "examples": [],
      "vi_candidates": []
@@ -9580,16 +9481,16 @@
      "vi_candidates": []
     },
     {
-     "source_id": "194f7c7490db1cff",
-     "gloss": "A word or words omitted by the compositor in setting up copy; an omission",
+     "source_id": "509ea719161db93d",
+     "gloss": "An outtake",
      "tags": [
-      "dated"
+      "colloquial"
      ],
      "examples": [],
      "vi_candidates": []
     }
    ],
-   "vi_general": "(Bóng chày) Lần một đội loại ra một vận động viên đối thủ khỏi cuộc; quả bóng đánh ra ngoài sân (quần vợt); bài có thể làm thắng một ván (đánh pôke); đảng không nắm chính quyền",
+   "vi_general": "lối thoát; cách cáo từ, cách thoái thác; (Bóng chày) Lần một đội loại ra một vận động viên đối thủ khỏi cuộc; quả bóng đánh ra ngoài sân (quần vợt); bài có thể làm thắng một ván (đánh pôke)",
    "tatoeba": [
     {
      "en": "Breathe out.",
@@ -9657,9 +9558,7 @@
       "transitive"
      ],
      "examples": [],
-     "vi_candidates": [
-      "tống cổ nó đi"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "7b0c7552dac7cbbc",
@@ -9709,7 +9608,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "cho nó đo ván (quyền Anh); lộ ra mình là người đồng tính luyến ái; lộ ra (điều bí mật...)",
+   "vi_general": "tống cổ nó đi; cho nó đo ván (quyền Anh); lộ ra mình là người đồng tính luyến ái; lộ ra (điều bí mật...)",
    "tatoeba": [
     {
      "en": "Breathe out.",
@@ -9742,9 +9641,7 @@
       "What does it matter?",
       "What do you care?"
      ],
-     "vi_candidates": [
-      "biết bao!, làm sao!"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "868c04992a807e9d",
@@ -9758,7 +9655,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "tại sao?; cả… cả",
+   "vi_general": "biết bao!, làm sao!; tại sao?; cả… cả",
    "tatoeba": [
     {
      "en": "What are they?",
@@ -9790,9 +9687,7 @@
       "What colour are you going to use?",
       "What time is it?"
      ],
-     "vi_candidates": [
-      "nào?, gì?"
-     ]
+     "vi_candidates": []
     },
     {
      "source_id": "5d1ba94d7cbc61d2",
@@ -9840,7 +9735,7 @@
      "vi_candidates": []
     }
    ],
-   "vi_general": "nào, mà",
+   "vi_general": "nào?, gì?; nào, mà",
    "tatoeba": [
     {
      "en": "What are they?",
@@ -10367,6 +10262,48 @@
    ]
   },
   {
+   "key": "more|det",
+   "headword": "more",
+   "pos": "det",
+   "cefr": "A1",
+   "senses": [
+    {
+     "source_id": "4d0fca6c49add303",
+     "gloss": "Additional; further",
+     "tags": [],
+     "examples": [
+      "If you run out, there are more bandages in the first aid cupboard.",
+      "More people are arriving."
+     ],
+     "vi_candidates": []
+    },
+    {
+     "source_id": "f58bd5dd99bfd34a",
+     "gloss": "Bigger, stronger, or more valuable",
+     "tags": [],
+     "examples": [
+      "He is more than the ten years he spent behind bars at our local prison, as he is a changed man and his past does not define him."
+     ],
+     "vi_candidates": []
+    }
+   ],
+   "vi_general": null,
+   "tatoeba": [
+    {
+     "en": "Study more.",
+     "vi": "Học thêm đi."
+    },
+    {
+     "en": "I need more.",
+     "vi": "Tôi cần thêm."
+    },
+    {
+     "en": "Add more water.",
+     "vi": "Thêm nhiều nước vào đi."
+    }
+   ]
+  },
+  {
    "key": "more|pron",
    "headword": "more",
    "pos": "pron",
@@ -10447,6 +10384,16 @@
    "cefr": null,
    "senses": [
     {
+     "source_id": "9b31df83f37fefb0",
+     "gloss": "A syllable used in solfège to represent the first and eighth tonic of a major scale",
+     "tags": [],
+     "examples": [],
+     "vi_candidates": [
+      "đô",
+      "đồ"
+     ]
+    },
+    {
      "source_id": "69f3181d21181159",
      "gloss": "A party, celebration, social function; usually of moderate size and formality",
      "tags": [
@@ -10457,16 +10404,6 @@
       "We’re having a bit of a do on Saturday to celebrate my birthday."
      ],
      "vi_candidates": []
-    },
-    {
-     "source_id": "9b31df83f37fefb0",
-     "gloss": "A syllable used in solfège to represent the first and eighth tonic of a major scale",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "đô",
-      "đồ"
-     ]
     },
     {
      "source_id": "7e513d8c31488a96",
@@ -10658,364 +10595,6 @@
      "vi": "Chúng ta làm được rồi."
     }
    ]
-  },
-  {
-   "key": "no|adv",
-   "headword": "no",
-   "pos": "adv",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "a59e8fbf3b50c56a",
-     "gloss": "Used before different, before comparatives with more and less, and idiomatically before other comparatives",
-     "tags": [
-      "not-comparable"
-     ],
-     "examples": [
-      "It is a less physical kind of torture, but no less gruesome.",
-      "I can think of no more deserving cause."
-     ],
-     "vi_candidates": [
-      "không"
-     ]
-    },
-    {
-     "source_id": "6261d13a40b90c0f",
-     "gloss": "Used idiomatically before certain other adjectives",
-     "tags": [
-      "informal",
-      "not-comparable"
-     ],
-     "examples": [
-      "This thing is no good.",
-      "The teacher’s decision was no fair."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "92a71cccb614b355",
-     "gloss": "Not",
-     "tags": [
-      "Scotland",
-      "informal",
-      "not-comparable"
-     ],
-     "examples": [
-      "I just want to find out whether she's coming or no.",
-      "Can ye no help me?"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "b2d298d797f49885",
-     "gloss": "Not, does not, do not, etc",
-     "tags": [
-      "colloquial",
-      "humorous",
-      "not-comparable",
-      "usually"
-     ],
-     "examples": [
-      "Ug no like veggie."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "No comment.",
-     "vi": "Miễn bình luận."
-    },
-    {
-     "en": "No kidding?",
-     "vi": "Không đùa chứ?"
-    },
-    {
-     "en": "Trust no one.",
-     "vi": "Đừng tin một ai."
-    }
-   ]
-  },
-  {
-   "key": "no|det",
-   "headword": "no",
-   "pos": "det",
-   "cefr": "A1",
-   "senses": [
-    {
-     "source_id": "9f0aedc4b73e3da9",
-     "gloss": "Not any",
-     "tags": [],
-     "examples": [
-      "no one",
-      "There is no water left."
-     ],
-     "vi_candidates": [
-      "cấm",
-      "không",
-      "cấm, không"
-     ]
-    },
-    {
-     "source_id": "966c20cdd95af638",
-     "gloss": "Hardly any",
-     "tags": [],
-     "examples": [
-      "We'll be finished in no time at all.",
-      "Fifty pounds for this is no money, really."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "29fe956d085de8d6",
-     "gloss": "Not any possibility or allowance of (something)",
-     "tags": [],
-     "examples": [
-      "No smoking. No parking.",
-      "There's no stopping her once she gets going."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "93e91a3f37fc61b5",
-     "gloss": "Not (a); not properly, not really; not fully",
-     "tags": [],
-     "examples": [
-      "My mother's no fool.",
-      "Working nine to five every day is no life."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "No comment.",
-     "vi": "Miễn bình luận."
-    },
-    {
-     "en": "No kidding?",
-     "vi": "Không đùa chứ?"
-    },
-    {
-     "en": "Trust no one.",
-     "vi": "Đừng tin một ai."
-    }
-   ]
-  },
-  {
-   "key": "no|noun",
-   "headword": "no",
-   "pos": "noun",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "e57da9877c621afc",
-     "gloss": "A negating expression; an answer that shows disagreement, denial, refusal, or disapproval",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": [
-      "lời không"
-     ]
-    },
-    {
-     "source_id": "ce91037ef795e164",
-     "gloss": "A vote not in favor, or opposing a proposition",
-     "tags": [],
-     "examples": [
-      "The workers voted on whether to strike, and there were thirty yeses and two nos."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": "lời từ chối, lời nói \"không\"; không; phiếu chống; người bỏ phiếu chống",
-   "tatoeba": [
-    {
-     "en": "No comment.",
-     "vi": "Miễn bình luận."
-    },
-    {
-     "en": "No kidding?",
-     "vi": "Không đùa chứ?"
-    },
-    {
-     "en": "Trust no one.",
-     "vi": "Đừng tin một ai."
-    }
-   ]
-  },
-  {
-   "key": "no|prep",
-   "headword": "no",
-   "pos": "prep",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "fd5673ef9b002be5",
-     "gloss": "Without",
-     "tags": [],
-     "examples": [
-      "Look Ma, no hands!"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "00225bce47ffc297",
-     "gloss": "Like",
-     "tags": [],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "No comment.",
-     "vi": "Miễn bình luận."
-    },
-    {
-     "en": "No kidding?",
-     "vi": "Không đùa chứ?"
-    },
-    {
-     "en": "Trust no one.",
-     "vi": "Đừng tin một ai."
-    }
-   ]
-  },
-  {
-   "key": "no|verb",
-   "headword": "no",
-   "pos": "verb",
-   "cefr": null,
-   "senses": [
-    {
-     "source_id": "ac036c89fc95c8b0",
-     "gloss": "To say “no”",
-     "tags": [
-      "colloquial",
-      "intransitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "57b01cb53be0fd5e",
-     "gloss": "To answer with “no”; to decline, reject",
-     "tags": [
-      "colloquial",
-      "transitive"
-     ],
-     "examples": [],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": [
-    {
-     "en": "No comment.",
-     "vi": "Miễn bình luận."
-    },
-    {
-     "en": "No kidding?",
-     "vi": "Không đùa chứ?"
-    },
-    {
-     "en": "Trust no one.",
-     "vi": "Đừng tin một ai."
-    }
-   ]
-  },
-  {
-   "key": "out of|prep",
-   "headword": "out of",
-   "pos": "prep",
-   "cefr": "A2",
-   "senses": [
-    {
-     "source_id": "a49da63538e878c4",
-     "gloss": "From the inside to the outside of",
-     "tags": [],
-     "examples": [
-      "The audience came out of the theater.",
-      "The cat jumped out of the basket."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "550b17a3dd2cd548",
-     "gloss": "So as no longer to be in a given condition or state",
-     "tags": [],
-     "examples": [
-      "I have fallen out of love with you.",
-      "They will soon be out of business."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "26c9bc7ddbff742b",
-     "gloss": "From a thing or place as a source, place of origin etc",
-     "tags": [
-      "informal"
-     ],
-     "examples": [
-      "He ate out of a big bowl.",
-      "Turns out he's some rapper out of New York called Buster Bigmouth."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "25fae9058a7f8bc6",
-     "gloss": "Stating the port in which a boat has been registered",
-     "tags": [],
-     "examples": [
-      "There's the Titanic out of Liverpool."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "a6e4ab6a5b866391",
-     "gloss": "Taken from among; expressing a fraction of (a larger number)",
-     "tags": [],
-     "examples": [
-      "Only three out of a thousand are born with this rare disease.",
-      "Out of the entire class, only Cynthia completed the work."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "89ccaf77ec470fb6",
-     "gloss": "Born from a given mother",
-     "tags": [],
-     "examples": [
-      "She's a lovely little filly, by Big Lad, out of Damsel in Distress."
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "93163e4b9f9f1af8",
-     "gloss": "Not within a given space, area etc",
-     "tags": [],
-     "examples": [
-      "His feet rested out of the water.",
-      "Is your mother out of hospital?"
-     ],
-     "vi_candidates": []
-    },
-    {
-     "source_id": "a85456e18eac0a4e",
-     "gloss": "Not in (a given state, condition)",
-     "tags": [],
-     "examples": [
-      "I'm rather out of practice right now.",
-      "He cannot see you because he's feeling out of spirits today."
-     ],
-     "vi_candidates": []
-    }
-   ],
-   "vi_general": null,
-   "tatoeba": []
   }
  ]
 }
