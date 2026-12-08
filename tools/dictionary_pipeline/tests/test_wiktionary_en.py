@@ -66,6 +66,7 @@ def test_vi_translations_attached_to_sense(entries):
     assert senses[0].vi_translations == ["ngân hàng"]
     assert senses[1].vi_translations == ["bờ"]
     assert senses[2].vi_translations == []
+    assert senses[3].vi_translations == ["tòa nhà ngân hàng"]
 
 
 def test_wiktionary_examples_but_not_quotations(entries):
@@ -106,3 +107,9 @@ def test_prep_phrase_and_postposition_kept(entries):
 def test_letter_name_senses_dropped():
     sense = SourceSense(source_id="x", gloss="The name of the Latin script letter U/u", tags=(), topics=())
     assert not keep_sense(sense)
+
+
+def test_form_of_line_does_not_hide_a_real_lemma(entries):
+    run = entries[("run", "verb")]
+    assert run.form_of is None
+    assert run.senses

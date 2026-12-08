@@ -25,7 +25,7 @@ SKIPPED_FORM_TAGS = frozenset(
 INFLECTION_TAGS = frozenset(
     {"plural", "past", "participle", "present", "third-person", "comparative", "superlative", "gerund"}
 )
-MATCH_THRESHOLD = 0.3
+MATCH_THRESHOLD = 0.5
 POS_ALIASES = {"article": "det", "prep_phrase": "phrase", "postp": "adv", "name": "noun"}
 _WORD = re.compile(r"[a-z]+")
 _STOPWORDS = frozenset(
@@ -46,9 +46,9 @@ def content_words(text: str) -> set[str]:
     return {w for w in _WORD.findall(text.lower()) if w not in _STOPWORDS}
 
 
-def jaccard(a: set[str], b: set[str]) -> float:
-    """Returns the Jaccard similarity of two word sets."""
-    return len(a & b) / len(a | b) if a and b else 0.0
+def containment(hint: set[str], words: set[str]) -> float:
+    """Returns the share of a translation's sense-label words found in a gloss."""
+    return len(hint & words) / len(hint) if hint and words else 0.0
 
 
 def _ipa(sounds: list[dict]) -> tuple[str | None, str | None]:
@@ -89,24 +89,24 @@ def _examples(raw: list[dict]) -> list[Example]:
     return out
 
 
-def _vi_words(translations: list[dict]) -> list[str]:
-    return [t["word"].strip() for t in translations if t.get("code") == "vi" and t.get("word", "").strip()]
-
-
 def _attach_translations(senses: list[SourceSense], translations: list[dict]) -> None:
+    """Places each Vietnamese translation on the sense whose gloss best contains its sense
+    label (earliest sense on ties); otherwise on the sense Wiktionary put it under, or the first."""
     if not senses:
         return
+    by_id = {s.source_id: s for s in senses}
     words = [content_words(s.gloss) for s in senses]
     for item in translations:
-        if item.get("code") != "vi" or not item.get("word", "").strip():
+        word = (item.get("word") or "").strip()
+        if item.get("code") != "vi" or not word:
             continue
-        target = senses[0]
         hint = content_words(item.get("sense") or "")
-        scores = [jaccard(hint, w) for w in words]
-        best = max(range(len(senses)), key=lambda i: scores[i])
+        scores = [containment(hint, w) for w in words]
+        best = max(range(len(senses)), key=lambda i: (scores[i], -i))
         if scores[best] >= MATCH_THRESHOLD:
             target = senses[best]
-        word = item["word"].strip()
+        else:
+            target = by_id.get(item.get("_orig"), senses[0])
         if word not in target.vi_translations:
             target.vi_translations.append(word)
 
@@ -114,6 +114,7 @@ def _attach_translations(senses: list[SourceSense], translations: list[dict]) ->
 def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
     word, pos = data["word"], data["pos"]
     senses: list[SourceSense] = []
+    translations: list[dict] = list(data.get("translations", ()))
     form_of = None
     seen: set[str] = set()
     for raw in data.get("senses", ()):
@@ -130,15 +131,15 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
             tags=tuple(raw.get("tags", ())),
             topics=tuple(raw.get("topics", ())),
             examples=_examples(raw.get("examples", ())),
-            vi_translations=_vi_words(raw.get("translations", ())),
         )
         if sense.source_id in seen or not keep_sense(sense):
             continue
         seen.add(sense.source_id)
         senses.append(sense)
+        translations.extend({**t, "_orig": sense.source_id} for t in raw.get("translations", ()))
     uk, us = _ipa(data.get("sounds", ()))
     entry = RawEntry(word, pos, senses, uk, us, _forms(word, data.get("forms", ())), form_of)
-    return entry, list(data.get("translations", ()))
+    return entry, translations
 
 
 def _combine(parts: list[RawEntry]) -> RawEntry:
@@ -162,7 +163,8 @@ def _combine(parts: list[RawEntry]) -> RawEntry:
         ipa_uk=next((p.ipa_uk for p in parts if p.ipa_uk), None),
         ipa_us=next((p.ipa_us for p in parts if p.ipa_us), None),
         forms=forms,
-        form_of=next((p.form_of for p in parts if p.form_of), None),
+        form_of=None if any(p.senses and not p.form_of for p in parts)
+        else next((p.form_of for p in parts if p.form_of), None),
     )
 
 
