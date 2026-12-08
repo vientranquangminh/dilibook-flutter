@@ -23,34 +23,34 @@ switch ($Environment) {
     'dev' {
         flutterfire config `
             --platforms=android,ios `
-            --project=template-dev `
+            --project=dilibook-flutter `
             --out=lib/firebase_options_dev.dart `
-            --ios-bundle-id=com.example.template.dev `
+            --ios-bundle-id=com.dilibook.app.dev `
             --ios-out=ios/flavors/dev/GoogleService-Info.plist `
             --ios-build-config=Release-dev `
-            --android-package-name=com.example.template.dev `
+            --android-package-name=com.dilibook.app.dev `
             --android-out=android/app/src/dev/google-services.json
     }
     'staging' {
         flutterfire config `
             --platforms=android,ios `
-            --project=template-staging `
+            --project=dilibook-flutter `
             --out=lib/firebase_options_staging.dart `
-            --ios-bundle-id=com.example.template.staging `
+            --ios-bundle-id=com.dilibook.app.staging `
             --ios-out=ios/flavors/staging/GoogleService-Info.plist `
             --ios-build-config=Release-staging `
-            --android-package-name=com.example.template.staging `
+            --android-package-name=com.dilibook.app.staging `
             --android-out=android/app/src/staging/google-services.json
     }
     'prod' {
         flutterfire config `
             --platforms=android,ios `
-            --project=template-prod `
+            --project=dilibook-flutter `
             --out=lib/firebase_options_production.dart `
-            --ios-bundle-id=com.example.template.prod `
+            --ios-bundle-id=com.dilibook.app.prod `
             --ios-out=ios/flavors/production/GoogleService-Info.plist `
             --ios-build-config=Release-production `
-            --android-package-name=com.example.template.prod `
+            --android-package-name=com.dilibook.app.prod `
             --android-out=android/app/src/production/google-services.json
     }
 }

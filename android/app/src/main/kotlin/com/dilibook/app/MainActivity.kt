@@ -1,4 +1,4 @@
-package com.example.template
+package com.dilibook.app
 
 import io.flutter.embedding.android.FlutterActivity
 
