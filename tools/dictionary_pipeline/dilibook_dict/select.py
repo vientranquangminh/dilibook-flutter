@@ -52,8 +52,9 @@ def select_headwords(
     entries: Iterable[RawEntry] | Callable[[], Iterable[RawEntry]],
     cefr: dict[str, str],
     limit: int = 30_000,
+    include_all_cefr: bool = True,
 ) -> Selection:
-    """Picks the top `limit` headwords by frequency plus every CEFR word, in two passes."""
+    """Picks the top `limit` headwords by frequency plus (by default) every CEFR word, in two passes."""
     stream = _stream(entries)
     lemma_forms: dict[str, list[str]] = {}
     form_links: dict[str, str] = {}
@@ -75,7 +76,9 @@ def select_headwords(
         if rank is not None:
             ranked[word] = rank
     top = sorted(ranked, key=lambda w: (ranked[w], w))[:limit]
-    chosen = set(top) | (cefr_words & lemma_forms.keys())
+    chosen = set(top)
+    if include_all_cefr:
+        chosen |= cefr_words & lemma_forms.keys()
     for word in chosen - ranked.keys():
         ranked[word] = rank_for_zipf(zipf(word))
 

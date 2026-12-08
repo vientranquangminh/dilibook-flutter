@@ -107,14 +107,14 @@ def build_database(
     return out_path
 
 
-def gzip_copy(path: Path) -> Path:
-    """Writes dictionary-v<data_version>.sqlite.gz next to the database and returns its path."""
+def gzip_copy(path: Path, prefix: str = "dictionary") -> Path:
+    """Writes <prefix>-v<data_version>.sqlite.gz next to the database and returns its path."""
     con = sqlite3.connect(path)
     try:
         (version,) = con.execute("SELECT value FROM meta WHERE key='data_version'").fetchone()
     finally:
         con.close()
-    target = path.with_name(f"dictionary-v{version}.sqlite.gz")
+    target = path.with_name(f"{prefix}-v{version}.sqlite.gz")
     with path.open("rb") as src, target.open("wb") as raw:
         with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0, compresslevel=9) as out:
             shutil.copyfileobj(src, out)

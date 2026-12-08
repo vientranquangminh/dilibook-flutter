@@ -83,3 +83,11 @@ def test_rank_is_best_of_lemma_and_forms():
     assert selection.ranks["child|noun"] == min(rank_of("child"), rank_of("children"))
     assert selection.ranks["child|noun"] == rank_of("children")
     assert selection.ranks["bank|noun"] == selection.ranks["bank|verb"]
+
+
+def test_dev_build_can_skip_cefr_extras():
+    cefr = load_cefr(FIXTURES / "cefrj_sample.csv", FIXTURES / "octanove_sample.csv")
+    entries = list(iter_raw_entries(FIXTURES / "en_sample.jsonl")) + _extra()
+    selection = select_headwords(entries, cefr, limit=3, include_all_cefr=False)
+    assert len({e.headword for e in selection.entries}) == 3
+    assert "quixotic|adj" not in _keys(selection)
