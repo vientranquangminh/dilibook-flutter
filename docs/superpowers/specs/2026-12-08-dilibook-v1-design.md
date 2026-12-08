@@ -27,8 +27,8 @@ looking words up stays free.
 
 1. A lookup takes 1–2 seconds from intent to answer, with no network.
 2. Every sense shows the English definition with its Vietnamese meaning underneath.
-3. A word met in another app can be looked up without retyping it (Android text selection,
-   iOS share sheet).
+3. A word met in another app can be looked up without retyping it (Android text
+   selection).
 4. Every lookup is kept in history; one tap saves a sense for review.
 5. Saved senses come back for review on a spaced-repetition schedule, through three games.
 6. A Pro subscription unlocks unlimited review and all games.
@@ -41,7 +41,8 @@ looking words up stays free.
   it).
 - Online data updates without an app release (planned; v1 data is versioned for it).
 - "Explain this word in my sentence" with AI (candidate Pro feature, later).
-- Tablets, web, desktop.
+- iOS release (Android launches first; the code stays cross-platform so iOS can follow,
+  with its share extension). Tablets, web, desktop.
 
 **Anti-goals** — would make v1 a failure even if it works
 
@@ -57,7 +58,8 @@ looking words up stays free.
   dictionary database is a derivative of CC BY-SA data, so it is published under CC BY-SA
   4.0 (e.g. as a GitHub release asset with a licence file). The app's code stays private.
   Hồ Ngọc Đức's GPL dictionary is not used.
-- **Platforms.** Android and iOS phones, portrait, from the existing Flutter 3.50 template
+- **Platforms.** Android phones first, portrait (owner's decision); iOS follows later from
+  the same code. Built from the existing Flutter 3.50 template
   (Riverpod, GetIt/Injectable, go_router, `material_ui`/`cupertino_ui`, the template's UI,
   colour, text-style, sizing and localisation rules in `CLAUDE.md`).
 - **Flavors and Firebase.** `dev`/`staging`/`production` flavors with ids
@@ -201,7 +203,7 @@ choosing. The owner picks the model and budget (open question §9).
    ├─ tab: [Saved]            └─ 🔊 UK / US
    ├─ tab: [Review] ──> [Session: game cards] ──> [Session summary]
    └─ tab: [Settings] ──> Pro / Vietnamese on-off / default accent / About & licences
-Other app: select text → "Dilibook" (Android) / Share → Dilibook (iOS) ──> [Entry sheet]
+Other app: select text → "Dilibook" (Android) ──> [Entry sheet]
 ```
 
 **Search (home tab).** Opens focused with the keyboard up. Results update as the user
@@ -217,8 +219,8 @@ a star to save that sense. Opening an entry adds it to history.
 **Lookup from other apps.**
 - Android: an activity registered for `ACTION_PROCESS_TEXT` ("Dilibook" in the text
   selection menu) that opens the entry in a sheet over the other app, without leaving it.
-- iOS: a share extension that receives text and opens the app at that entry (deep link
-  `dilibook://lookup?q=…`). An in-place sheet on iOS is left for later.
+- iOS (later, with the iOS release): a share extension that opens the app at the entry
+  through a deep link `dilibook://lookup?q=…`.
 - The selected text is normalised (trim, lower-case, strip punctuation; first word if
   several) and looked up through the forms table; no match falls back to the search screen
   with the text filled in.
@@ -264,7 +266,7 @@ is missing, the button for it is hidden and the other accent plays.
 
 ### 6.4 Subscription
 
-- **RevenueCat** with App Store and Google Play subscriptions. One entitlement, `pro`.
+- **RevenueCat** with Google Play subscriptions (App Store added with the iOS release). One entitlement, `pro`.
   Products: monthly and yearly, yearly with a 7-day free trial. Starting prices to test:
   49–79k VND/month, 299–499k VND/year (set in the stores, not in code).
 - **Free:** all lookup features, saving without limit, history, 20 card reviews a day,
@@ -317,7 +319,7 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 4. App: review (FSRS + three games), daily limit.
 5. App: RevenueCat, paywall, settings, About & licences.
 6. Full pipeline run → release asset → app builds with the full database.
-7. Store listings and release (internal testing first via `distribute-staging.yml`).
+7. Google Play listing and release (internal testing first via `distribute-staging.yml`).
 
 ## 8. Left to the builder
 
@@ -331,6 +333,6 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 ## 9. Open questions for the owner
 
 1. Which model and budget for the AI passes (§5.6), after seeing the 500-word sample?
-2. Launch on Android and iOS together, or Android first? (iOS needs an Apple Developer
-   account and the share extension.)
-3. Final prices and whether to offer a lifetime plan.
+2. Final prices and whether to offer a lifetime plan (needed only before the Play listing).
+
+Decided: Android first (§3).
