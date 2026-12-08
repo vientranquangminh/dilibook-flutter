@@ -78,3 +78,7 @@ def test_clean_gloss():
 def test_keep_sense_drops_form_of():
     sense = SourceSense(source_id="x", gloss="past of go", tags=("form-of",), topics=())
     assert not keep_sense(sense)
+
+
+def test_obsolete_and_alternative_spellings_not_forms(entries):
+    assert entries[("child", "noun")].forms == ["children"]

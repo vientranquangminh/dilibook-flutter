@@ -15,7 +15,13 @@ from .text import clean_gloss
 
 UK_TAGS = frozenset({"Received-Pronunciation", "UK", "British"})
 US_TAGS = frozenset({"General-American", "US", "American"})
-SKIPPED_FORM_TAGS = frozenset({"inflection-template", "table-tags", "class", "romanization"})
+SKIPPED_FORM_TAGS = frozenset(
+    {
+        "inflection-template", "table-tags", "class", "romanization", "canonical", "alternative",
+        "obsolete", "archaic", "dated", "rare", "misspelling", "pronunciation-spelling",
+        "nonstandard", "dialectal",
+    }
+)
 MATCH_THRESHOLD = 0.3
 _WORD = re.compile(r"[a-z]+")
 _STOPWORDS = frozenset(

@@ -28,3 +28,8 @@ def test_non_english_entries_skipped(glosses):
 def test_markup_cleaned(glosses):
     assert glosses["bank|verb"] == ["gửi tiền vào ngân hàng"]
     assert glosses["money|noun"] == ["tiền bạc"]
+
+
+def test_transitive_and_intransitive_verbs_merge_and_proper_nouns_skipped(glosses):
+    assert glosses["run|verb"] == ["chạy", "cho chạy"]
+    assert not any(key.startswith("London|") for key in glosses)
