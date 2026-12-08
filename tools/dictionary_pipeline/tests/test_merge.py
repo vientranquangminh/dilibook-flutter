@@ -108,3 +108,11 @@ def test_sorted_by_rank_then_headword():
     b = RawEntry("a", "noun", [_sense("a", "noun", "x")])
     merged = _merge(_selection(a, b, ranks={"b|noun": 1, "a|noun": 1}))
     assert [e.headword for e in merged] == ["a", "b"]
+
+
+def test_vi_wiktionary_gloss_preferred_when_it_matches_a_sense():
+    senses = [_sense("bank", "noun", "money place", vi=["ngân hàng"]), _sense("bank", "noun", "edge", vi=["bờ"])]
+    meanings, general = assign_vi(senses, ["bờ (sông, hồ)", "ngân hàng, nhà băng", "đê"])
+    assert meanings[senses[0].source_id] == "ngân hàng, nhà băng"
+    assert meanings[senses[1].source_id] == "bờ (sông, hồ)"
+    assert general == "đê"

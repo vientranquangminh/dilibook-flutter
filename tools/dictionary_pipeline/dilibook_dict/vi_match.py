@@ -17,14 +17,33 @@ def _unique(items: list[str]) -> list[str]:
     return out
 
 
+def _matches(gloss: str, translations: list[str]) -> bool:
+    text = gloss.lower()
+    return any(word.lower() in text for word in translations if word)
+
+
 def assign_vi(senses: list[SourceSense], vi_glosses: list[str]) -> tuple[dict[str, str], str | None]:
-    """Returns Vietnamese meanings per source_id and the leftover general meaning."""
+    """Returns Vietnamese meanings per source_id and the leftover general meaning.
+
+    A Vietnamese Wiktionary gloss that contains one of a sense's translation-table words is
+    tied to that sense and preferred over the table; otherwise the table is used.
+    """
+    rest = _unique(vi_glosses)
+    matched: dict[str, list[str]] = {}
+    for gloss in list(rest):
+        for sense in senses:
+            if _matches(gloss, sense.vi_translations):
+                matched.setdefault(sense.source_id, []).append(gloss)
+                rest.remove(gloss)
+                break
     meanings: dict[str, str] = {}
     for sense in senses:
+        if sense.source_id in matched:
+            meanings[sense.source_id] = "; ".join(matched[sense.source_id][:SINGLE_SENSE_GLOSSES])
+            continue
         words = _unique(sense.vi_translations)
         if words:
             meanings[sense.source_id] = ", ".join(words)
-    rest = _unique(vi_glosses)
     if len(senses) == 1 and senses[0].source_id not in meanings and rest:
         meanings[senses[0].source_id] = "; ".join(rest[:SINGLE_SENSE_GLOSSES])
         rest = rest[SINGLE_SENSE_GLOSSES:]
