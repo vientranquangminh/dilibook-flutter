@@ -120,8 +120,16 @@ def test_vi_wiktionary_gloss_preferred_when_it_matches_a_sense():
 
 
 def test_first_sense_takes_first_unused_vi_gloss_by_order():
-    senses = [_sense("good", "noun", "the opposite of evil"), _sense("good", "noun", "merchandise", vi=["hàng hoá"])]
-    meanings, general = assign_vi(senses, ["điều thiện, điều tốt", "lợi ích", "hàng hoá"])
+    senses = [_sense("good", "noun", "the opposite of evil"), _sense("good", "noun", "merchandise")]
+    meanings, general = assign_vi(senses, ["điều thiện, điều tốt", "lợi ích"])
     assert meanings[senses[0].source_id] == "điều thiện, điều tốt"
-    assert meanings[senses[1].source_id] == "hàng hoá"
+    assert senses[1].source_id not in meanings
     assert general == "lợi ích"
+
+
+def test_no_order_guess_when_another_sense_has_table_evidence():
+    senses = [_sense("bank", "noun", "money place"), _sense("bank", "noun", "branch", vi=["ngân hàng"])]
+    meanings, general = assign_vi(senses, ["đê, gờ, ụ (đất, đá)", "nhà ngân hàng"])
+    assert senses[0].source_id not in meanings
+    assert meanings[senses[1].source_id] == "nhà ngân hàng"
+    assert general == "đê, gờ, ụ (đất, đá)"

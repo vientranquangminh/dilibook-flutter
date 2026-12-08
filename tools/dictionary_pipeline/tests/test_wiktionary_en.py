@@ -17,10 +17,11 @@ def entries():
 
 def test_bank_noun_and_verb_are_separate_entries(entries):
     noun, verb = entries[("bank", "noun")], entries[("bank", "verb")]
-    assert [s.gloss for s in noun.senses][:3] == [
+    assert [s.gloss for s in noun.senses] == [
         "An institution where one can place and borrow money and take care of financial affairs",
-        "A branch office of such an institution",
         "The edge of a river, lake, or other watercourse",
+        "A branch office of such an institution",
+        "A building of such an institution",
     ]
     assert [s.gloss for s in verb.senses] == ["To deal with a bank or financial institution"]
 
@@ -63,8 +64,8 @@ def test_proper_nouns_parsed_as_nouns_for_selection_to_judge(entries):
 def test_vi_translations_attached_to_sense(entries):
     senses = entries[("bank", "noun")].senses
     assert senses[0].vi_translations == ["ngân hàng"]
-    assert senses[1].vi_translations == []
-    assert senses[2].vi_translations == ["bờ"]
+    assert senses[1].vi_translations == ["bờ"]
+    assert senses[2].vi_translations == []
 
 
 def test_wiktionary_examples_but_not_quotations(entries):

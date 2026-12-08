@@ -141,13 +141,29 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
     return entry, list(data.get("translations", ()))
 
 
-def _merge(into: RawEntry, other: RawEntry) -> None:
-    known = {s.source_id for s in into.senses}
-    into.senses.extend(s for s in other.senses if s.source_id not in known)
-    into.ipa_uk = into.ipa_uk or other.ipa_uk
-    into.ipa_us = into.ipa_us or other.ipa_us
-    into.forms.extend(f for f in other.forms if f not in into.forms)
-    into.form_of = into.form_of or other.form_of
+def _combine(parts: list[RawEntry]) -> RawEntry:
+    """Merges the lines of one word and pos, interleaving their senses so each etymology
+    keeps its first senses under the sense caps."""
+    first = parts[0]
+    senses: list[SourceSense] = []
+    seen: set[str] = set()
+    for i in range(max(len(p.senses) for p in parts)):
+        for part in parts:
+            if i < len(part.senses) and part.senses[i].source_id not in seen:
+                seen.add(part.senses[i].source_id)
+                senses.append(part.senses[i])
+    forms: list[str] = []
+    for part in parts:
+        forms.extend(f for f in part.forms if f not in forms)
+    return RawEntry(
+        headword=first.headword,
+        pos=first.pos,
+        senses=senses,
+        ipa_uk=next((p.ipa_uk for p in parts if p.ipa_uk), None),
+        ipa_us=next((p.ipa_us for p in parts if p.ipa_us), None),
+        forms=forms,
+        form_of=next((p.form_of for p in parts if p.form_of), None),
+    )
 
 
 def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
@@ -157,7 +173,7 @@ def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
     etymology (noun, verb, noun), so lines are grouped per word and merged per pos.
     """
     word: str | None = None
-    group: dict[str, RawEntry] = {}
+    group: dict[str, list[RawEntry]] = {}
     with open_text(path) as lines:
         for line in lines:
             if not line.strip():
@@ -172,10 +188,7 @@ def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
             entry, translations = _parse(data)
             _attach_translations(entry.senses, translations)
             if entry.headword != word:
-                yield from group.values()
+                yield from (_combine(parts) for parts in group.values())
                 word, group = entry.headword, {}
-            if pos in group:
-                _merge(group[pos], entry)
-            else:
-                group[pos] = entry
-    yield from group.values()
+            group.setdefault(pos, []).append(entry)
+    yield from (_combine(parts) for parts in group.values())
