@@ -19,27 +19,19 @@
   `PRODUCT_BUNDLE_IDENTIFIER` for each build configuration in
   `ios/Runner.xcodeproj/project.pbxproj` (the RunnerTests target keeps
   `<base>.RunnerTests`), the flavors in
-  `flutterfire-config.sh` and `flutterfire-config.ps1`, and the Google Play step's
-  `applicationId` in `azure-pipelines.yml` (`<base>.prod`).
+  `flutterfire-config.sh` and `flutterfire-config.ps1`. The base here is `com.dilibook.app`.
 - Only the Android `namespace`, the default `applicationId` and the Kotlin package of
   `MainActivity` take the base without a suffix.
-- The Firebase projects follow the same suffixes: `<app>-dev`, `<app>-staging` and
-  `<app>-prod` (here `template-dev`, `template-staging`, `template-prod`), never a bare
-  `<app>`. Set them in both `flutterfire-config.sh` and `flutterfire-config.ps1` and keep
-  the two scripts identical.
+- Every flavor uses the one Firebase project `dilibook-flutter` (the owner's choice), with
+  one Firebase app per flavor id. Set it in both `flutterfire-config.sh` and
+  `flutterfire-config.ps1` and keep the two scripts identical.
 
-## CI (azure-pipelines.yml)
+## CI (GitHub Actions)
 
-- Keep the pipeline in step with the other apps' pipelines (Mojimo, Kitsunebi): the same
-  stages, jobs, secure file names and service connection. Add a stage only for what the
-  app has and they don't (e.g. a web deploy).
-- The Azure DevOps names that carry the app name use the placeholder `app` here. When you
-  turn the template into an app, replace it with the app's name in lower case:
-  the build counter `app-build-number`, the environment `app-production` and the keystore
-  secure file `app-release.jks`. Keep `signing.properties`, `env.production`,
-  `firebase-crashlytics-sa.json` and `Google Play service connection` as they are.
-- When the app adds a required key to `.env.sample`, add it to the "Check production env
-  keys" step. A RevenueCat Google key must be checked as a live `goog_` key.
+- `.github/workflows/ci.yml` and `.github/workflows/distribute-staging.yml` mirror the
+  workflows of talkuni-flutter; keep them in step with those. Setup is in `docs/ci-cd.md`.
+- When the app adds a key to `.env.sample`, write it into `.env.dev` in the "Create .env.dev"
+  step of `distribute-staging.yml`, from a secret (keys) or a variable (other values).
 
 ## Flutter version
 
