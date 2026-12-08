@@ -14,7 +14,7 @@ LETTER_NAME = re.compile(r"^the name of the .*\bletter\b", re.IGNORECASE)
 FORM_TAGS = frozenset({"form-of", "alt-of", "no-gloss"})
 NARROW_TOPICS = frozenset(
     {
-        "alchemy", "astrology", "bookbinding", "cricket", "falconry", "fencing", "heraldry",
+        "alchemy", "astrology", "bookbinding", "cricket", "curling", "falconry", "fencing", "heraldry",
         "hurling", "lacrosse", "ninjutsu", "numismatics", "philately", "printing",
         "rugby", "shogi", "snooker", "typography", "weaving",
     }

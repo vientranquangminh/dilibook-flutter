@@ -10,7 +10,8 @@ _SPACES = re.compile(r"\s+")
 _TRAILING = re.compile(r"[\s.;:,]+$")
 _DROPPED = re.compile(
     r"^(alternative (form|spelling|letter-case form) of|obsolete (form|spelling) of|"
-    r"archaic (form|spelling) of|misspelling of|nonstandard (form|spelling) of)\b",
+    r"archaic (form|spelling) of|misspelling of|nonstandard (form|spelling) of|see\s|"
+    r"an? (surname|((male|female|unisex) )?given name|placename|place name)\b)",
     re.IGNORECASE,
 )
 

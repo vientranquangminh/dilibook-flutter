@@ -113,3 +113,17 @@ def test_form_of_line_does_not_hide_a_real_lemma(entries):
     run = entries[("run", "verb")]
     assert run.form_of is None
     assert run.senses
+
+
+def test_line_with_own_senses_is_not_a_form(entries):
+    go = entries[("go", "verb")]
+    assert go.form_of is None
+    assert [s.gloss for s in go.senses] == ["To move through space"]
+    assert go.forms == ["goes"]
+
+
+def test_pointer_and_name_glosses_dropped():
+    for gloss in ("See lights (“lungs”)", "A surname", "A surname from Middle English",
+                  "A female given name, usually pet name for Mary", "A male given name"):
+        assert clean_gloss(gloss) is None, gloss
+    assert clean_gloss("Seeing is believing") == "Seeing is believing"

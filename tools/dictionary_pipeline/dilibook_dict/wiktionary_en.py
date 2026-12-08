@@ -71,7 +71,7 @@ def _forms(word: str, forms: list[dict]) -> list[str]:
     out: list[str] = []
     for item in forms:
         form = item.get("form", "").strip()
-        if not form or form == word or form in out or " " in form:
+        if not form or form == word or form in out or " " in form or not any(c.isalpha() for c in form):
             continue
         tags = set(item.get("tags", ()))
         if tags & SKIPPED_FORM_TAGS or not tags & INFLECTION_TAGS or tags & {"abbreviation", "initialism"}:
@@ -115,12 +115,12 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
     word, pos = data["word"], data["pos"]
     senses: list[SourceSense] = []
     translations: list[dict] = list(data.get("translations", ()))
-    form_of = None
+    target_of = None
     seen: set[str] = set()
     for raw in data.get("senses", ()):
         targets = raw.get("form_of") or raw.get("alt_of") or ()
-        if targets and form_of is None:
-            form_of = targets[0].get("word")
+        if targets and target_of is None:
+            target_of = targets[0].get("word")
         glosses = raw.get("glosses") or ()
         gloss = clean_gloss(glosses[-1]) if glosses else None
         if gloss is None:
@@ -137,6 +137,7 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
         seen.add(sense.source_id)
         senses.append(sense)
         translations.extend({**t, "_orig": sense.source_id} for t in raw.get("translations", ()))
+    form_of = None if senses else target_of
     uk, us = _ipa(data.get("sounds", ()))
     entry = RawEntry(word, pos, senses, uk, us, _forms(word, data.get("forms", ())), form_of)
     return entry, translations
