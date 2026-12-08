@@ -65,7 +65,7 @@ looking words up stays free.
 - **Flavors and Firebase.** `dev`/`staging`/`production` flavors with ids
   `com.dilibook.app.{dev,staging,prod}`, all on Firebase project `dilibook-flutter`.
 - **CI.** The existing GitHub Actions (`ci.yml`, `distribute-staging.yml`) keep passing;
-  the dictionary file is not committed to git (§5.5).
+  the dictionary file is not committed to git (§5.6).
 - **No ongoing server cost for lookup.** All dictionary data is on the device.
 
 ## 4. Approaches considered
@@ -76,11 +76,13 @@ looking words up stays free.
 |---|---|---|
 | A | Open data only (Wiktionary, WordNet, free EN–VI lists) | Free and offline, but uneven quality and rough Vietnamese |
 | B | Licensed commercial API (Oxford, Collins…) | Best quality, but a monthly fee, usually online-only with caching limits, and almost no EN–VI |
-| **C (chosen)** | **Open data as the backbone, enriched once by AI into learner definitions and per-sense Vietnamese, with an AI review pass** | Offline, one-off cost, controllable quality; needs a pipeline and has no human reviewer |
+| **C (chosen)** | **Open data as the backbone, enriched by AI into learner definitions and per-sense Vietnamese, with an AI review pass** | Offline, no extra cost (owner's existing AI subscriptions), controllable quality; needs a pipeline, has no human reviewer and is limited by subscription usage |
 
 Chosen by the owner: C, because it is the only one that is fast, offline and gives a good
 Vietnamese meaning per sense. The owner has no human reviewer, so a second AI pass reviews
-the first and unsure senses are flagged "unreviewed" (§5.3).
+the first and unsure senses are flagged "unreviewed" (§5.4). The owner does not want to pay
+for API usage up front, so the AI work runs on the owner's Claude Code (Claude Pro) and
+Codex CLI (ChatGPT Plus) subscriptions over chunk files (§5.3), most frequent words first.
 
 ### 4.2 What is paid
 
@@ -128,35 +130,79 @@ Each source's exact version, download date and licence are recorded in the datab
    verbs that Wiktionary lists under these words are kept.
 3. **Merge** per headword: Wiktionary senses, IPA, forms, examples and translation tables;
    WordNet relations; CEFR level; frequency rank; Tatoeba sentences that contain the word.
-4. **Enrich with AI** (one request per headword, batched): given the merged data, return
-   for each kept sense a learner definition in plain English (Cambridge-learner style,
-   written fresh, never copied), a short guideword (e.g. "money", "river"), a CEFR level
-   when the lists have none, the Vietnamese meaning for that sense, and up to two examples
-   with Vietnamese translations (reuse Wiktionary/Tatoeba examples where they fit, write new
-   ones otherwise). Rare, archaic and highly technical senses are dropped; at most ~6 senses
-   per part of speech. Output is structured JSON against a fixed schema.
-5. **Review with AI** (second request per headword, batched): a separate prompt checks each
-   sense's definition and Vietnamese meaning against the source data and returns
-   `ok` or `doubtful` with a one-line reason. `doubtful` senses get `reviewed = 0`.
-6. **Build** the SQLite database (§5.4) with an FTS5 search index and the forms table.
-7. **Report**: counts, share of `doubtful` senses, a random sample of 100 entries as an HTML
-   page for spot checks.
+4. **Prepare chunks**: write the merged data, most frequent words first, into chunk files
+   of ~50 headwords each (§5.3).
+5. **Enrich with AI** (agent run per chunk, §5.3): for each kept sense, a learner definition
+   in plain English (Cambridge-learner style, written fresh, never copied), a short
+   guideword (e.g. "money", "river"), a CEFR level when the lists have none, the Vietnamese
+   meaning for that sense, and up to two examples with Vietnamese translations (reuse
+   Wiktionary/Tatoeba examples where they fit, write new ones otherwise). Rare, archaic and
+   highly technical senses are dropped; at most ~6 senses per part of speech. Output is
+   JSON against a fixed schema.
+6. **Review with AI** (a second agent run per enriched chunk): checks each sense's
+   definition and Vietnamese meaning against the source data and returns `ok` or
+   `doubtful` with a one-line reason. `doubtful` senses get `reviewed = 0`.
+7. **Validate and build**: check every output file against the schema (bad or missing
+   files are sent back to step 5), then build the SQLite database (§5.5) with an FTS5
+   search index and the forms table. Headwords without a validated AI output are built at
+   the basic tier (§5.4).
+8. **Report**: counts per tier, share of `doubtful` senses, a random sample of 100 entries as
+   an HTML page for spot checks.
 
 The pipeline can run on a **sample of ~500 headwords** first (common, polysemous and
 tricky words) so quality and prompts can be judged before the full run, and so the app can
 be developed against the sample.
 
-### 5.3 The "unreviewed" label
+### 5.3 Running the AI steps on subscriptions
 
-A sense whose review came back `doubtful` shows a small, quiet "chưa duyệt" label next to its
-Vietnamese meaning, so the learner leans on the English definition there. It is not hidden.
+No API calls and no API key: the AI steps run as agent sessions on the owner's own
+subscriptions, which read and write files.
 
-### 5.4 Database schema (dictionary, read-only)
+```
+tools/dictionary_pipeline/work/
+  INSTRUCTIONS-enrich.md   fixed instructions + output schema + 3 worked examples
+  INSTRUCTIONS-review.md   fixed review instructions + schema
+  chunks/0001.json …       ~50 merged headwords each, most frequent first
+  enriched/0001.json …     step 5 output
+  reviewed/0001.json …     step 6 output
+  claims/0001.enrich.codex  marker: who is working on which chunk
+```
+
+- **Tools.** Claude Code (Claude Pro) and Codex CLI (ChatGPT Plus) both run the same
+  instruction files. A runner script (`run_chunks.sh --tool claude|codex --step
+  enrich|review`) loops over chunks headlessly (`claude -p`, `codex exec`), claims each
+  chunk with a marker file so the two tools never take the same one, skips finished chunks
+  and stops cleanly when the subscription's usage limit is reached; running it again
+  continues where it stopped. A chunk can also be done by hand in an interactive session.
+- **Cross-model review (builder's call).** A chunk enriched by one tool is reviewed by the
+  other (Claude writes → Codex reviews, or the reverse), so one model's blind spots are
+  caught by the other. The tool and model used for each step are recorded per chunk.
+- **Throughput.** About 6k tokens per headword for both steps. Subscription limits (per
+  5 hours and per week) make the full ~30,000 words a matter of weeks to months, which is
+  why chunks go most frequent first and the app ships with what is done (§5.4).
+- **The 500-word sample** runs first through both tools, so the owner can compare the two
+  models' output and fix the instructions before the long run.
+
+### 5.4 Tiers and the "unreviewed" label
+
+- **Full tier**: headwords that went through steps 5–6. Learner definitions, per-sense
+  Vietnamese, translated examples, review status per sense.
+- **Basic tier**: every other selected headword, built straight from the open data:
+  Wiktionary definitions (trimmed to the first ~4 senses per part of speech), Vietnamese from
+  Wiktionary's translation tables where present, Tatoeba examples where present. All basic
+  senses have `reviewed = 0`.
+- The target for launch is the **5,000–10,000 most frequent words at the full tier**; more
+  words move from basic to full with each data release.
+- A sense with `reviewed = 0` shows a small, quiet "chưa duyệt" label next to its Vietnamese
+  meaning, so the learner leans on the English definition there. It is not hidden. A basic
+  sense with no Vietnamese shows the English definition only.
+
+### 5.5 Database schema (dictionary, read-only)
 
 ```
 meta(key TEXT PRIMARY KEY, value TEXT)            -- data_version, built_at, sources+licences
 entries(id INTEGER PK, headword TEXT, pos TEXT, ipa_uk TEXT, ipa_us TEXT,
-        cefr TEXT, freq_rank INTEGER)
+        cefr TEXT, freq_rank INTEGER, tier TEXT)     -- full | basic
 senses(id INTEGER PK, entry_id INTEGER, ord INTEGER, guideword TEXT,
        definition_en TEXT, meaning_vi TEXT, cefr TEXT, reviewed INTEGER)
 examples(id INTEGER PK, sense_id INTEGER, ord INTEGER, text_en TEXT, text_vi TEXT,
@@ -169,7 +215,7 @@ search(headword, meaning_vi)                       -- FTS5, prefix + Vietnamese 
 Sense ids are stable across rebuilds (derived from headword + pos + guideword) so saved
 senses survive a data update.
 
-### 5.5 Delivery
+### 5.6 Delivery
 
 The database is published as a **GitHub release asset** (`dictionary-v<version>.sqlite.gz`,
 CC BY-SA 4.0 licence file alongside). A small manifest in the repo
@@ -178,20 +224,13 @@ script (`scripts/fetch-dictionary.sh`) downloads and verifies it into `assets/di
 (git-ignored); CI and developers run it before building. On first launch the app copies the
 asset to its documents folder and opens it read-only.
 
-### 5.6 AI cost (one-off, estimate)
+### 5.7 Cost
 
-~30,000 headwords, enrichment ~2k input / ~1.2k output tokens each, review ~3k / ~0.3k,
-through the Batch API (50% off), with prompt caching on the fixed instructions:
-
-| Model for both passes | Estimated total |
-|---|---|
-| Claude Opus 5.5 | ~US$900 |
-| Claude Sonnet 5.5 | ~US$450 |
-| Claude Haiku 5.5 | ~US$25 |
-
-The pipeline calls the Claude API with the owner's Anthropic account (run locally; the key
-never goes into the app or the repo). The 500-word sample costs a few dollars on any model and is used to compare quality before
-choosing. The owner picks the model and budget (open question §9).
+No extra money: the AI steps use the owner's existing Claude Pro and ChatGPT Plus
+subscriptions (§5.3). The cost is time, bounded by their usage limits. If the owner later
+wants the whole list done faster, the same instruction files can be sent through the Claude
+Batch API (one-off, roughly US$25–900 for all ~30,000 words depending on the model); that
+is a later choice, not part of v1.
 
 ## 6. Part 2 — the app (v1)
 
@@ -313,17 +352,20 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 
 ## 7. Order of work
 
-1. Pipeline on the 500-word sample → owner looks at the report → choose the model.
+1. Pipeline on the 500-word sample, run through both Claude Code and Codex → owner looks
+   at the report → fix the instructions.
 2. App: dictionary repository + search + entry against the sample database.
 3. App: history, saved senses, lookup from other apps.
 4. App: review (FSRS + three games), daily limit.
 5. App: RevenueCat, paywall, settings, About & licences.
-6. Full pipeline run → release asset → app builds with the full database.
+6. Long AI run, most frequent words first, until launch (target: 5,000–10,000 full-tier
+   words) → release asset → app builds with that database. The run keeps going after launch
+   and each data release ships with an app update.
 7. Google Play listing and release (internal testing first via `distribute-staging.yml`).
 
 ## 8. Left to the builder
 
-- Prompt wording, JSON schemas and batching details of the AI passes (within §5.2–5.3).
+- Instruction wording, JSON schemas, chunk size and runner details of the AI steps (within §5.2–5.4).
 - Fuzzy-search technique (e.g. trigram table or edit distance over a candidate set) as long
   as results appear within ~100 ms on a mid-range phone.
 - Exact layouts, as long as they follow the template's widget, colour, text and sizing
@@ -332,7 +374,7 @@ Firebase Crashlytics, and Firebase Analytics events for the funnel only: `lookup
 
 ## 9. Open questions for the owner
 
-1. Which model and budget for the AI passes (§5.6), after seeing the 500-word sample?
+1. After the 500-word sample: which tool writes and which reviews (§5.3)?
 2. Final prices and whether to offer a lifetime plan (needed only before the Play listing).
 
 Decided: Android first (§3).
