@@ -115,9 +115,18 @@ def test_form_of_line_does_not_hide_a_real_lemma(entries):
     assert run.senses
 
 
-def test_line_with_own_senses_is_not_a_form(entries):
+def test_mixed_line_keeps_its_form_target():
+    from dilibook_dict.wiktionary_en import _parse
+    data = {"word": "is", "pos": "verb", "senses": [
+        {"glosses": ["third-person singular of be"], "tags": ["form-of"], "form_of": [{"word": "be"}]},
+        {"glosses": ["Used in phrases with existential there."]}]}
+    entry, _ = _parse(data)
+    assert entry.form_of == "be"
+    assert [s.gloss for s in entry.senses] == ["Used in phrases with existential there"]
+
+
+def test_line_with_own_senses_keeps_them(entries):
     go = entries[("go", "verb")]
-    assert go.form_of is None
     assert [s.gloss for s in go.senses] == ["To move through space"]
     assert go.forms == ["goes"]
 

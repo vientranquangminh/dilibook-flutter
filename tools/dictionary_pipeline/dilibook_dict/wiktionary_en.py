@@ -137,7 +137,7 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
         seen.add(sense.source_id)
         senses.append(sense)
         translations.extend({**t, "_orig": sense.source_id} for t in raw.get("translations", ()))
-    form_of = None if senses else target_of
+    form_of = target_of
     uk, us = _ipa(data.get("sounds", ()))
     entry = RawEntry(word, pos, senses, uk, us, _forms(word, data.get("forms", ())), form_of)
     return entry, translations

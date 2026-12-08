@@ -28,7 +28,8 @@ def merge_basic(
     entries: list[Entry] = []
     for raw in selection.entries:
         key = entry_key(raw.headword, raw.pos)
-        kept = raw.senses[:BASIC_MAX_SENSES]
+        proper = raw.headword != raw.headword.lower() and raw.headword != "I"
+        kept = raw.senses[: 1 if proper else BASIC_MAX_SENSES]
         meanings, general = assign_vi(kept, vi.get(key, []))
         word_pairs = list(pairs.get(raw.headword, []))
         place_pair = len(kept) == 1 and pos_count[raw.headword] == 1

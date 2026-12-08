@@ -139,3 +139,15 @@ def test_phrases_do_not_count_toward_limit():
     singles = {e.headword for e in selection.entries if " " not in e.headword}
     assert len(singles) == 2
     assert "look after|verb" in _keys(selection)
+
+
+def test_listed_inflection_with_own_senses_is_a_form():
+    be = _entry("be", "verb", forms=["is", "was"])
+    is_ = RawEntry("is", "verb", [SourceSense(source_id("is", "verb", "existential"), "existential", (), ())],
+                   form_of="be")
+    go = _entry("go", "verb", forms=["goes"])
+    go.form_of = "go to the"
+    selection = select_headwords([be, is_, go], {})
+    assert "is|verb" not in _keys(selection)
+    assert selection.forms["is"] == "be"
+    assert "go|verb" in _keys(selection)

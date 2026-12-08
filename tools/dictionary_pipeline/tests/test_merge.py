@@ -133,3 +133,9 @@ def test_no_order_guess_when_another_sense_has_table_evidence():
     assert senses[0].source_id not in meanings
     assert meanings[senses[1].source_id] == "nhà ngân hàng"
     assert general == "đê, gờ, ụ (đất, đá)"
+
+
+def test_capitalised_headword_keeps_only_first_sense():
+    entry = RawEntry("May", "noun", [_sense("May", "noun", "the fifth month"), _sense("May", "noun", "Theresa May")])
+    [merged] = _merge(_selection(entry))
+    assert [s.definition_en for s in merged.senses] == ["the fifth month"]

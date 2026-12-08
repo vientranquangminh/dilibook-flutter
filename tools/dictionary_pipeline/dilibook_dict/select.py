@@ -25,10 +25,10 @@ class Selection:
 
 
 def is_headword_candidate(entry: RawEntry, capitalised: frozenset[str] = frozenset()) -> bool:
-    """Returns whether an entry may become a headword: a lemma with senses that is lower-case,
-    "I", or a capitalised word from the CEFR lists (months, days, DVD)."""
+    """Returns whether an entry may become a headword: it has senses and is lower-case, "I", or
+    a capitalised word from the CEFR lists (months, days, DVD)."""
     word = entry.headword
-    if entry.form_of or not entry.senses:
+    if not entry.senses:
         return False
     return word == "I" or word == word.lower() or word in capitalised
 
@@ -62,19 +62,38 @@ def select_headwords(
 ) -> Selection:
     """Picks the top `limit` headwords by frequency plus (by default) every CEFR word, in two passes."""
     stream = _stream(entries)
-    lemma_forms: dict[str, list[str]] = {}
     form_links: dict[str, str] = {}
     cefr_words = {key.split("|", 1)[0] for key in cefr}
-    phrase_pos: dict[str, set[str]] = {}
     capitalised = frozenset(w for w in cefr_words if w != w.lower())
+    candidates: dict[str, list[tuple[str, str | None, list[str]]]] = {}
     for entry in stream():
-        if entry.form_of and entry.headword != entry.form_of:
+        if entry.form_of and not entry.senses and entry.headword != entry.form_of:
             form_links.setdefault(entry.headword, entry.form_of)
         if is_headword_candidate(entry, capitalised):
-            if " " in entry.headword:
-                phrase_pos.setdefault(entry.headword, set()).add(entry.pos)
-            bucket = lemma_forms.setdefault(entry.headword, [])
-            bucket.extend(f for f in entry.forms if f not in bucket)
+            candidates.setdefault(entry.headword, []).append((entry.pos, entry.form_of, list(entry.forms)))
+
+    listed: dict[str, set[str]] = {}
+    for word, items in candidates.items():
+        for _, target, forms in items:
+            if target is None:
+                listed.setdefault(word, set()).update(forms)
+    form_keys: set[tuple[str, str]] = set()
+    for word, items in candidates.items():
+        for pos, target, _ in items:
+            if target and target != word and word in listed.get(target, ()):
+                form_keys.add((word, pos))
+                form_links.setdefault(word, target)
+
+    lemma_forms: dict[str, list[str]] = {}
+    phrase_pos: dict[str, set[str]] = {}
+    for word, items in candidates.items():
+        for pos, _, forms in items:
+            if (word, pos) in form_keys:
+                continue
+            bucket = lemma_forms.setdefault(word, [])
+            bucket.extend(f for f in forms if f not in bucket)
+            if " " in word:
+                phrase_pos.setdefault(word, set()).add(pos)
 
     confirmed: dict[str, list[str]] = {}
     for form, lemma in form_links.items():
@@ -105,7 +124,11 @@ def select_headwords(
 
     selection = Selection()
     for entry in stream():
-        if entry.headword in chosen and is_headword_candidate(entry, capitalised):
+        if (
+            entry.headword in chosen
+            and is_headword_candidate(entry, capitalised)
+            and (entry.headword, entry.pos) not in form_keys
+        ):
             selection.entries.append(entry)
             selection.ranks[entry_key(entry.headword, entry.pos)] = ranked[entry.headword]
     selection.entries.sort(key=lambda e: (selection.ranks[entry_key(e.headword, e.pos)], e.headword, e.pos))
