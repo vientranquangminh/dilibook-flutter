@@ -15,9 +15,6 @@ dev = ["pytest>=8"]
 [tool.setuptools.packages.find]
 include = ["dilibook_dict*"]
 
-[tool.setuptools.package-data]
-dilibook_dict = ["schemas/*.json", "instructions/*.md"]
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
