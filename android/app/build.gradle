@@ -12,7 +12,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.example.template"
+    namespace = "com.dilibook.app"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
@@ -26,12 +26,18 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.template"
+        applicationId = "com.dilibook.app"
         minSdk = 28
         targetSdk = 36
         multiDexEnabled true
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+    }
+
+    packaging {
+        jniLibs {
+            excludes += ['lib/armeabi-v7a/**', 'lib/armeabi/**', 'lib/x86/**']
+        }
     }
 
     sourceSets {
@@ -59,7 +65,7 @@ android {
 
     buildTypes {
         release {
-            signingConfig signingConfigs.release
+            signingConfig keystorePropertiesFile.exists() ? signingConfigs.release : signingConfigs.debug
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile(
@@ -77,15 +83,15 @@ android {
     productFlavors {
         dev {
             dimension "default"
-            applicationId "com.example.template.dev"
+            applicationId "com.dilibook.app.dev"
         }
         staging {
             dimension "default"
-            applicationId "com.example.template.staging"
+            applicationId "com.dilibook.app.staging"
         }
         production {
             dimension "default"
-            applicationId "com.example.template.prod"
+            applicationId "com.dilibook.app.prod"
         }
     }
 }
