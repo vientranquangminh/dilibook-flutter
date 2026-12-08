@@ -61,3 +61,11 @@ app.*.map.json
 .env
 .env.dev
 .env.staging
+# Dictionary pipeline
+tools/dictionary_pipeline/cache/
+tools/dictionary_pipeline/out/
+tools/dictionary_pipeline/work/claims/
+assets/dictionary/*.sqlite*
+*.egg-info/
+__pycache__/
+.pytest_cache/

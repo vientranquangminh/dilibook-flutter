@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE LexicalResource SYSTEM "http://globalwordnet.github.io/schemas/WN-LMF-1.3.dtd">
+<LexicalResource xmlns:dc="https://globalwordnet.github.io/schemas/dc/">
+  <Lexicon id="oewn" label="Open English WordNet" language="en" email="x@example.org" license="https://creativecommons.org/licenses/by/4.0/" version="2025">
+    <LexicalEntry id="oewn-big-a">
+      <Lemma writtenForm="big" partOfSpeech="a"/>
+      <Sense id="oewn-big__3.00.00.00" synset="oewn-01382086-a">
+        <SenseRelation relType="antonym" target="oewn-small__3.00.00.00"/>
+      </Sense>
+    </LexicalEntry>
+    <LexicalEntry id="oewn-large-a">
+      <Lemma writtenForm="large" partOfSpeech="a"/>
+      <Sense id="oewn-large__3.00.00.00" synset="oewn-01382086-a"/>
+    </LexicalEntry>
+    <LexicalEntry id="oewn-small-a">
+      <Lemma writtenForm="small" partOfSpeech="a"/>
+      <Sense id="oewn-small__3.00.00.00" synset="oewn-01391351-a">
+        <SenseRelation relType="antonym" target="oewn-big__3.00.00.00"/>
+      </Sense>
+    </LexicalEntry>
+    <LexicalEntry id="oewn-little-s">
+      <Lemma writtenForm="little" partOfSpeech="s"/>
+      <Sense id="oewn-little__5.00.00.small.00" synset="oewn-01391351-a"/>
+    </LexicalEntry>
+    <LexicalEntry id="oewn-big-n">
+      <Lemma writtenForm="Big" partOfSpeech="n"/>
+      <Sense id="oewn-Big__1.18.00" synset="oewn-99999999-n"/>
+    </LexicalEntry>
+    <Synset id="oewn-01382086-a" ili="i8" members="oewn-big-a oewn-large-a" partOfSpeech="a">
+      <Definition>above average in size or number or quantity</Definition>
+    </Synset>
+    <Synset id="oewn-01391351-a" ili="i9" members="oewn-small-a oewn-little-s" partOfSpeech="a">
+      <Definition>limited or below average in number or quantity</Definition>
+    </Synset>
+  </Lexicon>
+</LexicalResource>

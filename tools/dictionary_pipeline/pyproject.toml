@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dilibook-dict"
+version = "0.1.0"
+description = "Builds the Dilibook dictionary database from open sources."
+requires-python = ">=3.11"
+dependencies = ["wordfreq>=3.1", "jsonschema>=4.20"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["dilibook_dict*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
