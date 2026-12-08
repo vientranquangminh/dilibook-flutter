@@ -52,8 +52,12 @@ def test_archaic_sense_dropped(entries):
 
 
 def test_other_language_skipped(entries):
-    assert all(pos != "name" for _, pos in entries)
     assert len([k for k in entries if k[0] == "bank"]) == 2
+
+
+def test_proper_nouns_parsed_as_nouns_for_selection_to_judge(entries):
+    assert ("May", "noun") in entries
+    assert all(pos != "name" for _, pos in entries)
 
 
 def test_vi_translations_attached_to_sense(entries):
@@ -82,3 +86,17 @@ def test_keep_sense_drops_form_of():
 
 def test_obsolete_and_alternative_spellings_not_forms(entries):
     assert entries[("child", "noun")].forms == ["children"]
+
+
+def test_interleaved_etymologies_merge_per_pos():
+    keys = [(e.headword, e.pos) for e in iter_raw_entries(SAMPLE)]
+    assert len(keys) == len(set(keys))
+
+
+def test_article_kept_as_determiner(entries):
+    assert ("the", "det") in entries
+
+
+def test_prep_phrase_and_postposition_kept(entries):
+    assert ("at least", "phrase") in entries
+    assert ("ago", "adv") in entries

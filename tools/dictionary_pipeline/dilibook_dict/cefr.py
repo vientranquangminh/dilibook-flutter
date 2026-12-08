@@ -35,7 +35,7 @@ def _read(path: Path, out: dict[str, str]) -> None:
                 continue
             for variant in (row.get("headword") or "").split("/"):
                 word = variant.strip()
-                if not word or (word != word.lower() and word != "I"):
+                if not word:
                     continue
                 out.setdefault(entry_key(word, pos), level)
 

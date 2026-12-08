@@ -23,6 +23,7 @@ SKIPPED_FORM_TAGS = frozenset(
     }
 )
 MATCH_THRESHOLD = 0.3
+POS_ALIASES = {"article": "det", "prep_phrase": "phrase", "postp": "adv", "name": "noun"}
 _WORD = re.compile(r"[a-z]+")
 _STOPWORDS = frozenset(
     "a an the of or and to in on at for by with from as is be that which who one some any "
@@ -146,22 +147,31 @@ def _merge(into: RawEntry, other: RawEntry) -> None:
 
 
 def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
-    """Yields English entries of kept parts of speech, merging adjacent lines of one word and pos."""
-    current: RawEntry | None = None
+    """Yields English entries of kept parts of speech, merging the lines of one word per pos.
+
+    Kaikki writes all lines of one word together, but its parts of speech interleave by
+    etymology (noun, verb, noun), so lines are grouped per word and merged per pos.
+    """
+    word: str | None = None
+    group: dict[str, RawEntry] = {}
     with open_text(path) as lines:
         for line in lines:
             if not line.strip():
                 continue
             data = json.loads(line)
-            if data.get("lang_code") != "en" or data.get("pos") not in KEPT_POS:
+            if data.get("lang_code") != "en":
                 continue
+            pos = POS_ALIASES.get(data.get("pos"), data.get("pos"))
+            if pos not in KEPT_POS:
+                continue
+            data["pos"] = pos
             entry, translations = _parse(data)
             _attach_translations(entry.senses, translations)
-            if current and (current.headword, current.pos) == (entry.headword, entry.pos):
-                _merge(current, entry)
-                continue
-            if current:
-                yield current
-            current = entry
-    if current:
-        yield current
+            if entry.headword != word:
+                yield from group.values()
+                word, group = entry.headword, {}
+            if pos in group:
+                _merge(group[pos], entry)
+            else:
+                group[pos] = entry
+    yield from group.values()

@@ -22,12 +22,13 @@ class Selection:
     ranks: dict[str, int] = field(default_factory=dict)
 
 
-def is_headword_candidate(entry: RawEntry) -> bool:
-    """Returns whether an entry may become a headword: a lower-case lemma (or "I") with senses."""
+def is_headword_candidate(entry: RawEntry, capitalised: frozenset[str] = frozenset()) -> bool:
+    """Returns whether an entry may become a headword: a lemma with senses that is lower-case,
+    "I", or a capitalised word from the CEFR lists (months, days, DVD)."""
     word = entry.headword
     if entry.form_of or not entry.senses:
         return False
-    return word == "I" or word == word.lower()
+    return word == "I" or word == word.lower() or word in capitalised
 
 
 def _word_rank(word: str, forms: Iterable[str]) -> int | None:
@@ -59,10 +60,11 @@ def select_headwords(
     lemma_forms: dict[str, list[str]] = {}
     form_links: dict[str, str] = {}
     cefr_words = {key.split("|", 1)[0] for key in cefr}
+    capitalised = frozenset(w for w in cefr_words if w != w.lower())
     for entry in stream():
         if entry.form_of and entry.headword != entry.form_of:
             form_links.setdefault(entry.headword, entry.form_of)
-        if is_headword_candidate(entry):
+        if is_headword_candidate(entry, capitalised):
             bucket = lemma_forms.setdefault(entry.headword, [])
             bucket.extend(f for f in entry.forms if f not in bucket)
 
@@ -84,7 +86,7 @@ def select_headwords(
 
     selection = Selection()
     for entry in stream():
-        if entry.headword in chosen and is_headword_candidate(entry):
+        if entry.headword in chosen and is_headword_candidate(entry, capitalised):
             selection.entries.append(entry)
             selection.ranks[entry_key(entry.headword, entry.pos)] = ranked[entry.headword]
     selection.entries.sort(key=lambda e: (selection.ranks[entry_key(e.headword, e.pos)], e.headword, e.pos))

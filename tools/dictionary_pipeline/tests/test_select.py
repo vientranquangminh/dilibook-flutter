@@ -51,6 +51,16 @@ def test_proper_nouns_excluded_but_i_kept():
     assert not any(k.startswith(("May|", "Polish|")) for k in keys)
 
 
+def test_capitalised_words_kept_when_in_cefr_lists():
+    cefr = load_cefr(FIXTURES / "cefrj_sample.csv", FIXTURES / "octanove_sample.csv")
+    assert cefr["May|noun"] == "A1"
+    assert cefr["Internet|noun"] == cefr["internet|noun"] == "A1"
+    keys = _keys(_select(cefr=cefr))
+    assert "May|noun" in keys
+    assert "may|verb" in keys
+    assert not any(k.startswith("Polish|") for k in keys)
+
+
 def test_limit_counts_headwords_not_entries():
     full = _select()
     order = sorted({e.headword for e in full.entries}, key=lambda w: full.ranks[f"{w}|" + next(
