@@ -1,0 +1,85 @@
+from pathlib import Path
+
+from dilibook_dict.cefr import load_cefr
+from dilibook_dict.frequency import rank_of
+from dilibook_dict.ids import source_id
+from dilibook_dict.models import RawEntry, SourceSense
+from dilibook_dict.select import select_headwords
+from dilibook_dict.wiktionary_en import iter_raw_entries
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def _entry(word, pos="noun", form_of=None, forms=()):
+    senses = [] if form_of else [SourceSense(source_id(word, pos, "g"), "g", (), ())]
+    return RawEntry(word, pos, senses, forms=list(forms), form_of=form_of)
+
+
+def _extra():
+    return [
+        _entry("go", "verb", forms=["goes", "went", "gone"]),
+        _entry("I", "pron"),
+        _entry("Polish", "adj"),
+        _entry("polish", "verb"),
+        _entry("quixotic", "adj"),
+        _entry("look after", "verb"),
+        _entry("quixotic gallimaufry", "phrase"),
+    ]
+
+
+def _select(limit=30_000, cefr=None):
+    entries = list(iter_raw_entries(FIXTURES / "en_sample.jsonl")) + _extra()
+    return select_headwords(lambda: iter(entries), cefr or {}, limit=limit)
+
+
+def _keys(selection):
+    return {f"{e.headword}|{e.pos}" for e in selection.entries}
+
+
+def test_form_entries_never_selected():
+    selection = _select()
+    assert not any(e.headword in {"went", "children"} for e in selection.entries)
+    assert selection.forms["went"] == "go"
+    assert selection.forms["children"] == "child"
+
+
+def test_proper_nouns_excluded_but_i_kept():
+    keys = _keys(_select())
+    assert "may|verb" in keys
+    assert "I|pron" in keys
+    assert "polish|verb" in keys
+    assert not any(k.startswith(("May|", "Polish|")) for k in keys)
+
+
+def test_limit_counts_headwords_not_entries():
+    full = _select()
+    order = sorted({e.headword for e in full.entries}, key=lambda w: full.ranks[f"{w}|" + next(
+        e.pos for e in full.entries if e.headword == w)])
+    limit = order.index("bank") + 1
+    selection = _select(limit=limit)
+    assert len({e.headword for e in selection.entries}) == limit
+    assert {"bank|noun", "bank|verb"} <= _keys(selection)
+
+
+def test_cefr_words_added_beyond_limit():
+    cefr = load_cefr(FIXTURES / "cefrj_sample.csv", FIXTURES / "octanove_sample.csv")
+    assert cefr["quixotic|adj"] == "C2"
+    assert cefr["bank|noun"] == "A1"
+    assert cefr["am|adv"] == "A1"
+    assert cefr["can|verb"] == "A1"
+    keys = _keys(_select(limit=3, cefr=cefr))
+    assert "quixotic|adj" in keys
+    assert "child|noun" in keys
+
+
+def test_multiword_kept_when_frequent():
+    keys = _keys(_select())
+    assert "look after|verb" in keys
+    assert "quixotic gallimaufry|phrase" not in keys
+
+
+def test_rank_is_best_of_lemma_and_forms():
+    selection = _select()
+    assert selection.ranks["child|noun"] == min(rank_of("child"), rank_of("children"))
+    assert selection.ranks["child|noun"] == rank_of("children")
+    assert selection.ranks["bank|noun"] == selection.ranks["bank|verb"]
