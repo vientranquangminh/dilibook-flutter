@@ -54,7 +54,7 @@ def _insert_examples(con: sqlite3.Connection, entry_id: int, sense_id: int | Non
 
 def build_database(
     entries: list[Entry],
-    forms: dict[str, str],
+    forms: dict[str, list[str]],
     sources: dict[str, SourceRecord],
     out_path: Path,
     data_version: str,
@@ -97,7 +97,8 @@ def build_database(
                         (e.id, e.headword, _search_text(e)))
         con.executemany(
             "INSERT INTO forms VALUES (?, ?)",
-            [(form, entry_id) for form, lemma in sorted(forms.items()) for entry_id in ids_by_headword.get(lemma, ())],
+            [(form, entry_id) for form, lemmas in sorted(forms.items())
+             for lemma in lemmas for entry_id in ids_by_headword.get(lemma, ())],
         )
         con.executescript(INDEXES)
         con.commit()

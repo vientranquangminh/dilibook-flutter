@@ -40,7 +40,8 @@ class RawEntry:
     ipa_uk: str | None = None
     ipa_us: str | None = None
     forms: list[str] = field(default_factory=list)
-    form_of: str | None = None
+    form_targets: list[str] = field(default_factory=list)
+    satellites: set[str] = field(default_factory=set)
 
 
 @dataclass

@@ -28,6 +28,6 @@ def keep_sense(sense: SourceSense) -> bool:
         return False
     if LETTER_NAME.match(sense.gloss):
         return False
-    if sense.topics and all(topic in NARROW_TOPICS for topic in sense.topics):
+    if any(topic in NARROW_TOPICS for topic in sense.topics):
         return False
     return True

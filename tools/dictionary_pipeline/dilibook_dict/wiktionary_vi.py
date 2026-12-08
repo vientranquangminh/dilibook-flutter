@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .filters import KEPT_POS
@@ -25,6 +26,25 @@ VI_POS = {
     "Số từ": "num",
     "Cụm từ": "phrase",
 }
+
+
+_POINTER = re.compile(
+    r"^(động từ\s+)?(chia ở\s+)?(thì\s+)?(số nhiều|quá khứ|phân từ|so sánh hơn|so sánh nhất|ngôi thứ|dạng|"
+    r"hiện tại phân từ|cách viết|biến thể)\b.*\bcủa\s+(động từ\s+)?[A-Za-z][\w'-]*(\s*\(“[^”]*”\))?$",
+    re.IGNORECASE,
+)
+_ORPHAN_CLOSE = re.compile(r"^[^()]*\)\s*")
+
+
+def clean_vi_gloss(text: str) -> str | None:
+    """Cleans a Vietnamese gloss; returns None for pointers such as "số nhiều của boy"."""
+    gloss = clean_gloss(text)
+    if gloss is None:
+        return None
+    gloss = _ORPHAN_CLOSE.sub("", gloss).strip()
+    if not gloss or _POINTER.match(gloss):
+        return None
+    return _lower_first(gloss)
 
 
 def _pos(data: dict) -> str | None:
@@ -53,10 +73,9 @@ def load_vi_glosses(path: Path) -> dict[str, list[str]]:
             bucket = out.setdefault(entry_key(data["word"], pos), [])
             for sense in data.get("senses", ()):
                 glosses = sense.get("glosses") or ()
-                gloss = clean_gloss(glosses[-1]) if glosses else None
+                gloss = clean_vi_gloss(glosses[-1]) if glosses else None
                 if gloss is None:
                     continue
-                gloss = _lower_first(gloss)
                 if gloss not in bucket:
                     bucket.append(gloss)
     return {key: value for key, value in out.items() if value}

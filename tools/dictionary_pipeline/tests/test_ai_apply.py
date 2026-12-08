@@ -124,3 +124,14 @@ def test_validate_file_accepts_valid(setup):
     _, work = setup
     _write(work, "enriched", [{"key": "bank|noun", "senses": [_sense(sid("money place"))]}])
     assert validate_file(work / "enriched" / "0001.json", "enriched") == []
+
+
+def test_validate_against_chunk_catches_unknown_keys_and_source_ids(setup):
+    _, work = setup
+    _write(work, "enriched", [{"key": "bank|noun", "senses": [_sense(sid("money place")), _sense("fedcba9876543210")]},
+                              {"key": "set|noun", "senses": [_sense(sid("money place"))]},
+                              {"key": "run|verb", "senses": [_sense(sid("move fast", "run", "verb"))]}])
+    path = work / "enriched" / "0001.json"
+    assert validate_file(path, "enriched") == []
+    errors = validate_file(path, "enriched", chunk=work / "chunks" / "0001.json")
+    assert errors == ["items[0]: unknown source_id fedcba9876543210", "items[1]: unknown key set|noun"]

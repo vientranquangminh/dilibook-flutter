@@ -33,3 +33,14 @@ def test_markup_cleaned(glosses):
 def test_transitive_and_intransitive_verbs_merge_and_proper_nouns_skipped(glosses):
     assert glosses["run|verb"] == ["chạy", "cho chạy"]
     assert not any(key.startswith("London|") for key in glosses)
+
+
+def test_vietnamese_pointer_glosses_dropped(tmp_path):
+    import json
+    glosses = ["số nhiều của boy", "quá khứ và phân từ quá khứ của light", "so sánh hơn của good",
+               "động từ chia ở ngôi thứ ba số ít của bag", "dạng viết tắt của satellite (“vệ tinh”)",
+               "định dạng của tài liệu", "động tính từ quá khứ) nằm xuống", "cậu bé"]
+    path = tmp_path / "vi.jsonl"
+    path.write_text(json.dumps({"lang_code": "en", "word": "x", "pos": "noun",
+                                "senses": [{"glosses": [g]} for g in glosses]}, ensure_ascii=False), encoding="utf-8")
+    assert load_vi_glosses(path)["x|noun"] == ["định dạng của tài liệu", "nằm xuống", "cậu bé"]

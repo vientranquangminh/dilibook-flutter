@@ -62,9 +62,8 @@ def test_single_sense_gets_vi_wiktionary_glosses():
 def test_unmatched_vi_becomes_general_meaning():
     entry = RawEntry("bank", "noun", [_sense("bank", "noun", "money place"), _sense("bank", "noun", "edge")])
     [merged] = _merge(_selection(entry), vi={"bank|noun": ["bờ (sông, hồ)", "ngân hàng"]})
-    assert merged.senses[0].meaning_vi == "bờ (sông, hồ)"
-    assert merged.senses[1].meaning_vi is None
-    assert merged.meaning_vi == "ngân hàng"
+    assert [s.meaning_vi for s in merged.senses] == [None, None]
+    assert merged.meaning_vi == "bờ (sông, hồ); ngân hàng"
 
 
 def test_tatoeba_on_sense_only_when_single_sense():
@@ -95,12 +94,12 @@ def test_wiktionary_example_kept_first():
 def test_entry_fields_filled():
     entry = RawEntry("child", "noun", [_sense("child", "noun", "young person")], "/uk/", "/us/")
     [merged] = _merge(
-        _selection(entry, ranks={"child|noun": 42}, forms={"children": "child", "went": "go"}),
+        _selection(entry, ranks={"child|noun": 42}, forms={"children": ["child"], "went": ["go"], "kids": ["kid", "child"]}),
         cefr={"child|noun": "A1"},
         relations={"child|noun": (["kid"], ["adult"])},
     )
     assert (merged.freq_rank, merged.cefr, merged.ipa_uk, merged.ipa_us) == (42, "A1", "/uk/", "/us/")
-    assert merged.forms == ["children"]
+    assert merged.forms == ["children", "kids"]
     assert (merged.synonyms, merged.antonyms) == (["kid"], ["adult"])
 
 
@@ -119,12 +118,11 @@ def test_vi_wiktionary_gloss_preferred_when_it_matches_a_sense():
     assert general == "đê"
 
 
-def test_first_sense_takes_first_unused_vi_gloss_by_order():
-    senses = [_sense("good", "noun", "the opposite of evil"), _sense("good", "noun", "merchandise")]
-    meanings, general = assign_vi(senses, ["điều thiện, điều tốt", "lợi ích"])
-    assert meanings[senses[0].source_id] == "điều thiện, điều tốt"
-    assert senses[1].source_id not in meanings
-    assert general == "lợi ích"
+def test_no_vi_gloss_guessed_by_order_for_several_senses():
+    senses = [_sense("march", "noun", "walking in step"), _sense("march", "noun", "a border region")]
+    meanings, general = assign_vi(senses, ["tháng ba", "cuộc hành quân"])
+    assert meanings == {}
+    assert general == "tháng ba; cuộc hành quân"
 
 
 def test_no_order_guess_when_another_sense_has_table_evidence():

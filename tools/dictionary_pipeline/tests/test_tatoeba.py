@@ -4,7 +4,7 @@ from pathlib import Path
 from dilibook_dict.tatoeba import load_pairs
 
 SAMPLE = Path(__file__).parent / "fixtures" / "tatoeba_sample.tsv"
-FORMS = {"went": "go", "goes": "go", "children": "child"}
+FORMS = {"went": ["go"], "goes": ["gone", "go"], "children": ["child"]}
 HEADWORDS = {"go", "child", "home", "I"}
 
 

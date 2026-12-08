@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sqlite3
 import sys
 from datetime import date
 from pathlib import Path
@@ -69,7 +70,13 @@ def _build(args: argparse.Namespace) -> int:
     name = "dictionary-dev" if dev else "dictionary"
     db = build_database(applied.entries, selection.forms, records, args.out / f"{name}.sqlite", args.data_version)
     archive = gzip_copy(db, prefix=name)
-    report = write_report(applied.entries, applied, args.out)
+    previous = None
+    if args.previous:
+        con = sqlite3.connect(args.previous)
+        previous = {row[0] for row in con.execute("SELECT id FROM senses")}
+        con.close()
+    report_name = "report-dev" if dev else "report"
+    report = write_report(applied.entries, applied, args.out, name=report_name, previous_ids=previous)
     print(f"{archive}: {report['headwords']} headwords, {report['entries']} entries, tiers {report['tiers']}, "
           f"senses with Vietnamese {report['senses_with_vi_pct']}%, rejected {len(applied.rejected)}")
     return 0
@@ -86,7 +93,7 @@ def _chunks(args: argparse.Namespace) -> int:
 def _validate(args: argparse.Namespace) -> int:
     failed = 0
     for path in args.files:
-        errors = validate_file(Path(path), args.kind)
+        errors = validate_file(Path(path), args.kind, args.chunk)
         for error in errors:
             print(f"{path}: {error}", file=sys.stderr)
         failed += bool(errors)
@@ -114,6 +121,7 @@ def main(argv: list[str] | None = None) -> int:
     build.add_argument("--limit", type=int, default=FULL_LIMIT, help="headwords; below 30000 is a dev build")
     build.add_argument("--data-version", default=f"{date.today():%Y%m%d}.1")
     build.add_argument("--out", type=Path, default=HERE / "out")
+    build.add_argument("--previous", type=Path, help="previous release database, to count lost sense ids")
     build.set_defaults(run=_build)
 
     chunks = commands.add_parser("chunks", help="write chunk files for headwords not yet chunked")
@@ -123,6 +131,7 @@ def main(argv: list[str] | None = None) -> int:
 
     validate = commands.add_parser("validate", help="check AI output files against their schema")
     validate.add_argument("--kind", choices=["enriched", "reviewed"], required=True)
+    validate.add_argument("--chunk", type=Path, help="input chunk, to check keys and source_ids")
     validate.add_argument("files", nargs="+")
     validate.set_defaults(run=_validate)
 

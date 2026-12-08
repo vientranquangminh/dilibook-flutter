@@ -64,7 +64,9 @@ def test_build_end_to_end_on_fixtures(cache):
     con.close()
     assert headwords == ["bank", "child", "run"]
     assert (out / "dictionary-dev-v20261208.1.sqlite.gz").exists()
-    assert json.loads((out / "report.json").read_text())["headwords"] == 3
+    assert json.loads((out / "report-dev.json").read_text())["headwords"] == 3
+    assert (out / "report-dev.html").exists()
+    assert not (out / "report.json").exists()
     first = _tables(db)
     assert main(_args(cache, *args)) == 0
     assert _tables(db) == first
@@ -74,6 +76,22 @@ def test_full_build_names(cache):
     out = cache / "out"
     assert main(_args(cache, "build", "--data-version", "20261208.2", "--out", str(out))) == 0
     assert (out / "dictionary-v20261208.2.sqlite.gz").exists()
+    assert json.loads((out / "report.json").read_text())["previous_sense_ids_missing"] is None
+
+
+def test_build_counts_sense_ids_missing_from_previous_release(cache):
+    out = cache / "out"
+    assert main(_args(cache, "build", "--data-version", "20261208.1", "--out", str(out))) == 0
+    previous = cache / "previous.sqlite"
+    shutil.copy(out / "dictionary.sqlite", previous)
+    con = sqlite3.connect(previous)
+    entry_id = con.execute("SELECT entry_id FROM senses LIMIT 1").fetchone()[0]
+    con.execute("INSERT INTO senses VALUES (1, ?, 99, NULL, 'gone', NULL, NULL, 0)", (entry_id,))
+    con.commit()
+    con.close()
+    args = ["build", "--data-version", "20261208.2", "--out", str(out), "--previous", str(previous)]
+    assert main(_args(cache, *args)) == 0
+    assert json.loads((out / "report.json").read_text())["previous_sense_ids_missing"] == 1
 
 
 def test_chunks_command_writes_chunks(cache):

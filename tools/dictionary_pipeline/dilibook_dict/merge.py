@@ -21,8 +21,9 @@ def merge_basic(
 ) -> list[Entry]:
     """Builds basic-tier entries sorted by (freq_rank, headword, pos)."""
     forms_of: dict[str, list[str]] = {}
-    for form, lemma in selection.forms.items():
-        forms_of.setdefault(lemma, []).append(form)
+    for form, lemmas in selection.forms.items():
+        for lemma in lemmas:
+            forms_of.setdefault(lemma, []).append(form)
     pos_count = Counter(raw.headword for raw in selection.entries)
 
     entries: list[Entry] = []

@@ -85,7 +85,7 @@ for input in "$WORK/$IN"/*.json; do
     exit 3
   fi
 
-  if [ ! -e "$output" ] || ! "$PYTHON" -m dilibook_dict validate --kind "$OUT" "$output"; then
+  if [ ! -e "$output" ] || ! "$PYTHON" -m dilibook_dict validate --kind "$OUT" --chunk "$WORK/chunks/$chunk.json" "$output"; then
     echo "[$TOOL $STEP] chunk $chunk: output missing or invalid, deleted" >&2
     rm -f "$output"
   fi

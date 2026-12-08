@@ -29,6 +29,8 @@ else:
 body = {"chunk": chunk, "tool": tool, "model": "stub", "items": [{"key": "a|noun", "senses": [sense]}]}
 if mode == "invalid":
     body["items"][0]["senses"][0]["source_id"] = "nope"
+if mode == "unknown_sid":
+    body["items"][0]["senses"][0]["source_id"] = "fedcba9876543210"
 with open(os.path.join(work, out, chunk + ".json"), "w") as f:
     json.dump(body, f)
 '''
@@ -38,7 +40,8 @@ with open(os.path.join(work, out, chunk + ".json"), "w") as f:
 def work(tmp_path):
     (tmp_path / "chunks").mkdir()
     for n in ("0001", "0002", "0003"):
-        (tmp_path / "chunks" / f"{n}.json").write_text(json.dumps({"chunk": n, "items": []}))
+        item = {"key": "a|noun", "headword": "a", "pos": "noun", "senses": [{"source_id": SID, "gloss": "g"}]}
+        (tmp_path / "chunks" / f"{n}.json").write_text(json.dumps({"chunk": n, "items": [item]}))
     (tmp_path / "stub.py").write_text(STUB)
     return tmp_path
 
@@ -85,6 +88,13 @@ def test_invalid_output_deleted_and_claim_released(work):
     assert not (work / "enriched" / "0001.json").exists()
     assert not (work / "claims" / "0001.enrich").exists()
     assert "0001" in result.stdout + result.stderr
+
+
+def test_output_with_source_id_not_in_chunk_deleted_for_redo(work):
+    result = run(work, "--tool", "claude", "--step", "enrich", "--max", "1", mode="unknown_sid")
+    assert result.returncode == 0, result.stderr
+    assert not (work / "enriched" / "0001.json").exists()
+    assert "unknown source_id" in result.stderr
 
 
 def test_agent_failure_stops_loop_and_releases_claim(work):

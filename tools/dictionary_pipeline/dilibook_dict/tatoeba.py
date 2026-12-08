@@ -26,16 +26,15 @@ def _lines(path: Path) -> Iterator[str]:
         yield from f
 
 
-def _headword(token: str, forms: dict[str, str], headwords: set[str]) -> str | None:
+def _headword(token: str, forms: dict[str, list[str]], headwords: set[str]) -> str | None:
     if token == "i" and "I" in headwords:
         return "I"
     if token in headwords:
         return token
-    lemma = forms.get(token)
-    return lemma if lemma in headwords else None
+    return next((lemma for lemma in forms.get(token, ()) if lemma in headwords), None)
 
 
-def load_pairs(path: Path, forms: dict[str, str], headwords: set[str]) -> dict[str, list[Example]]:
+def load_pairs(path: Path, forms: dict[str, list[str]], headwords: set[str]) -> dict[str, list[Example]]:
     """Returns up to 3 short EN–VI pairs per headword, shortest first."""
     found: dict[str, list[tuple[int, int, str, str]]] = {}
     for line in _lines(path):

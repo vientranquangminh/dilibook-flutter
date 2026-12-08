@@ -42,9 +42,30 @@ def _load(path: Path, kind: Kind) -> tuple[dict | None, list[str], dict[int, lis
     return data, whole, per_item
 
 
-def validate_file(path: Path, kind: Kind) -> list[str]:
-    """Returns the schema errors of an AI output file; empty when it is valid."""
-    _, whole, per_item = _load(path, kind)
+def _against_chunk(data: dict, chunk: Path, per_item: dict[int, list[str]]) -> None:
+    allowed = {item["key"]: {s["source_id"] for s in item["senses"]}
+               for item in json.loads(chunk.read_text(encoding="utf-8"))["items"]}
+    for index, item in enumerate(data.get("items", ())):
+        if index in per_item or not isinstance(item, dict):
+            continue
+        key = item.get("key")
+        if key not in allowed:
+            per_item.setdefault(index, []).append(f"unknown key {key}")
+            continue
+        ids = [s.get("source_id") for s in item.get("senses", ())]
+        unknown = [i for i in ids if i not in allowed[key]]
+        if unknown:
+            per_item.setdefault(index, []).append("unknown source_id " + ", ".join(unknown))
+        elif len(set(ids)) != len(ids):
+            per_item.setdefault(index, []).append("duplicate source_id")
+
+
+def validate_file(path: Path, kind: Kind, chunk: Path | None = None) -> list[str]:
+    """Returns the errors of an AI output file, checked against its schema and, given the
+    input chunk, against the chunk's keys and source_ids; empty when it is valid."""
+    data, whole, per_item = _load(path, kind)
+    if data is not None and not whole and chunk is not None:
+        _against_chunk(data, chunk, per_item)
     return whole + [f"items[{i}]: {m}" for i, msgs in sorted(per_item.items()) for m in msgs]
 
 

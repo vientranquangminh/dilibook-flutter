@@ -5,6 +5,7 @@ from __future__ import annotations
 import gzip
 import json
 import re
+from dataclasses import dataclass
 from pathlib import Path
 from typing import IO, Iterator
 
@@ -25,6 +26,10 @@ SKIPPED_FORM_TAGS = frozenset(
 INFLECTION_TAGS = frozenset(
     {"plural", "past", "participle", "present", "third-person", "comparative", "superlative", "gerund"}
 )
+TARGET_SKIPPED_TAGS = frozenset({"archaic", "obsolete", "rare", "dialectal", "nonstandard", "misspelling"})
+PLURAL_TAGS = frozenset({"plural", "plural-only"})
+DEMOTED_TAGS = frozenset({"vulgar", "offensive", "derogatory", "slur"})
+MAJOR_ETYMOLOGY_SHARE = 0.25
 MATCH_THRESHOLD = 0.5
 POS_ALIASES = {"article": "det", "prep_phrase": "phrase", "postp": "adv", "name": "noun"}
 _WORD = re.compile(r"[a-z]+")
@@ -111,16 +116,29 @@ def _attach_translations(senses: list[SourceSense], translations: list[dict]) ->
             target.vi_translations.append(word)
 
 
+@dataclass
+class _Line:
+    entry: RawEntry
+    weight: int
+    etymology: object
+    is_form: bool
+
+
+def _targets(raw: dict) -> list[str]:
+    tags = set(raw.get("tags", ()))
+    if not tags & INFLECTION_TAGS or tags & TARGET_SKIPPED_TAGS:
+        return []
+    return [t["word"] for t in raw.get("form_of") or () if t.get("word")]
+
+
 def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
     word, pos = data["word"], data["pos"]
     senses: list[SourceSense] = []
     translations: list[dict] = list(data.get("translations", ()))
-    target_of = None
+    targets: list[str] = []
     seen: set[str] = set()
     for raw in data.get("senses", ()):
-        targets = raw.get("form_of") or raw.get("alt_of") or ()
-        if targets and target_of is None:
-            target_of = targets[0].get("word")
+        targets.extend(t for t in _targets(raw) if t != word and t not in targets)
         glosses = raw.get("glosses") or ()
         gloss = clean_gloss(glosses[-1]) if glosses else None
         if gloss is None:
@@ -137,35 +155,61 @@ def _parse(data: dict) -> tuple[RawEntry, list[dict]]:
         seen.add(sense.source_id)
         senses.append(sense)
         translations.extend({**t, "_orig": sense.source_id} for t in raw.get("translations", ()))
-    form_of = target_of
     uk, us = _ipa(data.get("sounds", ()))
-    entry = RawEntry(word, pos, senses, uk, us, _forms(word, data.get("forms", ())), form_of)
+    entry = RawEntry(word, pos, senses, uk, us, _forms(word, data.get("forms", ())), targets)
+    if targets:
+        entry.satellites = {s.source_id for s in senses}
     return entry, translations
 
 
-def _combine(parts: list[RawEntry]) -> RawEntry:
-    """Merges the lines of one word and pos, interleaving their senses so each etymology
-    keeps its first senses under the sense caps."""
-    first = parts[0]
+def _order(lines: list[_Line]) -> list[SourceSense]:
+    """Interleaves the senses of the major etymologies (by translation count), then appends
+    the minor ones, then moves vulgar and offensive senses to the end."""
+    top = max(line.weight for line in lines)
+    ranked = sorted(lines, key=lambda line: -line.weight)
+    major = [line for line in ranked if line.weight >= top * MAJOR_ETYMOLOGY_SHARE]
+    minor = [line for line in ranked if line.weight < top * MAJOR_ETYMOLOGY_SHARE]
     senses: list[SourceSense] = []
     seen: set[str] = set()
-    for i in range(max(len(p.senses) for p in parts)):
-        for part in parts:
-            if i < len(part.senses) and part.senses[i].source_id not in seen:
-                seen.add(part.senses[i].source_id)
-                senses.append(part.senses[i])
+
+    def add(sense: SourceSense) -> None:
+        if sense.source_id not in seen:
+            seen.add(sense.source_id)
+            senses.append(sense)
+
+    for i in range(max(len(line.entry.senses) for line in major)):
+        for line in major:
+            if i < len(line.entry.senses):
+                add(line.entry.senses[i])
+    for line in minor:
+        for sense in line.entry.senses:
+            add(sense)
+    return sorted(senses, key=lambda s: bool(set(s.tags) & DEMOTED_TAGS))
+
+
+def _combine(lines: list[_Line]) -> RawEntry:
+    """Merges the lines of one word and pos; senses that only qualify an inflected form
+    (on its line, or plural-only in its etymology) are marked as satellites."""
+    first = lines[0].entry
+    form_etymologies = {line.etymology for line in lines if line.is_form}
+    satellites: set[str] = set()
+    targets: list[str] = []
     forms: list[str] = []
-    for part in parts:
-        forms.extend(f for f in part.forms if f not in forms)
+    for line in lines:
+        satellites |= line.entry.satellites
+        targets.extend(t for t in line.entry.form_targets if t not in targets)
+        forms.extend(f for f in line.entry.forms if f not in forms)
+        if line.etymology in form_etymologies:
+            satellites |= {s.source_id for s in line.entry.senses if set(s.tags) & PLURAL_TAGS}
     return RawEntry(
         headword=first.headword,
         pos=first.pos,
-        senses=senses,
-        ipa_uk=next((p.ipa_uk for p in parts if p.ipa_uk), None),
-        ipa_us=next((p.ipa_us for p in parts if p.ipa_us), None),
+        senses=_order(lines),
+        ipa_uk=next((line.entry.ipa_uk for line in lines if line.entry.ipa_uk), None),
+        ipa_us=next((line.entry.ipa_us for line in lines if line.entry.ipa_us), None),
         forms=forms,
-        form_of=None if any(p.senses and not p.form_of for p in parts)
-        else next((p.form_of for p in parts if p.form_of), None),
+        form_targets=targets,
+        satellites=satellites,
     )
 
 
@@ -176,7 +220,7 @@ def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
     etymology (noun, verb, noun), so lines are grouped per word and merged per pos.
     """
     word: str | None = None
-    group: dict[str, list[RawEntry]] = {}
+    group: dict[str, list[_Line]] = {}
     with open_text(path) as lines:
         for line in lines:
             if not line.strip():
@@ -184,7 +228,10 @@ def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
             data = json.loads(line)
             if data.get("lang_code") != "en":
                 continue
-            pos = POS_ALIASES.get(data.get("pos"), data.get("pos"))
+            word_text, pos = data.get("word", ""), data.get("pos")
+            if pos == "name" and word_text == word_text.lower():
+                continue
+            pos = POS_ALIASES.get(pos, pos)
             if pos not in KEPT_POS:
                 continue
             data["pos"] = pos
@@ -193,5 +240,6 @@ def iter_raw_entries(path: Path) -> Iterator[RawEntry]:
             if entry.headword != word:
                 yield from (_combine(parts) for parts in group.values())
                 word, group = entry.headword, {}
-            group.setdefault(pos, []).append(entry)
+            item = _Line(entry, len(translations), data.get("etymology_number"), bool(entry.form_targets))
+            group.setdefault(pos, []).append(item)
     yield from (_combine(parts) for parts in group.values())

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Callable, Iterable
 
 from .frequency import rank_for_zipf, rank_of, zipf
@@ -22,7 +22,7 @@ class Selection:
     """The selected entries, their inflected forms and their frequency ranks."""
 
     entries: list[RawEntry] = field(default_factory=list)
-    forms: dict[str, str] = field(default_factory=dict)
+    forms: dict[str, list[str]] = field(default_factory=dict)
     ranks: dict[str, int] = field(default_factory=dict)
 
 
@@ -58,58 +58,64 @@ def _stream(entries: Iterable[RawEntry] | Callable[[], Iterable[RawEntry]]) -> C
     return lambda: materialised
 
 
+def _lemma_senses(entry: RawEntry) -> list:
+    return [s for s in entry.senses if s.source_id not in entry.satellites]
+
+
 def select_headwords(
     entries: Iterable[RawEntry] | Callable[[], Iterable[RawEntry]],
     cefr: dict[str, str],
     limit: int = 30_000,
     include_all_cefr: bool = True,
 ) -> Selection:
-    """Picks the top `limit` headwords by frequency plus (by default) every CEFR word, in two passes."""
+    """Picks the top `limit` headwords by frequency plus (by default) every CEFR word, in two passes.
+
+    An inflected form (`boys`, `went`) is a headword only when it is in the CEFR lists or has
+    senses of its own beyond those that qualify the form; either way it links to its lemmas.
+    """
     stream = _stream(entries)
-    targets: dict[str, list[str]] = {}
     cefr_words = {key.split("|", 1)[0] for key in cefr}
     capitalised = frozenset(w for w in cefr_words if w != w.lower())
-    candidates: dict[str, list[tuple[str, str | None, list[str]]]] = {}
+    targets: dict[str, list[str]] = {}
+    candidates: dict[str, list[tuple[str, list[str], bool]]] = {}
     for entry in stream():
-        if entry.form_of and not entry.senses and entry.headword != entry.form_of:
-            targets.setdefault(entry.headword, []).append(entry.form_of)
+        word = entry.headword
+        if entry.form_targets and word == word.lower():
+            bucket = targets.setdefault(word, [])
+            bucket.extend(t for t in entry.form_targets if t not in bucket)
         if is_headword_candidate(entry, capitalised):
-            candidates.setdefault(entry.headword, []).append((entry.pos, entry.form_of, list(entry.forms)))
+            is_form = (
+                bool(entry.form_targets)
+                and not _lemma_senses(entry)
+                and entry_key(word, entry.pos) not in cefr
+            )
+            candidates.setdefault(word, []).append((entry.pos, list(entry.forms), is_form))
 
-    listed: dict[str, set[str]] = {}
-    for word, items in candidates.items():
-        for _, target, forms in items:
-            if target is None:
-                listed.setdefault(word, set()).update(forms)
     form_keys: set[tuple[str, str]] = set()
-    for word, items in candidates.items():
-        for pos, target, _ in items:
-            if target and target != word and word in listed.get(target, ()):
-                form_keys.add((word, pos))
-                targets.setdefault(word, []).append(target)
-
     lemma_forms: dict[str, list[str]] = {}
     phrase_pos: dict[str, set[str]] = {}
     for word, items in candidates.items():
-        for pos, _, forms in items:
-            if (word, pos) in form_keys:
+        for pos, forms, is_form in items:
+            if is_form and any(t in candidates for t in targets.get(word, ())):
+                form_keys.add((word, pos))
                 continue
             bucket = lemma_forms.setdefault(word, [])
             bucket.extend(f for f in forms if f not in bucket)
             if " " in word:
                 phrase_pos.setdefault(word, set()).add(pos)
 
-    form_links: dict[str, str] = {}
+    links: dict[str, list[str]] = {}
     for form, options in targets.items():
-        known = [t for t in options if t in lemma_forms] or options
-        form_links[form] = min(known, key=lambda t: (rank_of(t) or TOP_RANK_NONE, known.index(t)))
+        known = [t for t in options if t in lemma_forms]
+        if known:
+            links[form] = sorted(known, key=lambda t: (rank_of(t) or TOP_RANK_NONE, known.index(t)))
 
     confirmed: dict[str, list[str]] = {}
-    for form, lemma in form_links.items():
-        if lemma in lemma_forms and form == form.lower() and form not in lemma_forms:
-            confirmed.setdefault(lemma, []).append(form)
-            if form not in lemma_forms[lemma]:
-                lemma_forms[lemma].append(form)
+    for form, lemmas in links.items():
+        if form not in lemma_forms:
+            confirmed.setdefault(lemmas[0], []).append(form)
+            if form not in lemma_forms[lemmas[0]]:
+                lemma_forms[lemmas[0]].append(form)
 
     ranked: dict[str, int] = {}
     for word in lemma_forms:
@@ -133,20 +139,24 @@ def select_headwords(
 
     selection = Selection()
     for entry in stream():
+        key = entry_key(entry.headword, entry.pos)
         if (
             entry.headword in chosen
             and is_headword_candidate(entry, capitalised)
             and (entry.headword, entry.pos) not in form_keys
         ):
+            if entry.satellites and key not in cefr and _lemma_senses(entry):
+                entry = replace(entry, senses=_lemma_senses(entry))
             selection.entries.append(entry)
-            selection.ranks[entry_key(entry.headword, entry.pos)] = ranked[entry.headword]
+            selection.ranks[key] = ranked[entry.headword]
     selection.entries.sort(key=lambda e: (selection.ranks[entry_key(e.headword, e.pos)], e.headword, e.pos))
 
-    for form, lemma in sorted(form_links.items()):
-        if lemma in chosen and (form not in chosen or ranked[lemma] < ranked[form]):
-            selection.forms[form] = lemma
+    for form, lemmas in sorted(links.items()):
+        kept = [lemma for lemma in lemmas if lemma in chosen]
+        if kept:
+            selection.forms[form] = kept
     for word in sorted(chosen, key=lambda w: (ranked[w], w)):
         for form in lemma_forms[word]:
-            if form not in chosen:
-                selection.forms.setdefault(form, word)
+            if form not in chosen and word not in selection.forms.setdefault(form, []):
+                selection.forms[form].append(word)
     return selection

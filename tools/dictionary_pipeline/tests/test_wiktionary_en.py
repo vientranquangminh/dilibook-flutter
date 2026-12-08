@@ -28,7 +28,7 @@ def test_bank_noun_and_verb_are_separate_entries(entries):
 
 def test_went_is_form_of_go(entries):
     went = entries[("went", "verb")]
-    assert went.form_of == "go"
+    assert went.form_targets == ["go"]
     assert went.senses == []
 
 
@@ -111,18 +111,19 @@ def test_letter_name_senses_dropped():
 
 def test_form_of_line_does_not_hide_a_real_lemma(entries):
     run = entries[("run", "verb")]
-    assert run.form_of is None
     assert run.senses
+    assert run.satellites == set()
 
 
 def test_mixed_line_keeps_its_form_target():
     from dilibook_dict.wiktionary_en import _parse
     data = {"word": "is", "pos": "verb", "senses": [
-        {"glosses": ["third-person singular of be"], "tags": ["form-of"], "form_of": [{"word": "be"}]},
+        {"glosses": ["third-person singular of be"], "tags": ["form-of", "third-person"], "form_of": [{"word": "be"}]},
         {"glosses": ["Used in phrases with existential there."]}]}
     entry, _ = _parse(data)
-    assert entry.form_of == "be"
+    assert entry.form_targets == ["be"]
     assert [s.gloss for s in entry.senses] == ["Used in phrases with existential there"]
+    assert entry.satellites == {entry.senses[0].source_id}
 
 
 def test_line_with_own_senses_keeps_them(entries):
@@ -136,3 +137,97 @@ def test_pointer_and_name_glosses_dropped():
                   "A female given name, usually pet name for Mary", "A male given name"):
         assert clean_gloss(gloss) is None, gloss
     assert clean_gloss("Seeing is believing") == "Seeing is believing"
+
+
+def _write(tmp_path, lines):
+    import json
+    path = tmp_path / "en.jsonl"
+    path.write_text("\n".join(json.dumps({"lang_code": "en", **line}) for line in lines), encoding="utf-8")
+    return path
+
+
+def _form(gloss, target, *tags):
+    return {"glosses": [gloss], "tags": ["form-of", *tags], "form_of": [{"word": target}]}
+
+
+def test_form_targets_only_from_current_inflections():
+    from dilibook_dict.wiktionary_en import _parse
+    went, _ = _parse({"word": "went", "pos": "verb", "senses": [
+        _form("simple past of go", "go", "past"),
+        _form("simple past and past participle of wend", "wend", "archaic", "past"),
+        {"glosses": ["Misspelling of gone"], "tags": ["misspelling", "alt-of"], "alt_of": [{"word": "gone"}]}]})
+    assert went.form_targets == ["go"]
+    forth, _ = _parse({"word": "forth", "pos": "adj", "senses": [
+        {"glosses": ["Misspelling of fourth"], "tags": ["alt-of", "misspelling"], "alt_of": [{"word": "fourth"}]}]})
+    assert forth.form_targets == []
+
+
+def test_plural_only_leftovers_of_a_form_are_satellites(tmp_path):
+    path = _write(tmp_path, [
+        {"word": "boys", "pos": "noun", "senses": [_form("plural of boy", "boy", "plural")]},
+        {"word": "boys", "pos": "noun", "senses": [
+            {"glosses": ["The testicles"], "tags": ["plural", "plural-only", "slang"]}]},
+    ])
+    (boys,) = list(iter_raw_entries(path))
+    assert boys.form_targets == ["boy"]
+    assert [s.gloss for s in boys.senses] == ["The testicles"]
+    assert boys.satellites == {boys.senses[0].source_id}
+
+
+def test_senses_on_a_form_line_are_satellites(tmp_path):
+    path = _write(tmp_path, [{"word": "people", "pos": "noun", "senses": [
+        _form("plural of person", "person", "plural"), {"glosses": ["Persons forming a group"]}]}])
+    (people,) = list(iter_raw_entries(path))
+    assert people.form_targets == ["person"]
+    assert people.satellites == {people.senses[0].source_id}
+
+
+def test_homograph_from_another_etymology_is_not_a_satellite(tmp_path):
+    path = _write(tmp_path, [
+        {"word": "saw", "pos": "verb", "etymology_number": 1, "senses": [{"glosses": ["To cut with a saw"]}]},
+        {"word": "saw", "pos": "verb", "etymology_number": 3, "senses": [_form("simple past of see", "see", "past")]},
+    ])
+    (saw,) = list(iter_raw_entries(path))
+    assert saw.form_targets == ["see"]
+    assert [s.gloss for s in saw.senses] == ["To cut with a saw"]
+    assert saw.satellites == set()
+
+
+def test_minor_etymologies_follow_the_major_ones(tmp_path):
+    tr = lambda n: [{"code": "fr", "word": f"w{i}"} for i in range(n)]
+    path = _write(tmp_path, [
+        {"word": "tea", "pos": "noun", "etymology_number": 1, "translations": tr(40),
+         "senses": [{"glosses": ["A drink"]}, {"glosses": ["A meal"]}, {"glosses": ["Leaves of the tea plant"]}]},
+        {"word": "tea", "pos": "noun", "etymology_number": 2, "translations": tr(1),
+         "senses": [{"glosses": ["A historical unit of time"]}]},
+        {"word": "tea", "pos": "noun", "etymology_number": 3, "translations": tr(20),
+         "senses": [{"glosses": ["The letter T"]}, {"glosses": ["A golf peg"]}]},
+    ])
+    (tea,) = list(iter_raw_entries(path))
+    assert [s.gloss for s in tea.senses] == [
+        "A drink", "The letter T", "A meal", "A golf peg", "Leaves of the tea plant", "A historical unit of time"]
+
+
+def test_vulgar_senses_go_last(tmp_path):
+    path = _write(tmp_path, [{"word": "lit", "pos": "adj", "senses": [
+        {"glosses": ["Sexually aroused"], "tags": ["vulgar"]}, {"glosses": ["Illuminated"]},
+        {"glosses": ["A slur"], "tags": ["offensive"]}, {"glosses": ["Drunk"], "tags": ["slang"]}]}])
+    (lit,) = list(iter_raw_entries(path))
+    assert [s.gloss for s in lit.senses] == ["Illuminated", "Drunk", "Sexually aroused", "A slur"]
+
+
+def test_lower_case_names_are_not_nouns(tmp_path):
+    path = _write(tmp_path, [
+        {"word": "man", "pos": "noun", "senses": [{"glosses": ["An adult male"]}]},
+        {"word": "man", "pos": "name", "senses": [{"glosses": ["A Unix command for help pages"]}]},
+        {"word": "May", "pos": "name", "senses": [{"glosses": ["The fifth month"]}]},
+    ])
+    entries = {(e.headword, e.pos): e for e in iter_raw_entries(path)}
+    assert [s.gloss for s in entries[("man", "noun")].senses] == ["An adult male"]
+    assert ("May", "noun") in entries
+
+
+def test_any_narrow_topic_drops_the_sense():
+    sense = SourceSense(source_id="x", gloss="A curling stone", tags=(),
+                        topics=("ball-games", "curling", "games", "sports"))
+    assert not keep_sense(sense)

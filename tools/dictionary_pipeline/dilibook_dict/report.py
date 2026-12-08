@@ -17,7 +17,7 @@ def _pct(part: int, whole: int) -> float:
     return round(100.0 * part / whole, 1) if whole else 0.0
 
 
-def _numbers(entries: list[Entry], apply: ApplyResult, seed: int) -> dict:
+def _numbers(entries: list[Entry], apply: ApplyResult, seed: int, previous_ids: set[int] | None) -> dict:
     senses = [s for e in entries for s in e.senses]
     full_senses = [s for e in entries if e.tier == "full" for s in e.senses]
     keys = sorted(e.key for e in entries)
@@ -35,6 +35,8 @@ def _numbers(entries: list[Entry], apply: ApplyResult, seed: int) -> dict:
         "ipa_us_pct": _pct(sum(bool(e.ipa_us) for e in entries), len(entries)),
         "cefr_pct": _pct(sum(bool(e.cefr) for e in entries), len(entries)),
         "doubtful_pct": _pct(sum(not s.reviewed for s in full_senses), len(full_senses)),
+        "previous_sense_ids_missing": None if previous_ids is None
+        else len(previous_ids - {s.id for s in senses}),
         "rejected": [list(r) for r in apply.rejected],
         "sample": sample,
     }
@@ -85,10 +87,18 @@ def _html(numbers: dict, entries: list[Entry]) -> str:
     )
 
 
-def write_report(entries: list[Entry], apply: ApplyResult, out_dir: Path, seed: int = 8) -> dict:
-    """Writes report.json and report.html into out_dir and returns the numbers."""
-    numbers = _numbers(entries, apply, seed)
+def write_report(
+    entries: list[Entry],
+    apply: ApplyResult,
+    out_dir: Path,
+    seed: int = 8,
+    name: str = "report",
+    previous_ids: set[int] | None = None,
+) -> dict:
+    """Writes <name>.json and <name>.html into out_dir and returns the numbers; with the
+    sense ids of the previous release, counts those this build no longer has."""
+    numbers = _numbers(entries, apply, seed, previous_ids)
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "report.json").write_text(json.dumps(numbers, ensure_ascii=False, indent=2) + "\n", "utf-8")
-    (out_dir / "report.html").write_text(_html(numbers, entries), "utf-8")
+    (out_dir / f"{name}.json").write_text(json.dumps(numbers, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    (out_dir / f"{name}.html").write_text(_html(numbers, entries), "utf-8")
     return numbers

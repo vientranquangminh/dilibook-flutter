@@ -21,7 +21,7 @@ def _entry(word, pos, rank, meaning=None, sense_vi=None):
 
 
 ENTRIES = [_entry("go", "verb", 1, sense_vi="đi"), _entry("bank", "noun", 2, meaning="bờ", sense_vi="ngân hàng")]
-FORMS = {"went": "go", "banks": "bank"}
+FORMS = {"went": ["go"], "banks": ["bank"], "gos": ["go", "bank"]}
 SOURCES = {"cefrj": SourceRecord("CEFR-J", "https://x", "c.csv", "ab", 3, "2026-12-08T00:00:00+00:00",
                                  "citation", "Tono")}
 
@@ -50,6 +50,11 @@ def test_meta_has_version_and_sources(db):
 
 def test_forms_lookup(db):
     assert db.execute("SELECT entry_id FROM forms WHERE form='went'").fetchall() == [(int_id("go|verb"),)]
+
+
+def test_form_of_several_lemmas_points_at_each(db):
+    rows = db.execute("SELECT entry_id FROM forms WHERE form='gos' ORDER BY rowid").fetchall()
+    assert rows == [(int_id("go|verb"),), (int_id("bank|noun"),)]
 
 
 def test_fts_prefix_and_vietnamese(db):
