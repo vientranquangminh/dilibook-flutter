@@ -100,3 +100,8 @@ def test_article_kept_as_determiner(entries):
 def test_prep_phrase_and_postposition_kept(entries):
     assert ("at least", "phrase") in entries
     assert ("ago", "adv") in entries
+
+
+def test_letter_name_senses_dropped():
+    sense = SourceSense(source_id="x", gloss="The name of the Latin script letter U/u", tags=(), topics=())
+    assert not keep_sense(sense)

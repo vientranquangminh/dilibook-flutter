@@ -22,6 +22,9 @@ SKIPPED_FORM_TAGS = frozenset(
         "nonstandard", "dialectal",
     }
 )
+INFLECTION_TAGS = frozenset(
+    {"plural", "past", "participle", "present", "third-person", "comparative", "superlative", "gerund"}
+)
 MATCH_THRESHOLD = 0.3
 POS_ALIASES = {"article": "det", "prep_phrase": "phrase", "postp": "adv", "name": "noun"}
 _WORD = re.compile(r"[a-z]+")
@@ -70,7 +73,8 @@ def _forms(word: str, forms: list[dict]) -> list[str]:
         form = item.get("form", "").strip()
         if not form or form == word or form in out or " " in form:
             continue
-        if set(item.get("tags", ())) & SKIPPED_FORM_TAGS:
+        tags = set(item.get("tags", ()))
+        if tags & SKIPPED_FORM_TAGS or not tags & INFLECTION_TAGS or tags & {"abbreviation", "initialism"}:
             continue
         out.append(form)
     return out

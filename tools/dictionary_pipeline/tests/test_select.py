@@ -24,6 +24,11 @@ def _extra():
         _entry("quixotic", "adj"),
         _entry("look after", "verb"),
         _entry("quixotic gallimaufry", "phrase"),
+        _entry("of a", "phrase"),
+        _entry("computer science", "noun"),
+        _entry("give up", "verb"),
+        _entry("CD player", "noun"),
+        _entry("wheelstanding", "noun", forms=["i", "a"]),
     ]
 
 
@@ -63,11 +68,12 @@ def test_capitalised_words_kept_when_in_cefr_lists():
 
 def test_limit_counts_headwords_not_entries():
     full = _select()
-    order = sorted({e.headword for e in full.entries}, key=lambda w: full.ranks[f"{w}|" + next(
+    singles = {e.headword for e in full.entries if " " not in e.headword}
+    order = sorted(singles, key=lambda w: full.ranks[f"{w}|" + next(
         e.pos for e in full.entries if e.headword == w)])
     limit = order.index("bank") + 1
     selection = _select(limit=limit)
-    assert len({e.headword for e in selection.entries}) == limit
+    assert len({e.headword for e in selection.entries if " " not in e.headword}) == limit
     assert {"bank|noun", "bank|verb"} <= _keys(selection)
 
 
@@ -101,3 +107,35 @@ def test_dev_build_can_skip_cefr_extras():
     selection = select_headwords(entries, cefr, limit=3, include_all_cefr=False)
     assert len({e.headword for e in selection.entries}) == 3
     assert "quixotic|adj" not in _keys(selection)
+
+
+def test_function_word_phrases_dropped():
+    assert "of a|phrase" not in _keys(_select())
+
+
+def test_rank_borrowed_only_from_confirmed_forms():
+    assert "wheelstanding|noun" not in _keys(_select())
+
+
+def test_word_that_is_a_lemma_lends_no_rank():
+    entries = list(iter_raw_entries(FIXTURES / "en_sample.jsonl")) + [
+        _entry("thee", "pron"), RawEntry("the", "pron", [], form_of="thee"),
+        _entry("me", "pron"), _entry("methyl", "noun"), RawEntry("Me", "noun", [], form_of="methyl")]
+    selection = select_headwords(entries, {})
+    assert selection.ranks["thee|pron"] == rank_of("thee")
+    assert selection.ranks["methyl|noun"] == rank_of("methyl")
+    assert "the" not in selection.forms
+
+
+def test_only_cefr_phrases_and_phrasal_verbs_kept():
+    cefr = {"CD player|noun": "A1"}
+    keys = _keys(_select(cefr=cefr))
+    assert {"give up|verb", "look after|verb", "CD player|noun"} <= keys
+    assert "computer science|noun" not in keys
+
+
+def test_phrases_do_not_count_toward_limit():
+    selection = _select(limit=2)
+    singles = {e.headword for e in selection.entries if " " not in e.headword}
+    assert len(singles) == 2
+    assert "look after|verb" in _keys(selection)
