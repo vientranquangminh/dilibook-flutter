@@ -1,0 +1,80 @@
+from pathlib import Path
+
+import pytest
+
+from dilibook_dict.filters import keep_sense
+from dilibook_dict.models import SourceSense
+from dilibook_dict.text import clean_gloss
+from dilibook_dict.wiktionary_en import iter_raw_entries
+
+SAMPLE = Path(__file__).parent / "fixtures" / "en_sample.jsonl"
+
+
+@pytest.fixture(scope="module")
+def entries():
+    return {(e.headword, e.pos): e for e in iter_raw_entries(SAMPLE)}
+
+
+def test_bank_noun_and_verb_are_separate_entries(entries):
+    noun, verb = entries[("bank", "noun")], entries[("bank", "verb")]
+    assert [s.gloss for s in noun.senses][:3] == [
+        "An institution where one can place and borrow money and take care of financial affairs",
+        "A branch office of such an institution",
+        "The edge of a river, lake, or other watercourse",
+    ]
+    assert [s.gloss for s in verb.senses] == ["To deal with a bank or financial institution"]
+
+
+def test_went_is_form_of_go(entries):
+    went = entries[("went", "verb")]
+    assert went.form_of == "go"
+    assert went.senses == []
+
+
+def test_lemma_forms_collected(entries):
+    assert "children" in entries[("child", "noun")].forms
+    assert entries[("run", "verb")].forms == ["runs", "ran"]
+
+
+def test_ipa_uk_and_us(entries):
+    bank = entries[("bank", "noun")]
+    assert (bank.ipa_uk, bank.ipa_us) == ("/bæŋk/", "/beɪŋk/")
+    child = entries[("child", "noun")]
+    assert (child.ipa_uk, child.ipa_us) == ("/t͡ʃaɪld/", "/t͡ʃaɪld/")
+    run = entries[("run", "verb")]
+    assert (run.ipa_uk, run.ipa_us) == ("/ɹʌn/", "/ɹʌn/")
+
+
+def test_archaic_sense_dropped(entries):
+    glosses = [s.gloss for s in entries[("set", "noun")].senses]
+    assert glosses == ["A group of things that belong together"]
+    assert [s.gloss for s in entries[("may", "verb")].senses] == ["Used to express possibility"]
+
+
+def test_other_language_skipped(entries):
+    assert all(pos != "name" for _, pos in entries)
+    assert len([k for k in entries if k[0] == "bank"]) == 2
+
+
+def test_vi_translations_attached_to_sense(entries):
+    senses = entries[("bank", "noun")].senses
+    assert senses[0].vi_translations == ["ngân hàng"]
+    assert senses[1].vi_translations == []
+    assert senses[2].vi_translations == ["bờ"]
+
+
+def test_wiktionary_examples_but_not_quotations(entries):
+    examples = entries[("bank", "noun")].senses[0].examples
+    assert [x.text_en for x in examples] == ["I need to go to the bank to deposit this."]
+    assert examples[0].source == "wiktionary"
+
+
+def test_clean_gloss():
+    assert clean_gloss("[[money|Money]] kept {{lb|en|x}}.") == "Money kept"
+    assert clean_gloss("") is None
+    assert clean_gloss("Alternative form of colour") is None
+
+
+def test_keep_sense_drops_form_of():
+    sense = SourceSense(source_id="x", gloss="past of go", tags=("form-of",), topics=())
+    assert not keep_sense(sense)
